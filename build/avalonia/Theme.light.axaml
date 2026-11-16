@@ -1,0 +1,296 @@
+<!--
+  Brushes for the light theme. Generated: edit tokens/, not this file.
+-->
+<ResourceDictionary xmlns="https://github.com/avaloniaui"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <SolidColorBrush x:Key="ChipNeutralBackground" Color="#FFFFFF" />
+    <SolidColorBrush x:Key="ChipNeutralText" Color="#3D474E" />
+    <SolidColorBrush x:Key="ChipAccentBackground" Color="#7221116E" />
+    <SolidColorBrush x:Key="ChipAccentText" Color="#116E72" />
+    <SolidColorBrush x:Key="ChipPositiveBackground" Color="#4A241479" />
+    <SolidColorBrush x:Key="ChipPositiveText" Color="#14794A" />
+    <SolidColorBrush x:Key="ChipNegativeBackground" Color="#2F24C034" />
+    <SolidColorBrush x:Key="ChipNegativeText" Color="#C0342F" />
+    <SolidColorBrush x:Key="ChipWarningBackground" Color="#1A249A4A" />
+    <SolidColorBrush x:Key="ChipWarningText" Color="#9A4A1A" />
+    <SolidColorBrush x:Key="ChipInfoBackground" Color="#A8243F4B" />
+    <SolidColorBrush x:Key="ChipInfoText" Color="#3F4BA8" />
+    <SolidColorBrush x:Key="ChipActionBackgroundHover" Color="#FFFFFF" />
+    <SolidColorBrush x:Key="ChipActionTextHover" Color="#10161A" />
+    <SolidColorBrush x:Key="TagOkBackground" Color="#7221116E" />
+    <SolidColorBrush x:Key="TagOkText" Color="#116E72" />
+    <SolidColorBrush x:Key="TagWarmBackground" Color="#1A249A4A" />
+    <SolidColorBrush x:Key="TagWarmText" Color="#9A4A1A" />
+    <SolidColorBrush x:Key="TagNegBackground" Color="#2F24C034" />
+    <SolidColorBrush x:Key="TagNegText" Color="#C0342F" />
+    <SolidColorBrush x:Key="TagInfoBackground" Color="#A8243F4B" />
+    <SolidColorBrush x:Key="TagInfoText" Color="#3F4BA8" />
+    <SolidColorBrush x:Key="TagPlainBackground" Color="#00000000" />
+    <SolidColorBrush x:Key="TagPlainText" Color="#3D474E" />
+    <SolidColorBrush x:Key="TagPlainOutline" Color="#B4BDC3" />
+    <!-- Border of an accent-tinted surface: the card of the side you manage on match day. -->
+    <SolidColorBrush x:Key="AccentBorder" Color="#73116E72" />
+    <!-- The one accent: the current selection and the primary action. -->
+    <SolidColorBrush x:Key="Accent" Color="#116E72" />
+    <!-- Hover state of the accent (the concept's #6BE8B2). -->
+    <SolidColorBrush x:Key="AccentHover" Color="#0C585B" />
+    <!-- Pressed state. -->
+    <SolidColorBrush x:Key="AccentPress" Color="#083F42" />
+    <!-- A selected spell, a selected field-lane span, a chosen picture card. -->
+    <SolidColorBrush x:Key="AccentSelectedFill" Color="#3D3DDC97" />
+    <!-- Tinted fill behind a selected item, a tag or a switch that is on (the concept's -accent-soft). -->
+    <SolidColorBrush x:Key="AccentSubtle" Color="#21116E72" />
+    <!-- The tint behind a key attribute for the selected role, with a 3px accent edge. -->
+    <SolidColorBrush x:Key="AttrKeyFill" Color="#17116E72" />
+    <!-- Ball 1 of an over (Okabe-Ito). -->
+    <SolidColorBrush x:Key="Ball1" Color="#0072B2" />
+    <!-- Ball 2 of an over (Okabe-Ito orange). -->
+    <SolidColorBrush x:Key="Ball2" Color="#E69F00" />
+    <!-- Ball 3 of an over (Okabe-Ito green; the dark theme lifts it). -->
+    <SolidColorBrush x:Key="Ball3" Color="#009E73" />
+    <!-- Ball 4 of an over (Okabe-Ito yellow). -->
+    <SolidColorBrush x:Key="Ball4" Color="#B8A600" />
+    <!-- Ball 5 of an over (Okabe-Ito pink). -->
+    <SolidColorBrush x:Key="Ball5" Color="#CC79A7" />
+    <!-- Ball 6 of an over (Okabe-Ito vermilion). -->
+    <SolidColorBrush x:Key="Ball6" Color="#D55E00" />
+    <!-- Card and row borders (the concept's -line). -->
+    <SolidColorBrush x:Key="Border" Color="#D2D8DC" />
+    <!-- Control borders: buttons, segmented groups, the tools group, switches (the concept's -line2). -->
+    <SolidColorBrush x:Key="BorderStrong" Color="#B4BDC3" />
+    <!-- The band behind a range: the accent at 22%. -->
+    <SolidColorBrush x:Key="CertaintyBand" Color="#33116E72" />
+    <!-- The area under the opposition’s line on an innings chart. -->
+    <SolidColorBrush x:Key="ChartAreaInfo" Color="#1F6AB0FF" />
+    <!-- Fill of Continue when a decision is waiting. -->
+    <SolidColorBrush x:Key="CtaAlert" Color="#9A4A1A" />
+    <!-- Text on the alerting Continue button. -->
+    <SolidColorBrush x:Key="CtaAlertText" Color="#FFFFFF" />
+    <!-- Rule between rows inside one structure. -->
+    <SolidColorBrush x:Key="Divider" Color="#E2E6E9" />
+    <!-- The boundary and fielding circle lines on the ground (white at 28%; the dashed 30-yard ring is 22%). -->
+    <SolidColorBrush x:Key="FieldingCircle" Color="#7322303A" />
+    <!-- The keyboard focus ring, solid, 2px, offset 2px. -->
+    <SolidColorBrush x:Key="FocusRing" Color="#8A6410" />
+    <!-- The focus ring at 35% opacity. -->
+    <SolidColorBrush x:Key="FocusRingMuted" Color="#598A6410" />
+    <!-- Third step of the form strip's squares (concept.css draws it #7F8A5E, not the pill's olive). -->
+    <SolidColorBrush x:Key="FormLow" Color="#7F8A5E" />
+    <!-- Bottom step of the form strip's squares: red here, where the grade pill's bottom step is a quiet grey. -->
+    <SolidColorBrush x:Key="FormPoor" Color="#C0342F" />
+    <!-- An empty cell of a SegmentGauge or an ApproachStepper. -->
+    <SolidColorBrush x:Key="GaugeCell" Color="#1710161A" />
+    <!-- Top band of the grade ramp (g1): a graded pill, a graded attribute figure, a form square. -->
+    <SolidColorBrush x:Key="GradeHigh" Color="#116E72" />
+    <!-- Text on a g1 fill. -->
+    <SolidColorBrush x:Key="GradeHighText" Color="#FFFFFF" />
+    <!-- Third band (g3), an olive. -->
+    <SolidColorBrush x:Key="GradeLow" Color="#6E7B57" />
+    <!-- Text on a g3 fill. -->
+    <SolidColorBrush x:Key="GradeLowText" Color="#F1F5E6" />
+    <!-- Second band (g2). -->
+    <SolidColorBrush x:Key="GradeMid" Color="#C9E265" />
+    <!-- Text on a g2 fill. -->
+    <SolidColorBrush x:Key="GradeMidText" Color="#141A04" />
+    <!-- Bottom band (g4): the panel's top step, so a poor figure is the quietest thing in the row rather than a red one. -->
+    <SolidColorBrush x:Key="GradePoor" Color="#FFFFFF" />
+    <!-- Text on a g4 fill. -->
+    <SolidColorBrush x:Key="GradePoorText" Color="#3D474E" />
+    <!-- Neutral notices and confidence. -->
+    <SolidColorBrush x:Key="Info" Color="#3F4BA8" />
+    <!-- Tinted fill for an info state or tag. -->
+    <SolidColorBrush x:Key="InfoSubtle" Color="#243F4BA8" />
+    <!-- The edge of a pace span. -->
+    <SolidColorBrush x:Key="LanePaceBorder" Color="#613DDC97" />
+    <!-- A pace bowler’s span on the over timeline. -->
+    <SolidColorBrush x:Key="LanePaceFill" Color="#293DDC97" />
+    <!-- The edge of a spin span. -->
+    <SolidColorBrush x:Key="LaneSpinBorder" Color="#666AB0FF" />
+    <!-- A spinner’s span on the over timeline. -->
+    <SolidColorBrush x:Key="LaneSpinFill" Color="#296AB0FF" />
+    <!-- Full band: white at 30% over the pitch. -->
+    <SolidColorBrush x:Key="LengthFull" Color="#428DAFC6" />
+    <!-- Good length band: mint at 50%, the one band that carries the accent, because it is the emphasis. -->
+    <SolidColorBrush x:Key="LengthGood" Color="#425C86A2" />
+    <!-- The earlier gold marker on the good length. -->
+    <SolidColorBrush x:Key="LengthGoodMarker" Color="#E68A6410" />
+    <!-- Short band on the pitch (the farthest 30%): a dark shade over the pitch, as in the concept. -->
+    <SolidColorBrush x:Key="LengthShort" Color="#4231586F" />
+    <!-- Yorker band: white at 45%, the lightest. -->
+    <SolidColorBrush x:Key="LengthYorker" Color="#42BCD4E3" />
+    <!-- The second step of the grade ramp. -->
+    <SolidColorBrush x:Key="Lime" Color="#C9E265" />
+    <!-- The empty part of a bar. -->
+    <SolidColorBrush x:Key="MeterTrack" Color="#1710161A" />
+    <!-- A hard block, a wicket, a loss, an injury. -->
+    <SolidColorBrush x:Key="Negative" Color="#C0342F" />
+    <!-- A row that breaks a Law, such as a third fielder behind square. -->
+    <SolidColorBrush x:Key="NegativeRowFill" Color="#1AFF5D6C" />
+    <!-- Tinted fill for a negative state or tag. -->
+    <SolidColorBrush x:Key="NegativeSubtle" Color="#24C0342F" />
+    <!-- Edge of the drawn outfield. -->
+    <SolidColorBrush x:Key="OutfieldBorder" Color="#8FB394" />
+    <!-- Painted fill of the ground and the wagon wheel. -->
+    <SolidColorBrush x:Key="Outfield" Color="#CFE0CE" />
+    <!-- A delivery that scored runs, or a ball pip that was played: the concept's #2A3945. -->
+    <SolidColorBrush x:Key="PipRun" Color="#DFE3E6" />
+    <!-- The strip down the middle of the wagon wheel. -->
+    <SolidColorBrush x:Key="PitchStrip" Color="#C8B98A" />
+    <!-- The drawn pitch (the concept's #B9A77A). -->
+    <SolidColorBrush x:Key="PitchSurface" Color="#D8C79C" />
+    <!-- A rule that is met, a win, a good outcome. -->
+    <SolidColorBrush x:Key="Positive" Color="#14794A" />
+    <!-- Tinted fill for a positive state or tag. -->
+    <SolidColorBrush x:Key="PositiveSubtle" Color="#2414794A" />
+    <!-- The earned part of a star rating (gold). -->
+    <SolidColorBrush x:Key="RatingFill" Color="#8A6410" />
+    <!-- The unearned part of a star rating (the concept's #3A4853). -->
+    <SolidColorBrush x:Key="RatingTrack" Color="#2B10161A" />
+    <!-- The dimming scrim. -->
+    <SolidColorBrush x:Key="Scrim" Color="#7A0C1114" />
+    <!-- The start of the striker’s row gradient in At the crease, fading to clear by two-thirds of the row. -->
+    <SolidColorBrush x:Key="StrikerRowFill" Color="#293DDC97" />
+    <!-- Page background and the lowest step of the surface ramp (the concept's -bg). -->
+    <SolidColorBrush x:Key="SurfaceCanvas" Color="#E9ECEE" />
+    <!-- The top step: tag and pill grounds, inactive grade boxes, avatars, ladder cells (the concept's -panel3). -->
+    <SolidColorBrush x:Key="SurfaceOverlay" Color="#FFFFFF" />
+    <!-- Panels and cards (the concept's -panel). -->
+    <SolidColorBrush x:Key="SurfacePanel" Color="#F5F7F8" />
+    <!-- A table head band, a hovered row, the footer bar, a pressed control (the concept's -panel2). -->
+    <SolidColorBrush x:Key="SurfaceRaised" Color="#FFFFFF" />
+    <!-- Wells: text inputs and the translucent stat boxes. -->
+    <SolidColorBrush x:Key="SurfaceSunken" Color="#DFE3E6" />
+    <!-- Afghanistan's roundel fill, with a red ring (#d1262e). -->
+    <SolidColorBrush x:Key="TeamAfg" Color="#1A4A9E" />
+    <!-- Australia's roundel fill. -->
+    <SolidColorBrush x:Key="TeamAus" Color="#E6B000" />
+    <!-- Bangladesh's roundel fill, with a red ring. -->
+    <SolidColorBrush x:Key="TeamBan" Color="#006A4E" />
+    <!-- The side the manager runs. -->
+    <SolidColorBrush x:Key="TeamColor" Color="#116E72" />
+    <!-- England's roundel fill. -->
+    <SolidColorBrush x:Key="TeamEng" Color="#1E3D8F" />
+    <!-- India's roundel fill. -->
+    <SolidColorBrush x:Key="TeamInd" Color="#1F62C6" />
+    <!-- Ireland's roundel fill, with an orange ring (#ff883e). -->
+    <SolidColorBrush x:Key="TeamIre" Color="#13744A" />
+    <!-- New Zealand's roundel fill, with a light ring. -->
+    <SolidColorBrush x:Key="TeamNz" Color="#111111" />
+    <!-- Pakistan's roundel fill. -->
+    <SolidColorBrush x:Key="TeamPak" Color="#0E7A45" />
+    <!-- South Africa's roundel fill, with a gold ring. -->
+    <SolidColorBrush x:Key="TeamSa" Color="#0B6B47" />
+    <!-- Sri Lanka's roundel fill, with a gold ring. -->
+    <SolidColorBrush x:Key="TeamSl" Color="#1B3F96" />
+    <!-- West Indies' roundel fill. -->
+    <SolidColorBrush x:Key="TeamWi" Color="#7A1E3A" />
+    <!-- Zimbabwe's roundel fill, with a gold ring (#f2c200). -->
+    <SolidColorBrush x:Key="TeamZim" Color="#A51D2A" />
+    <!-- The concept has three text tiers, so in dark this is the same grey as text-muted. -->
+    <SolidColorBrush x:Key="TextFaint" Color="#67727A" />
+    <!-- Labels, units, sub-lines. -->
+    <SolidColorBrush x:Key="TextMuted" Color="#5C666D" />
+    <!-- Text on a filled accent surface. -->
+    <SolidColorBrush x:Key="TextOnAccent" Color="#FFFFFF" />
+    <!-- Second line inside a filled accent control (the concept sets it at 75% of the ink). -->
+    <SolidColorBrush x:Key="TextOnAccentMuted" Color="#D3ECEE" />
+    <!-- Text on a filled info surface (the VC box). -->
+    <SolidColorBrush x:Key="TextOnInfo" Color="#FFFFFF" />
+    <!-- Text on a filled negative surface (the wicket pip, a broken-rule mark). -->
+    <SolidColorBrush x:Key="TextOnNegative" Color="#FFFFFF" />
+    <!-- Text on a filled warning surface (Continue with a decision waiting). -->
+    <SolidColorBrush x:Key="TextOnWarning" Color="#FFFFFF" />
+    <!-- The thing being read. -->
+    <SolidColorBrush x:Key="TextPrimary" Color="#10161A" />
+    <!-- Supports the primary text. -->
+    <SolidColorBrush x:Key="TextSecondary" Color="#3D474E" />
+    <!-- Border of a warning-tinted surface: the Banner's warning tone (the board's final warning, P2-04). -->
+    <SolidColorBrush x:Key="WarningBorder" Color="#739A4A1A" />
+    <!-- Something is waiting or near a limit (the Continue button with a decision outstanding). -->
+    <SolidColorBrush x:Key="Warning" Color="#9A4A1A" />
+    <!-- A check or a row that needs fixing. -->
+    <SolidColorBrush x:Key="WarningRowFill" Color="#14FF8A3D" />
+    <!-- Tinted fill for a warning state or tag. -->
+    <SolidColorBrush x:Key="WarningSubtle" Color="#249A4A1A" />
+    <SolidColorBrush x:Key="ButtonPrimaryBackground" Color="#116E72" />
+    <SolidColorBrush x:Key="ButtonPrimaryBackgroundHover" Color="#0C585B" />
+    <SolidColorBrush x:Key="ButtonPrimaryText" Color="#FFFFFF" />
+    <SolidColorBrush x:Key="ButtonPrimaryBorder" Color="#116E72" />
+    <SolidColorBrush x:Key="ButtonEmphasisBackground" Color="#7221116E" />
+    <SolidColorBrush x:Key="ButtonEmphasisBackgroundHover" Color="#7221116E" />
+    <SolidColorBrush x:Key="ButtonEmphasisText" Color="#10161A" />
+    <SolidColorBrush x:Key="ButtonEmphasisBorder" Color="#7273116E" />
+    <SolidColorBrush x:Key="ButtonEmphasisBorderHover" Color="#116E72" />
+    <SolidColorBrush x:Key="ButtonDefaultBackground" Color="#00000000" />
+    <SolidColorBrush x:Key="ButtonDefaultBackgroundHover" Color="#FFFFFF" />
+    <SolidColorBrush x:Key="ButtonDefaultText" Color="#10161A" />
+    <SolidColorBrush x:Key="ButtonDefaultBorder" Color="#B4BDC3" />
+    <SolidColorBrush x:Key="ButtonQuietBackground" Color="#00000000" />
+    <SolidColorBrush x:Key="ButtonQuietBackgroundHover" Color="#FFFFFF" />
+    <SolidColorBrush x:Key="ButtonQuietText" Color="#5C666D" />
+    <SolidColorBrush x:Key="ButtonQuietTextHover" Color="#10161A" />
+    <SolidColorBrush x:Key="ButtonQuietBorder" Color="#00000000" />
+    <SolidColorBrush x:Key="ButtonDangerBackground" Color="#00000000" />
+    <SolidColorBrush x:Key="ButtonDangerBackgroundHover" Color="#2F24C034" />
+    <SolidColorBrush x:Key="ButtonDangerText" Color="#C0342F" />
+    <SolidColorBrush x:Key="ButtonDangerBorder" Color="#C0342F" />
+    <SolidColorBrush x:Key="ButtonAlertBackground" Color="#9A4A1A" />
+    <SolidColorBrush x:Key="ButtonAlertBackgroundHover" Color="#9A4A1A" />
+    <SolidColorBrush x:Key="ButtonAlertText" Color="#FFFFFF" />
+    <SolidColorBrush x:Key="ButtonAlertBorder" Color="#9A4A1A" />
+    <SolidColorBrush x:Key="CardBackground" Color="#F5F7F8" />
+    <SolidColorBrush x:Key="CardBorder" Color="#D2D8DC" />
+    <SolidColorBrush x:Key="CardBorderWarning" Color="#9A4A1A" />
+    <SolidColorBrush x:Key="CardBorderNegative" Color="#C0342F" />
+    <SolidColorBrush x:Key="CardTitle" Color="#10161A" />
+    <SolidColorBrush x:Key="CardBody" Color="#3D474E" />
+    <SolidColorBrush x:Key="CheckboxBorder" Color="#B4BDC3" />
+    <SolidColorBrush x:Key="CheckboxBackgroundOn" Color="#116E72" />
+    <SolidColorBrush x:Key="CheckboxBorderOn" Color="#116E72" />
+    <SolidColorBrush x:Key="CheckboxCheckOn" Color="#FFFFFF" />
+    <SolidColorBrush x:Key="DividerRule" Color="#E2E6E9" />
+    <SolidColorBrush x:Key="DividerSection" Color="#D2D8DC" />
+    <SolidColorBrush x:Key="DotColor" Color="#116E72" />
+    <SolidColorBrush x:Key="FocusIndicatorColor" Color="#8A6410" />
+    <SolidColorBrush x:Key="GradePillHighBackground" Color="#116E72" />
+    <SolidColorBrush x:Key="GradePillHighText" Color="#FFFFFF" />
+    <SolidColorBrush x:Key="GradePillMidBackground" Color="#C9E265" />
+    <SolidColorBrush x:Key="GradePillMidText" Color="#141A04" />
+    <SolidColorBrush x:Key="GradePillLowBackground" Color="#6E7B57" />
+    <SolidColorBrush x:Key="GradePillLowText" Color="#F1F5E6" />
+    <SolidColorBrush x:Key="GradePillPoorBackground" Color="#FFFFFF" />
+    <SolidColorBrush x:Key="GradePillPoorText" Color="#3D474E" />
+    <SolidColorBrush x:Key="IconButtonBackgroundHover" Color="#FFFFFF" />
+    <SolidColorBrush x:Key="IconButtonTextHover" Color="#10161A" />
+    <SolidColorBrush x:Key="IconButtonBorderedText" Color="#3D474E" />
+    <SolidColorBrush x:Key="IconButtonText" Color="#5C666D" />
+    <SolidColorBrush x:Key="LinkText" Color="#116E72" />
+    <SolidColorBrush x:Key="LinkTextHover" Color="#0C585B" />
+    <SolidColorBrush x:Key="PipBackground" Color="#FFFFFF" />
+    <SolidColorBrush x:Key="PipText" Color="#3D474E" />
+    <SolidColorBrush x:Key="PipRunBackground" Color="#DFE3E6" />
+    <SolidColorBrush x:Key="PipRunText" Color="#10161A" />
+    <SolidColorBrush x:Key="PipBoundaryBackground" Color="#116E72" />
+    <SolidColorBrush x:Key="PipBoundaryText" Color="#FFFFFF" />
+    <SolidColorBrush x:Key="PipWicketBackground" Color="#C0342F" />
+    <SolidColorBrush x:Key="PipWicketText" Color="#FFFFFF" />
+    <SolidColorBrush x:Key="PipExtraBackground" Color="#A8243F4B" />
+    <SolidColorBrush x:Key="PipExtraText" Color="#3F4BA8" />
+    <SolidColorBrush x:Key="PipPendingBorder" Color="#B4BDC3" />
+    <SolidColorBrush x:Key="SegmentItemTextColor" Color="#3D474E" />
+    <SolidColorBrush x:Key="SegmentItemTextBackgroundHover" Color="#FFFFFF" />
+    <SolidColorBrush x:Key="SegmentItemTextColorHover" Color="#10161A" />
+    <SolidColorBrush x:Key="SegmentItemTextBackgroundOn" Color="#116E72" />
+    <SolidColorBrush x:Key="SegmentItemTextColorOn" Color="#FFFFFF" />
+    <SolidColorBrush x:Key="SegmentItemIconBackgroundHover" Color="#FFFFFF" />
+    <SolidColorBrush x:Key="SegmentItemIconBackgroundOn" Color="#973D3DDC" />
+    <SolidColorBrush x:Key="SegmentItemTabEdgeOn" Color="#116E72" />
+    <SolidColorBrush x:Key="SegmentItemTabColor" Color="#5C666D" />
+    <SolidColorBrush x:Key="SwitchTrackBackground" Color="#FFFFFF" />
+    <SolidColorBrush x:Key="SwitchTrackBorder" Color="#B4BDC3" />
+    <SolidColorBrush x:Key="SwitchTrackBackgroundOn" Color="#7221116E" />
+    <SolidColorBrush x:Key="SwitchTrackBorderOn" Color="#116E72" />
+    <SolidColorBrush x:Key="SwitchThumbColor" Color="#5C666D" />
+    <SolidColorBrush x:Key="SwitchThumbColorOn" Color="#116E72" />
+    <SolidColorBrush x:Key="SwitchLabelColor" Color="#10161A" />
+</ResourceDictionary>

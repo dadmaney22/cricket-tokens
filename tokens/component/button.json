@@ -1,0 +1,62 @@
+{
+  "button": {
+    "$description": "The Button atom. Every value is a reference to a semantic token: a component decides which role a colour plays for it, never which colour.",
+    "padding": {
+      "regular": { "$type": "spacing", "$value": "{pad.control}" },
+      "small": { "$type": "spacing", "$value": "{pad.tight}" }
+    },
+    "radius": { "$type": "dimension", "$value": "{radius.medium}" },
+    "gap": { "$type": "dimension", "$value": "{space.2}" },
+    "border-width": { "$type": "dimension", "$value": "{border.width}" },
+    "font-size": {
+      "regular": { "$type": "dimension", "$value": "{font.table}" },
+      "small": { "$type": "dimension", "$value": "{font.caption}" }
+    },
+    "font-weight": { "$type": "fontWeight", "$value": "{font-weight.semibold}" },
+    "disabled-opacity": { "$type": "number", "$value": "{opacity.disabled}" },
+    "primary": {
+      "$description": "The one action a screen exists for. At most one per screen.",
+      "background": { "$type": "color", "$value": "{color.accent.default}" },
+      "background-hover": { "$type": "color", "$value": "{color.accent.hover}" },
+      "text": { "$type": "color", "$value": "{color.text.on.accent.default}" },
+      "border": { "$type": "color", "$value": "{color.accent.default}" }
+    },
+    "emphasis": {
+      "$description": "A lead that is not the one primary action: the accent's tint and edge, with ordinary ink.",
+      "background": { "$type": "color", "$value": "{color.accent.subtle}" },
+      "background-hover": { "$type": "color", "$value": "{color.accent.subtle}" },
+      "text": { "$type": "color", "$value": "{color.text.primary}" },
+      "border": { "$type": "color", "$value": "{color.accent.border}" },
+      "border-hover": { "$type": "color", "$value": "{color.accent.default}" }
+    },
+    "default": {
+      "$description": "Every other action, secondary ones included.",
+      "background": { "$type": "color", "$value": "{palette.transparent}" },
+      "background-hover": { "$type": "color", "$value": "{color.surface.overlay}" },
+      "text": { "$type": "color", "$value": "{color.text.primary}" },
+      "border": { "$type": "color", "$value": "{color.border.strong}" }
+    },
+    "quiet": {
+      "$description": "Text only, beside content it must not compete with.",
+      "background": { "$type": "color", "$value": "{palette.transparent}" },
+      "background-hover": { "$type": "color", "$value": "{color.surface.overlay}" },
+      "text": { "$type": "color", "$value": "{color.text.muted}" },
+      "text-hover": { "$type": "color", "$value": "{color.text.primary}" },
+      "border": { "$type": "color", "$value": "{palette.transparent}" }
+    },
+    "danger": {
+      "$description": "An action that loses something: Declare, Leave the match.",
+      "background": { "$type": "color", "$value": "{palette.transparent}" },
+      "background-hover": { "$type": "color", "$value": "{color.negative.subtle}" },
+      "text": { "$type": "color", "$value": "{color.negative.default}" },
+      "border": { "$type": "color", "$value": "{color.negative.default}" }
+    },
+    "alert": {
+      "$description": "The primary action when a decision is waiting.",
+      "background": { "$type": "color", "$value": "{color.cta.alert.default}" },
+      "background-hover": { "$type": "color", "$value": "{color.cta.alert.default}" },
+      "text": { "$type": "color", "$value": "{color.cta.alert.text}" },
+      "border": { "$type": "color", "$value": "{color.cta.alert.default}" }
+    }
+  }
+}

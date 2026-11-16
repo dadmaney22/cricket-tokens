@@ -1,0 +1,34 @@
+import { Meta } from '@storybook/addon-docs/blocks';
+
+<Meta title="Kit/About the kit" />
+
+# The whole kit, on generated tokens
+
+Everything under **Kit** is the game's real component kit: 116 React components and their
+stylesheet, copied unmodified from the design system by `npm run sync-kit`. The kit was built
+against a hand-written `tokens.css`. Here that file is not loaded at all; the kit's `bundle.css`
+reads only `build/css/`, the output of this pipeline.
+
+So every page under **Kit** is a test. If a token were missing or misnamed, a component would lose
+its colour or its spacing, silently, because the browser drops a declaration whose variable is
+undefined. `npm run coverage` lists every variable the kit reads and where it now comes from:
+all 198 are defined (see **Pipeline → Kit coverage**).
+
+## How the stories are made
+
+The kit ships a preview page per component, a script written against a global
+(`window.CricketManagerDesignSystem_9ca33b`) that mounts one element with `ReactDOM.createRoot`.
+`scripts/sync-kit.mjs` turns each into a story without touching it: the script runs inside a
+render function, with a stand-in `createRoot` that hands the element back instead of mounting it.
+The page's own `<style>` is scoped to the story so two previews on one page cannot restyle each
+other. 116 previews are scripts; the three brand pages are static markup.
+
+Switch the theme in the toolbar on any of them: the kit follows, because it reads semantic tokens
+and the attribute swaps them.
+
+## Why both this and the rebuilt components
+
+**Components** holds three components rebuilt from scratch on the component tier, to show the
+tier in use. **Kit** shows the pipeline carrying an existing design system, which is the harder
+and more common job: tokens are rarely introduced before the components, and a token pipeline
+that cannot take over an existing stylesheet is not much use.

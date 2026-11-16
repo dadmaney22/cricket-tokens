@@ -1,0 +1,223 @@
+{
+  "chip": {
+    "$description": "The Chip atom: a filled, fully rounded label in one of six tones, or an action chip that gains an edge on hover.",
+    "padding": {
+      "$type": "spacing",
+      "$value": "{pad.tight}",
+      "$extensions": {
+        "cricket.tokens": {
+          "kit": {
+            "selector": ".cm-chip",
+            "property": "padding"
+          }
+        }
+      }
+    },
+    "gap": {
+      "$type": "dimension",
+      "$value": "{space.2}",
+      "$extensions": {
+        "cricket.tokens": {
+          "kit": {
+            "selector": ".cm-chip",
+            "property": "gap"
+          }
+        }
+      }
+    },
+    "radius": {
+      "$type": "dimension",
+      "$value": "{radius.pill}",
+      "$extensions": {
+        "cricket.tokens": {
+          "kit": {
+            "selector": ".cm-chip",
+            "property": "border-radius"
+          }
+        }
+      }
+    },
+    "neutral": {
+      "background": {
+        "$type": "color",
+        "$value": "{color.surface.overlay}",
+        "$extensions": {
+          "cricket.tokens": {
+            "kit": {
+              "selector": ".cm-chip.neutral",
+              "property": "background"
+            }
+          }
+        }
+      },
+      "text": {
+        "$type": "color",
+        "$value": "{color.text.secondary}",
+        "$extensions": {
+          "cricket.tokens": {
+            "kit": {
+              "selector": ".cm-chip.neutral",
+              "property": "color"
+            }
+          }
+        }
+      }
+    },
+    "accent": {
+      "background": {
+        "$type": "color",
+        "$value": "{color.accent.subtle}",
+        "$extensions": {
+          "cricket.tokens": {
+            "kit": {
+              "selector": ".cm-chip.accent",
+              "property": "background"
+            }
+          }
+        }
+      },
+      "text": {
+        "$type": "color",
+        "$value": "{color.accent.default}",
+        "$extensions": {
+          "cricket.tokens": {
+            "kit": {
+              "selector": ".cm-chip.accent",
+              "property": "color"
+            }
+          }
+        }
+      }
+    },
+    "positive": {
+      "background": {
+        "$type": "color",
+        "$value": "{color.positive.subtle}",
+        "$extensions": {
+          "cricket.tokens": {
+            "kit": {
+              "selector": ".cm-chip.positive",
+              "property": "background"
+            }
+          }
+        }
+      },
+      "text": {
+        "$type": "color",
+        "$value": "{color.positive.default}",
+        "$extensions": {
+          "cricket.tokens": {
+            "kit": {
+              "selector": ".cm-chip.positive",
+              "property": "color"
+            }
+          }
+        }
+      }
+    },
+    "negative": {
+      "background": {
+        "$type": "color",
+        "$value": "{color.negative.subtle}",
+        "$extensions": {
+          "cricket.tokens": {
+            "kit": {
+              "selector": ".cm-chip.negative",
+              "property": "background"
+            }
+          }
+        }
+      },
+      "text": {
+        "$type": "color",
+        "$value": "{color.negative.default}",
+        "$extensions": {
+          "cricket.tokens": {
+            "kit": {
+              "selector": ".cm-chip.negative",
+              "property": "color"
+            }
+          }
+        }
+      }
+    },
+    "warning": {
+      "background": {
+        "$type": "color",
+        "$value": "{color.warning.subtle}",
+        "$extensions": {
+          "cricket.tokens": {
+            "kit": {
+              "selector": ".cm-chip.warning",
+              "property": "background"
+            }
+          }
+        }
+      },
+      "text": {
+        "$type": "color",
+        "$value": "{color.warning.default}",
+        "$extensions": {
+          "cricket.tokens": {
+            "kit": {
+              "selector": ".cm-chip.warning",
+              "property": "color"
+            }
+          }
+        }
+      }
+    },
+    "info": {
+      "background": {
+        "$type": "color",
+        "$value": "{color.info.subtle}",
+        "$extensions": {
+          "cricket.tokens": {
+            "kit": {
+              "selector": ".cm-chip.info",
+              "property": "background"
+            }
+          }
+        }
+      },
+      "text": {
+        "$type": "color",
+        "$value": "{color.info.default}",
+        "$extensions": {
+          "cricket.tokens": {
+            "kit": {
+              "selector": ".cm-chip.info",
+              "property": "color"
+            }
+          }
+        }
+      }
+    },
+    "action": {
+      "background-hover": {
+        "$type": "color",
+        "$value": "{color.surface.overlay}",
+        "$extensions": {
+          "cricket.tokens": {
+            "kit": {
+              "selector": ".cm-chip.action:hover",
+              "property": "background"
+            }
+          }
+        }
+      },
+      "text-hover": {
+        "$type": "color",
+        "$value": "{color.text.primary}",
+        "$extensions": {
+          "cricket.tokens": {
+            "kit": {
+              "selector": ".cm-chip.action:hover",
+              "property": "color"
+            }
+          }
+        }
+      }
+    }
+  }
+}

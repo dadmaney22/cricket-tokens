@@ -1,0 +1,8 @@
+{
+  "focus-indicator": {
+    "$description": "The keyboard focus ring every interactive component shares: solid gold, 2px, offset 2px. Gold because no state colour uses it, so focus never reads as a status.",
+    "color": { "$type": "color", "$value": "{color.focus.ring.default}" },
+    "width": { "$type": "dimension", "$value": "{focus.ring.width}" },
+    "offset": { "$type": "dimension", "$value": "{focus.ring.offset}" }
+  }
+}

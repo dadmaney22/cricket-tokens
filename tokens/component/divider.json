@@ -1,0 +1,41 @@
+{
+  "divider": {
+    "$description": "The Divider atom: a rule within one structure, or a heavier line between sections.",
+    "thickness": {
+      "$type": "dimension",
+      "$value": "{border.width}",
+      "$extensions": {
+        "cricket.tokens": {
+          "kit": {
+            "selector": ".cm-divider",
+            "property": "height"
+          }
+        }
+      }
+    },
+    "rule": {
+      "$type": "color",
+      "$value": "{color.divider}",
+      "$extensions": {
+        "cricket.tokens": {
+          "kit": {
+            "selector": ".cm-divider.rule",
+            "property": "background"
+          }
+        }
+      }
+    },
+    "section": {
+      "$type": "color",
+      "$value": "{color.border.default}",
+      "$extensions": {
+        "cricket.tokens": {
+          "kit": {
+            "selector": ".cm-divider.section",
+            "property": "background"
+          }
+        }
+      }
+    }
+  }
+}

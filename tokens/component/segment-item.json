@@ -1,0 +1,143 @@
+{
+  "segment-item": {
+    "$description": "One item of a segmented control, a tab row or a page row. Selection is a fill in a segmented control and an accent edge in a tab row.",
+    "text": {
+      "padding": {
+        "$type": "spacing",
+        "$value": "{pad.toggle}",
+        "$extensions": {
+          "cricket.tokens": {
+            "kit": {
+              "selector": ".cm-segitem.text",
+              "property": "padding"
+            }
+          }
+        }
+      },
+      "font-size": {
+        "$type": "dimension",
+        "$value": "{font.caption}",
+        "$extensions": {
+          "cricket.tokens": {
+            "kit": {
+              "selector": ".cm-segitem.text",
+              "property": "font-size"
+            }
+          }
+        }
+      },
+      "color": {
+        "$type": "color",
+        "$value": "{color.text.secondary}",
+        "$extensions": {
+          "cricket.tokens": {
+            "kit": {
+              "selector": ".cm-segitem.text",
+              "property": "color"
+            }
+          }
+        }
+      },
+      "background-hover": {
+        "$type": "color",
+        "$value": "{color.surface.overlay}",
+        "$extensions": {
+          "cricket.tokens": {
+            "kit": {
+              "selector": ".cm-segitem.text:hover",
+              "property": "background"
+            }
+          }
+        }
+      },
+      "color-hover": {
+        "$type": "color",
+        "$value": "{color.text.primary}",
+        "$extensions": {
+          "cricket.tokens": {
+            "kit": {
+              "selector": ".cm-segitem.text:hover",
+              "property": "color"
+            }
+          }
+        }
+      },
+      "background-on": {
+        "$type": "color",
+        "$value": "{color.accent.default}",
+        "$extensions": {
+          "cricket.tokens": {
+            "kit": {
+              "selector": ".cm-segitem.text.on",
+              "property": "background"
+            }
+          }
+        }
+      },
+      "color-on": {
+        "$type": "color",
+        "$value": "{color.text.on.accent.default}",
+        "$extensions": {
+          "cricket.tokens": {
+            "kit": {
+              "selector": ".cm-segitem.text.on",
+              "property": "color"
+            }
+          }
+        }
+      }
+    },
+    "icon": {
+      "background-hover": {
+        "$type": "color",
+        "$value": "{color.surface.raised}",
+        "$extensions": {
+          "cricket.tokens": {
+            "kit": {
+              "selector": ".cm-segitem.icon:hover",
+              "property": "background"
+            }
+          }
+        }
+      },
+      "background-on": {
+        "$type": "color",
+        "$value": "{color.accent.selected.fill}",
+        "$extensions": {
+          "cricket.tokens": {
+            "kit": {
+              "selector": ".cm-segitem.icon.on",
+              "property": "background"
+            }
+          }
+        }
+      }
+    },
+    "tab": {
+      "edge-on": {
+        "$type": "color",
+        "$value": "{color.accent.default}",
+        "$extensions": {
+          "cricket.tokens": {
+            "kit": {
+              "selector": ".cm-segitem.tab.on",
+              "property": "border-bottom-color"
+            }
+          }
+        }
+      },
+      "color": {
+        "$type": "color",
+        "$value": "{color.text.muted}",
+        "$extensions": {
+          "cricket.tokens": {
+            "kit": {
+              "selector": ".cm-segitem.tab",
+              "property": "color"
+            }
+          }
+        }
+      }
+    }
+  }
+}

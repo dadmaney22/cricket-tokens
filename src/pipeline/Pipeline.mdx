@@ -1,0 +1,46 @@
+import { Meta } from '@storybook/addon-docs/blocks';
+
+<Meta title="Pipeline/How it builds" />
+
+# How it builds
+
+```bash
+npm run import         # source/tokens.json → tokens/ (three tiers, DTCG)
+npm run build:tokens   # tokens/ → build/ (Style Dictionary)
+npm run check          # build/avalonia → drift report against the app
+npm run storybook      # builds tokens, then serves this
+```
+
+## Style Dictionary, extended
+
+Style Dictionary 5 reads DTCG natively and resolves references. Five things it does not know are
+registered in `scripts/build.mjs`:
+
+| Extension | Kind | Why |
+|---|---|---|
+| `name/cricket/kebab`, `name/cricket/pascal` | name transform | The generated names must be the ones both consumers already use: `--surface-panel` in the kit, `SurfacePanel` in the app. Drops the `color` namespace and a trailing `default`. |
+| `color/cricket/css`, `color/cricket/xaml` | transitive value transform | Applies Tokens Studio's alpha modifier after the reference resolves. Writes `rgba()` for CSS and `#AARRGGBB` for XAML, whose alpha comes first. |
+| `size/cricket/xaml` | transitive value transform | Avalonia has no units, and a padding becomes a `Thickness`, ordered left, top, right, bottom: the reverse of CSS's top-first. Getting that wrong swaps every control's padding silently. |
+| `typography/cricket/css` | transitive value transform | The `font` shorthand without letter-spacing, on purpose (see Typography). |
+| `avalonia/resource-dictionary` | format | XAML as an output language: a brush, a `Thickness`, a `CornerRadius` or a `x:Double` by token type, and a build failure if two tokens generate one key. |
+
+**Warnings fail the build.** The CSS platform is the one exception, and only because its single
+expected warning, "a reference points outside this file", is the design: themed files refer into
+`primitives.css`.
+
+## One build per theme
+
+Themes are files, not modes: the semantic colour tier exists twice with identical paths, and the
+build runs once per theme with one of them in the source. Primitives and dimensions are the same
+in both and are written once. This is the arrangement Tokens Studio's `$themes.json` describes, so
+the same files load in the Figma plugin with the same two themes.
+
+## Outputs
+
+| File | For |
+|---|---|
+| `build/css/primitives.css` | The primitive tier, at `:root` |
+| `build/css/dark.css`, `light.css` | Semantic and component tiers per theme, scoped to `[data-theme]`, with `var()` references kept |
+| `build/avalonia/Tokens.axaml` | The one file the app merges: shared resources, and each theme under `ThemeDictionaries` |
+| `build/avalonia/Theme.*.axaml`, `Resources.axaml` | What it merges |
+| `build/js/tokens.*.json`, `token-names.d.ts` | A flat map for scripts, and a type that makes a misspelt token name a compile error |

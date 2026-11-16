@@ -1,0 +1,25 @@
+{
+  "tokenSetOrder": [
+    "primitive/palette",
+    "primitive/dimension",
+    "primitive/font-weight",
+    "semantic/dimension",
+    "semantic/typography",
+    "semantic/color.dark",
+    "semantic/color.light",
+    "component/button",
+    "component/card",
+    "component/checkbox",
+    "component/chip",
+    "component/divider",
+    "component/dot",
+    "component/focus",
+    "component/grade-pill",
+    "component/icon-button",
+    "component/link",
+    "component/pip",
+    "component/segment-item",
+    "component/switch",
+    "component/tag"
+  ]
+}

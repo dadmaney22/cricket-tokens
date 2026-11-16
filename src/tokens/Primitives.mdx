@@ -1,0 +1,35 @@
+import { Meta } from '@storybook/addon-docs/blocks';
+import { Palette, DimensionScale } from '../docs/blocks.jsx';
+
+<Meta title="Tokens/Primitives" />
+
+# Primitives
+
+The source this was built from had no primitive tier. It named every colour by its role
+(`surface-panel`, `accent-subtle`) and stored the raw value there, so the same mint appeared as a
+hex in four tokens and as an `rgba()` in six more, and nothing said they were the same colour.
+
+`scripts/import-source.mjs` recovers the tier:
+
+1. **Every distinct colour becomes one palette entry.** Transparency is not a new colour: the
+   accent at 13% is `palette.mint.200` with Tokens Studio's alpha modifier on the semantic token,
+   so the relationship survives.
+2. **Families come from OKLCH hue**, with band edges placed in the gaps between this palette's
+   clusters. A colour is neutral when its chroma is low both absolutely and relative to its
+   lightness. The second test matters at the dark end, where `#1a0b02` (text on a warning fill)
+   has the chroma of a grey but is plainly a dark orange.
+3. **Steps come from OKLab lightness**: 0 is white, 1000 is black, so `200` means the same
+   lightness in every family. Two colours close in lightness take the nearest free step after,
+   so the numbers always sort in lightness order.
+
+## Palette
+
+<Palette />
+
+## Dimension scale
+
+Every pixel value in the system, with the semantic tokens that use it. Values off the 4px grid
+are marked: each one is a deliberate optical correction in the source, and seeing them together
+is the quickest way to tell whether there are too many.
+
+<DimensionScale />

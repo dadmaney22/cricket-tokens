@@ -1,0 +1,813 @@
+{
+  "color": {
+    "accent": {
+      "border": {
+        "$description": "Border of an accent-tinted surface: the card of the side you manage on match day.",
+        "$extensions": {
+          "studio.tokens": {
+            "modify": {
+              "space": "srgb",
+              "type": "alpha",
+              "value": 0.45
+            }
+          }
+        },
+        "$type": "color",
+        "$value": "{palette.mint.200}"
+      },
+      "default": {
+        "$description": "The one accent: the current selection and the primary action. Mint in dark. Dark 10.2:1 on surface-panel, clears 4.5:1 on every surface. Light 5.6:1 on surface-panel, clears 4.5:1 on every surface. The light theme was not part of the concept and keeps its old teal, so it no longer matches the dark accent.",
+        "$type": "color",
+        "$value": "{palette.mint.200}"
+      },
+      "hover": {
+        "$description": "Hover state of the accent (the concept's #6BE8B2). Dark 11.9:1 on surface-panel, clears 4.5:1 on every surface. Light 7.6:1 on surface-panel, clears 4.5:1 on every surface.",
+        "$type": "color",
+        "$value": "{palette.mint.150}"
+      },
+      "press": {
+        "$description": "Pressed state. The concept has no pressed colour, so in dark it equals the accent rather than inventing one.",
+        "$type": "color",
+        "$value": "{palette.mint.200}"
+      },
+      "selected": {
+        "fill": {
+          "$description": "A selected spell, a selected field-lane span, a chosen picture card. The accent at 24%, stronger than accent-subtle because the thing is chosen, not hovered. Light theme: not checked, inherits dark.",
+          "$extensions": {
+            "studio.tokens": {
+              "modify": {
+                "space": "srgb",
+                "type": "alpha",
+                "value": 0.239
+              }
+            }
+          },
+          "$type": "color",
+          "$value": "{palette.mint.200}"
+        }
+      },
+      "subtle": {
+        "$description": "Tinted fill behind a selected item, a tag or a switch that is on (the concept's --accent-soft).",
+        "$extensions": {
+          "studio.tokens": {
+            "modify": {
+              "space": "srgb",
+              "type": "alpha",
+              "value": 0.13
+            }
+          }
+        },
+        "$type": "color",
+        "$value": "{palette.mint.200}"
+      }
+    },
+    "attr": {
+      "key": {
+        "fill": {
+          "$description": "The tint behind a key attribute for the selected role, with a 3px accent edge.",
+          "$extensions": {
+            "studio.tokens": {
+              "modify": {
+                "space": "srgb",
+                "type": "alpha",
+                "value": 0.09
+              }
+            }
+          },
+          "$type": "color",
+          "$value": "{palette.mint.200}"
+        }
+      }
+    },
+    "ball": {
+      "1": {
+        "$description": "Ball 1 of an over (Okabe-Ito). The ball key is kept from the earlier system. The concept's pitch drawing numbers its four balls in a different order (orange, sky, green, yellow), which this key does not follow.",
+        "$type": "color",
+        "$value": "{palette.sky.260}"
+      },
+      "2": {
+        "$description": "Ball 2 of an over (Okabe-Ito orange).",
+        "$type": "color",
+        "$value": "{palette.gold.250}"
+      },
+      "3": {
+        "$description": "Ball 3 of an over (Okabe-Ito green; the dark theme lifts it).",
+        "$type": "color",
+        "$value": "{palette.mint.300}"
+      },
+      "4": {
+        "$description": "Ball 4 of an over (Okabe-Ito yellow).",
+        "$type": "color",
+        "$value": "{palette.yellow.100}"
+      },
+      "5": {
+        "$description": "Ball 5 of an over (Okabe-Ito pink).",
+        "$type": "color",
+        "$value": "{palette.pink.300}"
+      },
+      "6": {
+        "$description": "Ball 6 of an over (Okabe-Ito vermilion).",
+        "$type": "color",
+        "$value": "{palette.vermilion.350}"
+      }
+    },
+    "border": {
+      "default": {
+        "$description": "Card and row borders (the concept's --line). On panel: 1.27:1, deliberately faint.",
+        "$type": "color",
+        "$value": "{palette.slate.710}"
+      },
+      "strong": {
+        "$description": "Control borders: buttons, segmented groups, the tools group, switches (the concept's --line2). On panel: 1.57:1, below 3:1 by the concept's design; never use a border to carry meaning on its own.",
+        "$type": "color",
+        "$value": "{palette.slate.650}"
+      }
+    },
+    "certainty": {
+      "band": {
+        "$description": "The band behind a range: the accent at 22%.",
+        "$extensions": {
+          "studio.tokens": {
+            "modify": {
+              "space": "srgb",
+              "type": "alpha",
+              "value": 0.22
+            }
+          }
+        },
+        "$type": "color",
+        "$value": "{palette.mint.200}"
+      }
+    },
+    "chart": {
+      "area": {
+        "info": {
+          "$description": "The area under the opposition’s line on an innings chart. Info at 12%. Light theme: not checked, inherits dark.",
+          "$extensions": {
+            "studio.tokens": {
+              "modify": {
+                "space": "srgb",
+                "type": "alpha",
+                "value": 0.122
+              }
+            }
+          },
+          "$type": "color",
+          "$value": "{palette.blue.250}"
+        }
+      }
+    },
+    "cta": {
+      "alert": {
+        "default": {
+          "$description": "Fill of Continue when a decision is waiting. Warning rather than negative, because negative is a hard block. The label changes with it: colour is never alone.",
+          "$type": "color",
+          "$value": "{color.warning.default}"
+        },
+        "text": {
+          "$description": "Text on the alerting Continue button.",
+          "$type": "color",
+          "$value": "{color.text.on.warning}"
+        }
+      }
+    },
+    "divider": {
+      "$description": "Rule between rows inside one structure. The concept uses the same line colour as the card border.",
+      "$type": "color",
+      "$value": "{palette.slate.710}"
+    },
+    "fielding": {
+      "circle": {
+        "$description": "The boundary and fielding circle lines on the ground (white at 28%; the dashed 30-yard ring is 22%).",
+        "$extensions": {
+          "studio.tokens": {
+            "modify": {
+              "space": "srgb",
+              "type": "alpha",
+              "value": 0.28
+            }
+          }
+        },
+        "$type": "color",
+        "$value": "{palette.white}"
+      }
+    },
+    "focus": {
+      "ring": {
+        "default": {
+          "$description": "The keyboard focus ring, solid, 2px, offset 2px. Gold, the opposite temperature to the mint accent, so focused and selected never look alike. Dark 9.3:1 on surface-panel, clears 3.0:1 on every surface. Light 5.0:1 on surface-panel, clears 3.0:1 on every surface.",
+          "$type": "color",
+          "$value": "{palette.gold.200}"
+        },
+        "muted": {
+          "$description": "The focus ring at 35% opacity.",
+          "$extensions": {
+            "studio.tokens": {
+              "modify": {
+                "space": "srgb",
+                "type": "alpha",
+                "value": 0.35
+              }
+            }
+          },
+          "$type": "color",
+          "$value": "{palette.gold.200}"
+        }
+      }
+    },
+    "form": {
+      "low": {
+        "$description": "Third step of the form strip's squares (concept.css draws it #7F8A5E, not the pill's olive). On the panel: 4.9:1 (non-text 3:1).",
+        "$type": "color",
+        "$value": "{palette.olive.400}"
+      },
+      "poor": {
+        "$description": "Bottom step of the form strip's squares: red here, where the grade pill's bottom step is a quiet grey. The concept makes this difference, so it is kept; the square is paired with the printed score.",
+        "$type": "color",
+        "$value": "{color.negative.default}"
+      }
+    },
+    "gauge": {
+      "cell": {
+        "$description": "An empty cell of a SegmentGauge or an ApproachStepper.",
+        "$extensions": {
+          "studio.tokens": {
+            "modify": {
+              "space": "srgb",
+              "type": "alpha",
+              "value": 0.08
+            }
+          }
+        },
+        "$type": "color",
+        "$value": "{palette.white}"
+      }
+    },
+    "grade": {
+      "high": {
+        "default": {
+          "$description": "Top band of the grade ramp (g1): a graded pill, a graded attribute figure, a form square. Never the only signal: the figure is always printed.",
+          "$type": "color",
+          "$value": "{color.accent.default}"
+        },
+        "text": {
+          "$description": "Text on a g1 fill. 10.7:1 on its fill",
+          "$type": "color",
+          "$value": "{color.text.on.accent.default}"
+        }
+      },
+      "low": {
+        "default": {
+          "$description": "Third band (g3), an olive. The form strip uses form-low for the same step because the concept draws squares in a slightly lighter olive.",
+          "$type": "color",
+          "$value": "{palette.olive.450}"
+        },
+        "text": {
+          "$description": "Text on a g3 fill. 4.1:1 on its fill (misses 4.5:1) FLAGGED: the concept's own pair, under 4.5:1; the number is 12px at 700 and is always also printed, so it is kept as drawn.",
+          "$type": "color",
+          "$value": "{palette.slate.60}"
+        }
+      },
+      "mid": {
+        "default": {
+          "$description": "Second band (g2).",
+          "$type": "color",
+          "$value": "{color.lime}"
+        },
+        "text": {
+          "$description": "Text on a g2 fill. 12.3:1 on its fill",
+          "$type": "color",
+          "$value": "{palette.olive.800}"
+        }
+      },
+      "poor": {
+        "default": {
+          "$description": "Bottom band (g4): the panel's top step, so a poor figure is the quietest thing in the row rather than a red one.",
+          "$type": "color",
+          "$value": "{color.surface.overlay}"
+        },
+        "text": {
+          "$description": "Text on a g4 fill. 7.3:1 on its fill",
+          "$type": "color",
+          "$value": "{color.text.secondary}"
+        }
+      }
+    },
+    "info": {
+      "default": {
+        "$description": "Neutral notices and confidence. Dark 8.0:1 on surface-panel, clears 4.5:1 on every surface. Light 7.0:1 on surface-panel, clears 4.5:1 on every surface.",
+        "$type": "color",
+        "$value": "{palette.blue.250}"
+      },
+      "subtle": {
+        "$description": "Tinted fill for an info state or tag.",
+        "$extensions": {
+          "studio.tokens": {
+            "modify": {
+              "space": "srgb",
+              "type": "alpha",
+              "value": 0.14
+            }
+          }
+        },
+        "$type": "color",
+        "$value": "{palette.blue.250}"
+      }
+    },
+    "lane": {
+      "pace": {
+        "border": {
+          "$description": "The edge of a pace span. The accent at 38%. Light theme: not checked, inherits dark.",
+          "$extensions": {
+            "studio.tokens": {
+              "modify": {
+                "space": "srgb",
+                "type": "alpha",
+                "value": 0.38
+              }
+            }
+          },
+          "$type": "color",
+          "$value": "{palette.mint.200}"
+        },
+        "fill": {
+          "$description": "A pace bowler’s span on the over timeline. The accent at 16%. Light theme: not checked, inherits dark.",
+          "$extensions": {
+            "studio.tokens": {
+              "modify": {
+                "space": "srgb",
+                "type": "alpha",
+                "value": 0.161
+              }
+            }
+          },
+          "$type": "color",
+          "$value": "{palette.mint.200}"
+        }
+      },
+      "spin": {
+        "border": {
+          "$description": "The edge of a spin span. Info at 40%. Light theme: not checked, inherits dark.",
+          "$extensions": {
+            "studio.tokens": {
+              "modify": {
+                "space": "srgb",
+                "type": "alpha",
+                "value": 0.4
+              }
+            }
+          },
+          "$type": "color",
+          "$value": "{palette.blue.250}"
+        },
+        "fill": {
+          "$description": "A spinner’s span on the over timeline. Info at 16%, so pace and spin differ in lightness as well as hue. Light theme: not checked, inherits dark.",
+          "$extensions": {
+            "studio.tokens": {
+              "modify": {
+                "space": "srgb",
+                "type": "alpha",
+                "value": 0.161
+              }
+            }
+          },
+          "$type": "color",
+          "$value": "{palette.blue.250}"
+        }
+      }
+    },
+    "length": {
+      "full": {
+        "$description": "Full band: white at 30% over the pitch.",
+        "$extensions": {
+          "studio.tokens": {
+            "modify": {
+              "space": "srgb",
+              "type": "alpha",
+              "value": 0.3
+            }
+          }
+        },
+        "$type": "color",
+        "$value": "{palette.white}"
+      },
+      "good": {
+        "default": {
+          "$description": "Good length band: mint at 50%, the one band that carries the accent, because it is the emphasis.",
+          "$extensions": {
+            "studio.tokens": {
+              "modify": {
+                "space": "srgb",
+                "type": "alpha",
+                "value": 0.5
+              }
+            }
+          },
+          "$type": "color",
+          "$value": "{palette.mint.200}"
+        },
+        "marker": {
+          "$description": "The earlier gold marker on the good length. The restyled PitchMap no longer draws it (mint marks the good length); kept so older screens still resolve.",
+          "$extensions": {
+            "studio.tokens": {
+              "modify": {
+                "space": "srgb",
+                "type": "alpha",
+                "value": 0.9
+              }
+            }
+          },
+          "$type": "color",
+          "$value": "{palette.gold.200}"
+        }
+      },
+      "short": {
+        "$description": "Short band on the pitch (the farthest 30%): a dark shade over the pitch, as in the concept. Dark only; light keeps the earlier cool blue.",
+        "$extensions": {
+          "studio.tokens": {
+            "modify": {
+              "space": "srgb",
+              "type": "alpha",
+              "value": 0.18
+            }
+          }
+        },
+        "$type": "color",
+        "$value": "{palette.black}"
+      },
+      "yorker": {
+        "$description": "Yorker band: white at 45%, the lightest.",
+        "$extensions": {
+          "studio.tokens": {
+            "modify": {
+              "space": "srgb",
+              "type": "alpha",
+              "value": 0.45
+            }
+          }
+        },
+        "$type": "color",
+        "$value": "{palette.white}"
+      }
+    },
+    "lime": {
+      "$description": "The second step of the grade ramp. Dark only: the concept has no light theme, so the light theme inherits this value. Dark 12.5:1 on surface-panel, clears 4.5:1 on every surface.",
+      "$type": "color",
+      "$value": "{palette.lime.150}"
+    },
+    "meter": {
+      "track": {
+        "$description": "The empty part of a bar.",
+        "$extensions": {
+          "studio.tokens": {
+            "modify": {
+              "space": "srgb",
+              "type": "alpha",
+              "value": 0.07
+            }
+          }
+        },
+        "$type": "color",
+        "$value": "{palette.white}"
+      }
+    },
+    "negative": {
+      "default": {
+        "$description": "A hard block, a wicket, a loss, an injury. Never the only signal. Dark 6.1:1 on surface-panel, clears 4.5:1 on every surface. Light 5.2:1 on surface-panel; misses 4.5:1 on sunken (4.31:1).",
+        "$type": "color",
+        "$value": "{palette.red.300}"
+      },
+      "row": {
+        "fill": {
+          "$description": "A row that breaks a Law, such as a third fielder behind square. Negative at 10%, with the edge and a glyph. Light theme: not checked, inherits dark.",
+          "$extensions": {
+            "studio.tokens": {
+              "modify": {
+                "space": "srgb",
+                "type": "alpha",
+                "value": 0.102
+              }
+            }
+          },
+          "$type": "color",
+          "$value": "{palette.red.300}"
+        }
+      },
+      "subtle": {
+        "$description": "Tinted fill for a negative state or tag.",
+        "$extensions": {
+          "studio.tokens": {
+            "modify": {
+              "space": "srgb",
+              "type": "alpha",
+              "value": 0.14
+            }
+          }
+        },
+        "$type": "color",
+        "$value": "{palette.red.300}"
+      }
+    },
+    "outfield": {
+      "border": {
+        "$description": "Edge of the drawn outfield.",
+        "$type": "color",
+        "$value": "{palette.mint.600}"
+      },
+      "default": {
+        "$description": "Painted fill of the ground and the wagon wheel.",
+        "$type": "color",
+        "$value": "{palette.mint.700}"
+      }
+    },
+    "pip": {
+      "run": {
+        "$description": "A delivery that scored runs, or a ball pip that was played: the concept's #2A3945. Text on it is text-primary: 10.3:1.",
+        "$type": "color",
+        "$value": "{palette.slate.660}"
+      }
+    },
+    "pitch": {
+      "strip": {
+        "$description": "The strip down the middle of the wagon wheel.",
+        "$type": "color",
+        "$value": "{palette.sand.200}"
+      },
+      "surface": {
+        "$description": "The drawn pitch (the concept's #B9A77A).",
+        "$type": "color",
+        "$value": "{palette.sand.250}"
+      }
+    },
+    "positive": {
+      "default": {
+        "$description": "A rule that is met, a win, a good outcome. In the concept it is the accent mint. Never the only signal: pair it with a word, an icon or a shape. Dark 10.2:1 on surface-panel, clears 4.5:1 on every surface. Light 5.1:1 on surface-panel; misses 4.5:1 on sunken (4.21:1).",
+        "$type": "color",
+        "$value": "{palette.mint.200}"
+      },
+      "subtle": {
+        "$description": "Tinted fill for a positive state or tag.",
+        "$extensions": {
+          "studio.tokens": {
+            "modify": {
+              "space": "srgb",
+              "type": "alpha",
+              "value": 0.13
+            }
+          }
+        },
+        "$type": "color",
+        "$value": "{palette.mint.200}"
+      }
+    },
+    "rating": {
+      "fill": {
+        "$description": "The earned part of a star rating (gold). On panel dark: 9.3:1 (non-text 3:1).",
+        "$type": "color",
+        "$value": "{palette.gold.200}"
+      },
+      "track": {
+        "$description": "The unearned part of a star rating (the concept's #3A4853). On panel: 1.92:1 (non-text 3:1 not met; the filled stars and the printed value carry the meaning).",
+        "$type": "color",
+        "$value": "{palette.slate.600}"
+      }
+    },
+    "scrim": {
+      "$description": "The dimming scrim.",
+      "$extensions": {
+        "studio.tokens": {
+          "modify": {
+            "space": "srgb",
+            "type": "alpha",
+            "value": 0.72
+          }
+        }
+      },
+      "$type": "color",
+      "$value": "{palette.black}"
+    },
+    "striker": {
+      "row": {
+        "fill": {
+          "$description": "The start of the striker’s row gradient in At the crease, fading to clear by two-thirds of the row. No edge bar: the gradient alone marks the striker (2026-10-26). Light theme: not checked, inherits dark.",
+          "$extensions": {
+            "studio.tokens": {
+              "modify": {
+                "space": "srgb",
+                "type": "alpha",
+                "value": 0.161
+              }
+            }
+          },
+          "$type": "color",
+          "$value": "{palette.mint.200}"
+        }
+      }
+    },
+    "surface": {
+      "canvas": {
+        "$description": "Page background and the lowest step of the surface ramp (the concept's --bg). Darkest in both themes.",
+        "$type": "color",
+        "$value": "{palette.slate.860}"
+      },
+      "overlay": {
+        "$description": "The top step: tag and pill grounds, inactive grade boxes, avatars, ladder cells (the concept's --panel3). Do not invent a step between two surfaces.",
+        "$type": "color",
+        "$value": "{palette.slate.750}"
+      },
+      "panel": {
+        "$description": "Panels and cards (the concept's --panel). The surface the text tiers are measured against.",
+        "$type": "color",
+        "$value": "{palette.slate.800}"
+      },
+      "raised": {
+        "$description": "A table head band, a hovered row, the footer bar, a pressed control (the concept's --panel2).",
+        "$type": "color",
+        "$value": "{palette.slate.760}"
+      },
+      "sunken": {
+        "$description": "Wells: text inputs and the translucent stat boxes. The concept has no step between the canvas and a panel (its wells are canvas-dark at 45% over a panel), so in dark this equals the canvas.",
+        "$type": "color",
+        "$value": "{palette.slate.860}"
+      }
+    },
+    "team": {
+      "afg": {
+        "$description": "Afghanistan's roundel fill, with a red ring (#d1262e). White code on it: 8.3:1. Added for career setup's side list (U1, 2026-11-03).",
+        "$type": "color",
+        "$value": "{palette.blue.560}"
+      },
+      "aus": {
+        "$description": "Australia's roundel fill. Dark code (#1A1300) on it: 9.3:1.",
+        "$type": "color",
+        "$value": "{palette.gold.210}"
+      },
+      "ban": {
+        "$description": "Bangladesh's roundel fill, with a red ring. White code on it: 6.6:1.",
+        "$type": "color",
+        "$value": "{palette.mint.560}"
+      },
+      "color": {
+        "$description": "The side the manager runs. Set --team-color on the shell element; it defaults to the accent. It tints the header band, the profile header, the score band and the player-card heads, as gradients (see the team tint card), and nothing else.",
+        "$type": "color",
+        "$value": "{color.accent.default}"
+      },
+      "eng": {
+        "$description": "England's roundel fill. White code on it: 9.9:1.",
+        "$type": "color",
+        "$value": "{palette.blue.610}"
+      },
+      "ind": {
+        "$description": "India's roundel fill. White code on it: 5.8:1.",
+        "$type": "color",
+        "$value": "{palette.blue.500}"
+      },
+      "ire": {
+        "$description": "Ireland's roundel fill, with an orange ring (#ff883e). White code on it: 5.8:1. Added for career setup's side list (U1, 2026-11-03).",
+        "$type": "color",
+        "$value": "{palette.mint.520}"
+      },
+      "nz": {
+        "$description": "New Zealand's roundel fill, with a light ring. White code on it: 18.9:1.",
+        "$type": "color",
+        "$value": "{palette.slate.820}"
+      },
+      "pak": {
+        "$description": "Pakistan's roundel fill. White code on it: 5.4:1.",
+        "$type": "color",
+        "$value": "{palette.mint.500}"
+      },
+      "sa": {
+        "$description": "South Africa's roundel fill, with a gold ring. White code on it: 6.5:1.",
+        "$type": "color",
+        "$value": "{palette.mint.550}"
+      },
+      "sl": {
+        "$description": "Sri Lanka's roundel fill, with a gold ring. White code on it: 9.6:1.",
+        "$type": "color",
+        "$value": "{palette.blue.600}"
+      },
+      "wi": {
+        "$description": "West Indies' roundel fill. White code on it: 10.1:1.",
+        "$type": "color",
+        "$value": "{palette.red.600}"
+      },
+      "zim": {
+        "$description": "Zimbabwe's roundel fill, with a gold ring (#f2c200). White code on it: 7.5:1. Added for career setup's side list (U1, 2026-11-03).",
+        "$type": "color",
+        "$value": "{palette.red.550}"
+      }
+    },
+    "text": {
+      "faint": {
+        "$description": "The concept has three text tiers, so in dark this is the same grey as text-muted. In light it is kept at its old value. Dark 4.6:1 on surface-panel; misses 4.5:1 on raised (4.23:1), overlay (3.85:1). Light 4.6:1 on surface-panel; misses 4.5:1 on canvas (4.15:1), sunken (3.81:1). FLAGGED: the same source-pair shortfall as text-muted; do not use it for anything a player must read.",
+        "$type": "color",
+        "$value": "{palette.slate.400}"
+      },
+      "muted": {
+        "$description": "Labels, units, sub-lines. Dark 4.6:1 on surface-panel; misses 4.5:1 on raised (4.23:1), overlay (3.85:1). Light 5.5:1 on surface-panel, clears 4.5:1 on every surface. FLAGGED: this is the concept's own colour, and on the raised and overlay surfaces it falls under 4.5:1 (see the figures above); keep it to non-essential labels and never for the only copy of a value.",
+        "$type": "color",
+        "$value": "{palette.slate.400}"
+      },
+      "on": {
+        "accent": {
+          "default": {
+            "$description": "Text on a filled accent surface. Dark: 10.7:1 on its fill. Light: 6.0:1 on its fill.",
+            "$type": "color",
+            "$value": "{palette.mint.850}"
+          },
+          "muted": {
+            "$description": "Second line inside a filled accent control (the concept sets it at 75% of the ink). Light keeps its old value.",
+            "$extensions": {
+              "studio.tokens": {
+                "modify": {
+                  "space": "srgb",
+                  "type": "alpha",
+                  "value": 0.75
+                }
+              }
+            },
+            "$type": "color",
+            "$value": "{palette.mint.850}"
+          }
+        },
+        "info": {
+          "$description": "Text on a filled info surface (the VC box). Dark: 8.4:1 on its fill. Light: 7.5:1 on its fill.",
+          "$type": "color",
+          "$value": "{palette.blue.850}"
+        },
+        "negative": {
+          "$description": "Text on a filled negative surface (the wicket pip, a broken-rule mark). Dark: 6.5:1 on its fill. Light: 5.6:1 on its fill.",
+          "$type": "color",
+          "$value": "{palette.red.850}"
+        },
+        "warning": {
+          "$description": "Text on a filled warning surface (Continue with a decision waiting). Dark: 8.2:1 on its fill. Light: 6.2:1 on its fill.",
+          "$type": "color",
+          "$value": "{palette.orange.850}"
+        }
+      },
+      "primary": {
+        "$description": "The thing being read. Dark 15.7:1 on surface-panel, clears 4.5:1 on every surface. Light 17.0:1 on surface-panel, clears 4.5:1 on every surface.",
+        "$type": "color",
+        "$value": "{palette.slate.70}"
+      },
+      "secondary": {
+        "$description": "Supports the primary text. Dark 8.8:1 on surface-panel, clears 4.5:1 on every surface. Light 8.8:1 on surface-panel, clears 4.5:1 on every surface.",
+        "$type": "color",
+        "$value": "{palette.slate.250}"
+      }
+    },
+    "warning": {
+      "border": {
+        "$description": "Border of a warning-tinted surface: the Banner's warning tone (the board's final warning, P2-04). The warning's own accent-border; it carries no meaning alone, the icon and the words do.",
+        "$extensions": {
+          "studio.tokens": {
+            "modify": {
+              "space": "srgb",
+              "type": "alpha",
+              "value": 0.45
+            }
+          }
+        },
+        "$type": "color",
+        "$value": "{palette.orange.250}"
+      },
+      "default": {
+        "$description": "Something is waiting or near a limit (the Continue button with a decision outstanding). Never the only signal: the label changes with it. Dark 7.7:1 on surface-panel, clears 4.5:1 on every surface. Light 5.8:1 on surface-panel, clears 4.5:1 on every surface.",
+        "$type": "color",
+        "$value": "{palette.orange.250}"
+      },
+      "row": {
+        "fill": {
+          "$description": "A check or a row that needs fixing. Warning at 8%, behind a warning glyph; never the only signal. Light theme: not checked, inherits dark.",
+          "$extensions": {
+            "studio.tokens": {
+              "modify": {
+                "space": "srgb",
+                "type": "alpha",
+                "value": 0.078
+              }
+            }
+          },
+          "$type": "color",
+          "$value": "{palette.orange.250}"
+        }
+      },
+      "subtle": {
+        "$description": "Tinted fill for a warning state or tag.",
+        "$extensions": {
+          "studio.tokens": {
+            "modify": {
+              "space": "srgb",
+              "type": "alpha",
+              "value": 0.13
+            }
+          }
+        },
+        "$type": "color",
+        "$value": "{palette.orange.250}"
+      }
+    }
+  }
+}

@@ -1,0 +1,208 @@
+{
+  "typography": {
+    "body": {
+      "$description": "Default text (the concept: 14px / 1.43).",
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.sans}",
+        "fontSize": "{font.body}",
+        "fontWeight": "{font-weight.regular}",
+        "letterSpacing": "0px",
+        "lineHeight": "{line.height.body}"
+      }
+    },
+    "caption": {
+      "$description": "Secondary lines and segmented controls.",
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.sans}",
+        "fontSize": "{font.caption}",
+        "fontWeight": "{font-weight.regular}",
+        "letterSpacing": "0px",
+        "lineHeight": "{line.height.caption}"
+      }
+    },
+    "figure": {
+      "$description": "The big figure on a player card (3-70, 71*).",
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.display}",
+        "fontSize": "{font.figure}",
+        "fontWeight": "{font-weight.bold}",
+        "letterSpacing": "0px",
+        "lineHeight": "{line.height.figure}"
+      }
+    },
+    "heading": {
+      "$description": "Heading in Inter.",
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.sans}",
+        "fontSize": "{font.heading}",
+        "fontWeight": "{font-weight.semibold}",
+        "letterSpacing": "0px",
+        "lineHeight": "{line.height.heading}"
+      }
+    },
+    "headline": {
+      "$description": "A news headline on the hub. Mixed case, never tracked.",
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.display}",
+        "fontSize": "{font.headline}",
+        "fontWeight": "{font-weight.bold}",
+        "letterSpacing": "0px",
+        "lineHeight": "{line.height.headline}"
+      }
+    },
+    "label": {
+      "$description": "The micro label: uppercase, muted, tracked 0.6 to 0.8px (the concept: 0.7px). Column heads, fact labels.",
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.sans}",
+        "fontSize": "{font.label}",
+        "fontWeight": "{font-weight.semibold}",
+        "letterSpacing": "{letter.spacing.label}",
+        "lineHeight": "{line.height.label}"
+      }
+    },
+    "micro": {
+      "$description": "Smallest running text: legends and captions.",
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.sans}",
+        "fontSize": "{font.micro}",
+        "fontWeight": "{font-weight.regular}",
+        "letterSpacing": "0px",
+        "lineHeight": "{line.height.micro}"
+      }
+    },
+    "mini": {
+      "title": {
+        "$description": "The title of a small card, in the accent colour.",
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.display}",
+          "fontSize": "{font.mini.title}",
+          "fontWeight": "{font-weight.bold}",
+          "letterSpacing": "0px",
+          "lineHeight": "{line.height.mini.title}"
+        }
+      }
+    },
+    "name": {
+      "$description": "A player's name on a match-day card.",
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.display}",
+        "fontSize": "{font.name}",
+        "fontWeight": "{font-weight.bold}",
+        "letterSpacing": "0px",
+        "lineHeight": "{line.height.name}"
+      }
+    },
+    "nav": {
+      "$description": "Primary navigation in the top bar.",
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.display}",
+        "fontSize": "{font.nav.default}",
+        "fontWeight": "{font-weight.bold}",
+        "letterSpacing": "0px",
+        "lineHeight": "{line.height.nav}"
+      }
+    },
+    "note": {
+      "$description": "Sub-lines under a figure.",
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.sans}",
+        "fontSize": "{font.note}",
+        "fontWeight": "{font-weight.regular}",
+        "letterSpacing": "0px",
+        "lineHeight": "{line.height.note}"
+      }
+    },
+    "panel": {
+      "title": {
+        "$description": "A panel or card header. Nothing in the concept sets display type below 17px.",
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.display}",
+          "fontSize": "{font.panel.title}",
+          "fontWeight": "{font-weight.bold}",
+          "letterSpacing": "0px",
+          "lineHeight": "{line.height.panel.title}"
+        }
+      }
+    },
+    "score": {
+      "$description": "The live score in the score band. Tabular numerals.",
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.display}",
+        "fontSize": "{font.score.default}",
+        "fontWeight": "{font-weight.bold}",
+        "letterSpacing": "0px",
+        "lineHeight": "{line.height.score.default}"
+      },
+      "small": {
+        "$description": "A score in a small card.",
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.display}",
+          "fontSize": "{font.score.small}",
+          "fontWeight": "{font-weight.bold}",
+          "letterSpacing": "0px",
+          "lineHeight": "{line.height.score.small}"
+        }
+      }
+    },
+    "screen": {
+      "title": {
+        "$description": "A player's name in the profile header. One per screen.",
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{font.display}",
+          "fontSize": "{font.screen.title}",
+          "fontWeight": "{font-weight.bold}",
+          "letterSpacing": "0px",
+          "lineHeight": "{line.height.screen.title}"
+        }
+      }
+    },
+    "small": {
+      "$description": "Profile and card text.",
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.sans}",
+        "fontSize": "{font.small}",
+        "fontWeight": "{font-weight.regular}",
+        "letterSpacing": "0px",
+        "lineHeight": "{line.height.small}"
+      }
+    },
+    "table": {
+      "$description": "Table cells and buttons (the concept: 12.5px). Fractional sizes are used where the concept uses them.",
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.sans}",
+        "fontSize": "{font.table}",
+        "fontWeight": "{font-weight.regular}",
+        "letterSpacing": "0px",
+        "lineHeight": "{line.height.table}"
+      }
+    },
+    "title": {
+      "$description": "Top of the data scale.",
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.sans}",
+        "fontSize": "{font.title}",
+        "fontWeight": "{font-weight.semibold}",
+        "letterSpacing": "0px",
+        "lineHeight": "{line.height.title}"
+      }
+    }
+  }
+}
