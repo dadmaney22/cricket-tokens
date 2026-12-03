@@ -23,7 +23,7 @@ tokens/build/flat/          the design-system artifact's own tokens.json and tok
 
 - **Primitive**: what values exist (a colour step, a pixel on the space grid). Read only by the semantic tier.
 - **Semantic**: what a value is for (`--surface-panel`, `--space-4`). What pages and the kit read.
-- **Component**: which role a part plays (`--button-padding-regular`). Read by no component yet.
+- **Component**: which role a part plays (`--button-danger-text`). Only for the atoms with variants (Button, Surface, Tag, GradeMark, Pip, SegmentItem, IconButton, Link, Divider), and read by their variant rules in the kit's stylesheet; `npm run coverage` in `tokens/` fails if a variant rule reads a semantic colour directly instead.
 
 ## What to look at
 

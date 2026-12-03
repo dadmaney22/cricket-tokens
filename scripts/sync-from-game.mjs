@@ -53,7 +53,11 @@ const commit = git('rev-parse', '--short=8', 'HEAD');
 const date = git('log', '-1', '--format=%cs');
 
 function copy(from, to) {
-  rmSync(to, { recursive: true, force: true });
+  // Clear the old copy, but keep what this side installed or built (node_modules above all), so a
+  // sync does not need a fresh `npm run setup` after it.
+  if (existsSync(to) && statSync(to).isDirectory()) {
+    for (const e of readdirSync(to)) if (!SKIP.has(e)) rmSync(join(to, e), { recursive: true, force: true });
+  } else rmSync(to, { recursive: true, force: true });
   mkdirSync(dirname(to), { recursive: true });
   cpSync(from, to, { recursive: true, filter: (src) => !SKIP.has(src.split(/[\\/]/).pop()) || statSync(src).isFile() });
 }

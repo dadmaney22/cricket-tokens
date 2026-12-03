@@ -1,6 +1,6 @@
 # Source
 
-Synced from the game's repository at commit `1934286a` (2026-11-30) by `npm run sync`.
+Synced from the game's repository at commit `181636f7` (2026-12-03) by `npm run sync`.
 
 | Here | In the game |
 |---|---|
