@@ -1,0 +1,106 @@
+{
+  "fontSize": {
+    "$type": "dimension",
+    "$description": "The type scale's sizes as variables: one per type style (kept equal to the styles' fontSize), then five sizes no Text role draws: the call to action, a hero card's title and three marks (K2, the owner's decision, 2026-11-17).",
+    "font-title": {
+      "$value": "{core.font.size.21}",
+      "$description": "The title role (Inter 600)."
+    },
+    "font-heading": {
+      "$value": "{core.font.size.16}",
+      "$description": "The heading role (Inter 600)."
+    },
+    "font-body": {
+      "$value": "{core.font.size.14}",
+      "$description": "The body role and the page's default size."
+    },
+    "font-small": {
+      "$value": "{core.font.size.13}",
+      "$description": "The small role: profile and card text."
+    },
+    "font-table": {
+      "$value": "{core.font.size.12p5}",
+      "$description": "Table cells and buttons; compact density swaps it for micro through --table-font in bundle.css."
+    },
+    "font-caption": {
+      "$value": "{core.font.size.12}",
+      "$description": "The caption role: secondary lines."
+    },
+    "font-note": {
+      "$value": "{core.font.size.11p5}",
+      "$description": "The note role: a sub-line under a figure."
+    },
+    "font-micro": {
+      "$value": "{core.font.size.11}",
+      "$description": "The micro role: legends, the smallest running text."
+    },
+    "font-label": {
+      "$value": "{core.font.size.10p5}",
+      "$description": "The label role: uppercase, tracked, muted."
+    },
+    "font-headline": {
+      "$value": "{core.font.size.38}",
+      "$description": "The headline role: the one story a screen leads with."
+    },
+    "font-screen-title": {
+      "$value": "{core.font.size.34}",
+      "$description": "The display role: a screen's title."
+    },
+    "font-score": {
+      "$value": "{core.font.size.40}",
+      "$description": "The score role: the live score."
+    },
+    "font-figure": {
+      "$value": "{core.font.size.30}",
+      "$description": "The figure role: the big figure on a card."
+    },
+    "font-score-small": {
+      "$value": "{core.font.size.24}",
+      "$description": "A score in a small card (no Text role)."
+    },
+    "font-nav": {
+      "$value": "{core.font.size.22}",
+      "$description": "An area in the header band (no Text role)."
+    },
+    "font-name": {
+      "$value": "{core.font.size.20}",
+      "$description": "The name role: a player's name on a card."
+    },
+    "font-panel-title": {
+      "$value": "{core.font.size.19}",
+      "$description": "A panel's or card's header (no Text role; bundle.css called it --font-band)."
+    },
+    "font-mini-title": {
+      "$value": "{core.font.size.17}",
+      "$description": "The mini-title role: a small card's title."
+    },
+    "font-cta": {
+      "$value": "{core.font.size.18}",
+      "$description": "The call to action's face: ContinueButton and the large Button, and a feed date (no Text role)."
+    },
+    "font-card-title": {
+      "$value": "{core.font.size.28}",
+      "$description": "A hero card's title: CareerCard and JobOffer (no Text role)."
+    },
+    "font-mark": {
+      "$value": "{core.font.size.10}",
+      "$description": "A mark, not text: a letter in a 16px badge, a large roundel's letters, a batting ladder's number (no Text role)."
+    },
+    "font-mark-small": {
+      "$value": "{core.font.size.9}",
+      "$description": "A smaller mark: a badge's subscript, a chart's tick figure, a fielder's label on the ground (no Text role)."
+    },
+    "font-mark-tiny": {
+      "$value": "{core.font.size.8p5}",
+      "$description": "The smallest mark: a roundel's letters, an outlined badge's letter (no Text role)."
+    },
+    "font-word": {
+      "$value": "{core.font.size.96}",
+      "$description": "The moment word across the Sit back scene (MomentWord): Four, Six, Out. The board's 130 brought down so it clears the band at 720 high."
+    },
+    "font-word-fast": {
+      "$value": "{core.font.size.56}",
+      "$description": "The moment word while play runs at x4: smaller and shorter, as the motion direction says for fast simulation."
+    }
+  }
+}

@@ -1,0 +1,5 @@
+# MainRail
+
+The body of most screens: a main column that takes the room, beside a rail of fixed width on the right. `railWidth="decision"` is the decision column (`--decision-column-width`, 384) on Live and the over break; `"narrow"` (330) is a side panel such as the team sheet's; `"none"` is the main column alone. Each column stacks its children with a gap and never squeezes them; give one child of main `className="cm-grow"` to fill the height.
+
+**X-35 (2026-11-22): `fit`.** By default the body is as tall as its taller column and the page around it scrolls. `fit` keeps it to the height it is given and scrolls each column inside itself, as the boards' fixed body does: on Live a decision column taller than the window no longer makes the tab's page as tall, so the crease table keeps its height and the three panels under it share what is left (give them Panel's `fill`). Each column is then a keyboard stop, a region named by `mainLabel` and `railLabel`, so it can be scrolled without a mouse.

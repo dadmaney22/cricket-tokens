@@ -1,0 +1,12 @@
+<!-- @dsCard group="Molecules" height=420 subtitle="Four, Six, Out: the word across the scene" -->
+<!doctype html>
+<html><head><meta charset="utf-8"><title>MomentWord</title>
+<style>body{margin:0;padding:16px}.stage{position:relative;background:var(--outfield);padding:16px}.cap{font:var(--weight-regular) var(--font-micro) var(--font-sans);color:var(--text-muted);margin:6px 0 0}</style>
+</head><body><div id="root"></div>
+<script>
+var C=window.CricketManagerDesignSystem_9ca33b,h=React.createElement;
+
+function Demo(){var s=React.useState(1);return h("div",null,h("div",{className:"stage",style:{height:200,display:"grid",placeItems:"center"}},h(C.MomentWord,{sequence:s[0],tone:s[0]%3===0?"wicket":"boundary",fast:s[0]%4===0},s[0]%3===0?"Out":s[0]%2?"Four":"Six")),
+ h(C.Button,{onClick:function(){s[1](s[0]+1)}},"Another"),h("p",{className:"cap"},"Each press is the next word. It arrives, stays for the ceremony and goes. Every fourth is the x4 form."))}
+ReactDOM.createRoot(document.getElementById("root")).render(h(Demo));
+</script></body></html>

@@ -1,0 +1,23 @@
+<!-- @dsCard group="Organisms" height=640 subtitle="Lines, bars, horizontal bars and spans, at their own width" -->
+<!doctype html>
+<html><head><meta charset="utf-8"><title>SeriesChart</title>
+<style>body{margin:0;padding:16px}.g{display:grid;gap:18px;max-width:640px}</style>
+</head><body><div id="root"></div>
+<script>
+var C=window.CricketManagerDesignSystem_9ca33b,h=React.createElement;
+function mount(el){ReactDOM.createRoot(document.getElementById("root")).render(el)}
+function run(rate,n,wob){var v=[0],t=0;for(var i=1;i<=n;i++){t+=rate+Math.sin(i*wob)*1.6;v.push(Math.round(t))}return v}
+var pak=run(3.3,86,.7),eng=run(3.3,90,.9);
+mount(h("div",{className:"g"},
+ h(C.SeriesChart,{shape:"Lines",xMax:90,xUnit:"ov",label:"The worm: Pakistan 287 in 86.1 overs, England 301 in 92",
+  series:[{label:"Pakistan",values:pak,end:"PAK "+pak[pak.length-1]},{label:"England",values:eng,end:"ENG "+eng[eng.length-1]}]}),
+ h(C.SeriesChart,{shape:"Lines",xMax:30,label:"Two sides with the same figures, told apart by the dash",
+  series:[{label:"Home",values:[0,12,30,41,66,80],end:"HOME"},{label:"Away",values:[0,12,30,41,66,80],end:"AWAY"}]}),
+ h(C.SeriesChart,{shape:"Bars",muted:true,highlight:2,label:"Manhattan: runs in each block of ten overs",
+  series:[{label:"Pakistan",values:[34,41,52,38,47,29,44,38]}],labels:["1-10","11-20","21-30","31-40","41-50","51-60","61-70","71-80"],
+  points:[{x:2,y:52,label:"3"},{x:5,y:29,label:"1"}],legend:[{label:"A wicket",ink:"Negative",dot:true},{label:"Most wickets in a block",ink:"Accent"}]}),
+ h(C.SeriesChart,{shape:"Bars",label:"Both sides, runs per block",series:[{label:"Pakistan",values:[34,41,52,38]},{label:"England",values:[28,47,40,61]}],labels:["1-10","11-20","21-30","31-40"]}),
+ h(C.SeriesChart,{shape:"HorizontalBars",label:"Partnerships",series:[{label:"1st",values:[38,23,3]},{label:"2nd",values:[12,9,0]},{label:"3rd",values:[54,31,6]}],
+  labels:["1st wicket","2nd wicket","3rd wicket"],valueLabels:["64 (112)","21 (40)","91 (130)"],legend:[{label:"Duckett",ink:"Accent"},{label:"Crawley",ink:"Lime"},{label:"Extras",ink:"PipRun"}]}),
+ h(C.SeriesChart,{shape:"Spans",xMax:90,label:"Bowling spells",labels:["Shaheen","Naseem","Abrar"],spans:[{lane:0,from:0,to:11,label:"11-2-34-2",wickets:2},{lane:1,from:11,to:24,label:"13-3-40-1",wickets:1},{lane:2,from:24,to:30,label:"6",wickets:0},{lane:0,from:30,to:42,label:"12-1-44-0",wickets:0}]})));
+</script></body></html>

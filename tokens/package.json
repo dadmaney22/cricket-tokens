@@ -1,0 +1,17 @@
+{
+  "name": "cricket-tokens",
+  "version": "1.0.0",
+  "private": true,
+  "description": "The design tokens of the cricket management game: hand-authored W3C DTCG files in three tiers, built by Style Dictionary into CSS, and exported as the design system artifact's flat tokens.json and tokens.css.",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "check": "node scripts/check.mjs",
+    "coverage": "node scripts/coverage-kit.mjs",
+    "import-once": "node scripts/import-source.mjs"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "style-dictionary": "^5.8.0"
+  }
+}

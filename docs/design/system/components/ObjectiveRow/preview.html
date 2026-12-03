@@ -1,0 +1,19 @@
+<!-- @dsCard group="Molecules" height=330 subtitle="A season's objectives as the board judges them, and an offer's with no status" -->
+<!doctype html>
+<html><head><meta charset="utf-8"><title>ObjectiveRow</title>
+<style>body{margin:0;padding:16px}.g{display:grid;gap:18px}</style>
+</head><body><div id="root"></div>
+<script>
+var C=window.CricketManagerDesignSystem_9ca33b,h=React.createElement;
+function mount(el){ReactDOM.createRoot(document.getElementById("root")).render(el)}
+mount(h("div",{className:"g",style:{width:640}},
+ h("ul",{className:"cm-objectives","aria-label":"Objectives, 2026"},
+  h(C.ObjectiveRow,{importance:"Required",text:"Win the home series",where:"v England \u00b7 3 Tests",status:"In doubt",fact:"1\u20131 with one Test to play"}),
+  h(C.ObjectiveRow,{importance:"Expected",text:"Avoid defeat in New Zealand",where:"3 ODIs \u00b7 from 12 Nov",status:"To come",fact:"From 12 Nov"}),
+  h(C.ObjectiveRow,{importance:"Expected",text:"Reach the semi-finals",where:"T20 World Cup 2027",status:"Missed",fact:"Out in the group"}),
+  h(C.ObjectiveRow,{importance:"Hoped for",text:"Finish in the top four",where:"World Test Championship",status:"On course",fact:"3rd after 2 Tests"}),
+  h(C.ObjectiveRow,{importance:"Hoped for",text:"Give two uncapped players a debut",where:"Any format",status:"Met",fact:"Hasan Nawaz, Sufiyan Muqeem"}),
+  h(C.ObjectiveRow,{importance:"Expected",text:"Win the series in Ireland",where:"3 T20Is",status:"Void",fact:"The series was cancelled on 2 Aug"})),
+ h("ul",{className:"cm-objectives","aria-label":"Board expectations",style:{width:420}},
+  h(C.ObjectiveRow,{importance:"Required",text:"Win a match in the home series",where:"v Zimbabwe \u00b7 3 ODIs"}))));
+</script></body></html>

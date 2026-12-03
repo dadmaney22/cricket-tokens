@@ -1,0 +1,11 @@
+<!-- @dsCard group="Atoms" height=110 -->
+<!doctype html>
+<html><head><meta charset="utf-8"><title>TextField</title>
+<style>body{margin:0;padding:16px}.g{display:grid;gap:12px}.r{display:flex;align-items:center;gap:10px;flex-wrap:wrap}</style>
+</head><body><div id="root"></div>
+<script>
+var C=window.CricketManagerDesignSystem_9ca33b,h=React.createElement;
+function row(){return h.apply(null,["div",{className:"r"}].concat([].slice.call(arguments)))}
+function mount(el){ReactDOM.createRoot(document.getElementById("root")).render(el)}
+mount(row(h(C.TextField,{label:"MANAGER",placeholder:"Your name",style:{width:190}}),h(C.TextField,{label:"MANAGER",hint:"As it appears on the team sheet",value:"A Manager",style:{width:230}})));
+</script></body></html>

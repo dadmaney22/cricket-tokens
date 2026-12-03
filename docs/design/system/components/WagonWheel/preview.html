@@ -1,0 +1,13 @@
+<!-- @dsCard group="Organisms" height=330 -->
+<!doctype html>
+<html><head><meta charset="utf-8"><title>WagonWheel</title>
+<style>body{margin:0;padding:16px}.g{display:grid;gap:12px}.r{display:flex;align-items:center;gap:10px;flex-wrap:wrap}</style>
+</head><body><div id="root"></div>
+<script>
+var C=window.CricketManagerDesignSystem_9ca33b,h=React.createElement;
+function row(){return h.apply(null,["div",{className:"r"}].concat([].slice.call(arguments)))}
+function mount(el){ReactDOM.createRoot(document.getElementById("root")).render(el)}
+function rng(s){return function(){return (s=(s*9301+49297)%233280)/233280}}
+function shots(seed,n4,n1,prefs){var r=rng(seed),out=[];function pick(){return prefs[Math.floor(r()*prefs.length)]}for(var i=0;i<n4;i++)out.push({a:pick()+(r()-.5)*34,runs:i%5===4?6:4});for(var j=0;j<n1;j++)out.push({a:pick()+(r()-.5)*50,runs:r()>.7?2:1,d:r()});return out}
+mount(h("div",{style:{maxWidth:400}},h(C.WagonWheel,{shots:shots(7,10,22,[70,105,290,250,15,340]),field:[[.57,.68,"slip"],[.27,.5,"mw"],[.34,.26,"mid-on"],[.66,.26,"mid-off"],[.8,.5,"cover"]]})));
+</script></body></html>

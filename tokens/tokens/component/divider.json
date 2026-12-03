@@ -1,0 +1,21 @@
+{
+  "divider": {
+    "$description": "The Divider atom: a rule within one structure, a heavier line between sections, or a marker with an accent edge.",
+    "thickness": {
+      "$type": "dimension",
+      "$value": "{size.border-width}"
+    },
+    "rule": {
+      "$type": "color",
+      "$value": "{color.divider}"
+    },
+    "section": {
+      "$type": "color",
+      "$value": "{color.border}"
+    },
+    "marker": {
+      "$type": "color",
+      "$value": "{color.accent-border}"
+    }
+  }
+}

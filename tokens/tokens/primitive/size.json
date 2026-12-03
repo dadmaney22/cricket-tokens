@@ -1,0 +1,183 @@
+{
+  "core": {
+    "size": {
+      "$type": "dimension",
+      "$description": "Sizes of drawn things and of the frame's regions, in px, named by value. Not a grid, on purpose: an icon is 13 or 16 because the glyph reads at that size, a bracket column is 232 because one tie fits in it. Up to 96 they are things (a line, a mark, an icon, a roundel, an avatar); from 200 they are regions of the frame (a column, a panel, a dialog, the window's floor). Every step is drawn by at least one part, and the semantic tier says which.",
+      "1": {
+        "$value": "1px"
+      },
+      "2": {
+        "$value": "2px"
+      },
+      "5": {
+        "$value": "5px"
+      },
+      "6": {
+        "$value": "6px"
+      },
+      "7": {
+        "$value": "7px"
+      },
+      "9": {
+        "$value": "9px"
+      },
+      "10": {
+        "$value": "10px"
+      },
+      "11": {
+        "$value": "11px"
+      },
+      "12": {
+        "$value": "12px"
+      },
+      "13": {
+        "$value": "13px"
+      },
+      "14": {
+        "$value": "14px"
+      },
+      "16": {
+        "$value": "16px"
+      },
+      "18": {
+        "$value": "18px"
+      },
+      "20": {
+        "$value": "20px"
+      },
+      "22": {
+        "$value": "22px"
+      },
+      "24": {
+        "$value": "24px"
+      },
+      "26": {
+        "$value": "26px"
+      },
+      "28": {
+        "$value": "28px"
+      },
+      "30": {
+        "$value": "30px"
+      },
+      "32": {
+        "$value": "32px"
+      },
+      "34": {
+        "$value": "34px"
+      },
+      "36": {
+        "$value": "36px"
+      },
+      "44": {
+        "$value": "44px"
+      },
+      "52": {
+        "$value": "52px"
+      },
+      "56": {
+        "$value": "56px"
+      },
+      "62": {
+        "$value": "62px"
+      },
+      "64": {
+        "$value": "64px"
+      },
+      "72": {
+        "$value": "72px"
+      },
+      "74": {
+        "$value": "74px"
+      },
+      "76": {
+        "$value": "76px"
+      },
+      "96": {
+        "$value": "96px"
+      },
+      "170": {
+        "$value": "170px"
+      },
+      "200": {
+        "$value": "200px"
+      },
+      "208": {
+        "$value": "208px"
+      },
+      "210": {
+        "$value": "210px"
+      },
+      "232": {
+        "$value": "232px"
+      },
+      "280": {
+        "$value": "280px"
+      },
+      "300": {
+        "$value": "300px"
+      },
+      "320": {
+        "$value": "320px"
+      },
+      "340": {
+        "$value": "340px"
+      },
+      "384": {
+        "$value": "384px"
+      },
+      "420": {
+        "$value": "420px"
+      },
+      "470": {
+        "$value": "470px"
+      },
+      "560": {
+        "$value": "560px"
+      },
+      "620": {
+        "$value": "620px"
+      },
+      "640": {
+        "$value": "640px"
+      },
+      "720": {
+        "$value": "720px"
+      },
+      "760": {
+        "$value": "760px"
+      },
+      "860": {
+        "$value": "860px"
+      },
+      "980": {
+        "$value": "980px"
+      },
+      "1240": {
+        "$value": "1240px"
+      },
+      "1280": {
+        "$value": "1280px"
+      },
+      "1600": {
+        "$value": "1600px"
+      },
+      "460": {
+        "$value": "460px"
+      },
+      "520": {
+        "$value": "520px"
+      },
+      "740": {
+        "$value": "740px"
+      }
+    },
+    "measure": {
+      "$description": "Line lengths, in characters. Untyped: a ch length is not a DTCG dimension.",
+      "62ch": {
+        "$value": "62ch",
+        "$description": "The narrative column: about 62 characters, the long end of a comfortable line."
+      }
+    }
+  }
+}

@@ -1,0 +1,13 @@
+<!-- @dsCard group="Organisms" height=300 -->
+<!doctype html>
+<html><head><meta charset="utf-8"><title>ColumnsPanel</title>
+<style>body{margin:0;padding:16px}</style>
+</head><body><div id="root"></div>
+<script>
+var C=window.CricketManagerDesignSystem_9ca33b,h=React.createElement;
+function mount(el){ReactDOM.createRoot(document.getElementById("root")).render(el)}
+function Demo(){var g=React.useState([{label:"Batting",items:[{label:"Average",checked:true},{label:"Strike rate",checked:true},{label:"High score"}]},{label:"Bowling",items:[{label:"Wickets",checked:true},{label:"Economy",checked:true}]},{label:"Fielding",items:[{label:"Catches",checked:true},{label:"Stumpings",disabled:true,reason:"not counted yet"},{label:"Run-outs",disabled:true,reason:"not counted yet"}]}]);
+function t(a,b){var n=JSON.parse(JSON.stringify(g[0]));n[a].items[b].checked=!n[a].items[b].checked;g[1](n)}
+return h(C.ColumnsPanel,{title:"Columns \u00b7 Combined",groups:g[0],onToggle:t,onClose:function(){}});}
+mount(h(Demo));
+</script></body></html>

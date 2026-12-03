@@ -1,0 +1,56 @@
+{
+  "core": {
+    "space": {
+      "$type": "dimension",
+      "$description": "Lengths between and inside things, in px, named by value. The 4px grid (4, 8, 12, 16, 20, 24, 32, 48), its 2px half-steps up to 14 (2, 6, 10, 14), and three optical values the concept set by eye and the kit keeps (3, 5, 7). 0 is no space.",
+      "0": {
+        "$value": "0px"
+      },
+      "2": {
+        "$value": "2px"
+      },
+      "3": {
+        "$value": "3px"
+      },
+      "4": {
+        "$value": "4px"
+      },
+      "5": {
+        "$value": "5px"
+      },
+      "6": {
+        "$value": "6px"
+      },
+      "7": {
+        "$value": "7px"
+      },
+      "8": {
+        "$value": "8px"
+      },
+      "10": {
+        "$value": "10px"
+      },
+      "12": {
+        "$value": "12px"
+      },
+      "14": {
+        "$value": "14px"
+      },
+      "16": {
+        "$value": "16px"
+      },
+      "20": {
+        "$value": "20px"
+      },
+      "24": {
+        "$value": "24px"
+      },
+      "32": {
+        "$value": "32px"
+      },
+      "48": {
+        "$value": "48px"
+      }
+    }
+  }
+}

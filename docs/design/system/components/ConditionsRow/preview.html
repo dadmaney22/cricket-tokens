@@ -1,0 +1,13 @@
+<!-- @dsCard group="Organisms" height=300 subtitle="Open, as board Conditions draws it: the word for a head, the reading as KeyValues, floating" -->
+<!doctype html>
+<html><head><meta charset="utf-8"><title>ConditionsRow</title>
+<style>body{margin:0;padding:16px}</style>
+</head><body><div id="root"></div>
+<script>
+var C=window.CricketManagerDesignSystem_9ca33b,h=React.createElement;
+function mount(el){ReactDOM.createRoot(document.getElementById("root")).render(el)}
+function Demo(){var o=React.useState(true);return h("div",{style:{display:"flex",justifyContent:"flex-start",alignItems:"flex-start",minHeight:260}},
+ h(C.ConditionsRow,{summary:"Sunny, swing a little",open:o[0],onToggle:function(){o[1](!o[0])},
+  details:[["Sky","Sunny"],["Ball","0.3 overs old"],["Swing","A little"],["Seam","Some"],["Turn","None yet"],["Bounce","True"]]}));}
+mount(h(Demo));
+</script></body></html>

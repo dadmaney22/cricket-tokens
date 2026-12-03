@@ -1,0 +1,11 @@
+<!-- @dsCard group="Organisms" height=230 -->
+<!doctype html>
+<html><head><meta charset="utf-8"><title>MatchupGrid</title>
+<style>body{margin:0;padding:16px}.g{display:grid;gap:10px}</style>
+</head><body><div id="root"></div>
+<script>
+var C=window.CricketManagerDesignSystem_9ca33b,h=React.createElement;
+function mount(el){ReactDOM.createRoot(document.getElementById("root")).render(el)}
+function Demo(){var s=React.useState("sh:root");return h(C.MatchupGrid,{selected:s[0],onSelect:s[1],corner:"Bowler",bowlers:[{id:"sh",name:"Shaheen",role:"role-swing-bowler",roleName:"Swing bowler"},{id:"na",name:"Naseem",role:"role-fast-bowler",roleName:"Fast bowler"},{id:"no",name:"Noman",role:"role-left-arm-spin",roleName:"Left-arm orthodox spinner"}],batters:[{id:"crawley",name:"Crawley"},{id:"duckett",name:"Duckett"},{id:"root",name:"Root"}],cells:{"sh:root":{label:"Inswinger",own:true},"sh:crawley":{label:"Team"},"na:duckett":{label:"Short, 2 an over",own:true},"no:root":{label:"Team"}}})}
+mount(h(Demo));
+</script></body></html>

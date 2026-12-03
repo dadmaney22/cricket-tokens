@@ -1,0 +1,77 @@
+{
+  "padding": {
+    "$type": "spacing",
+    "pad-tight": {
+      "$value": "{core.space.2} {core.space.7}",
+      "$description": "A tag."
+    },
+    "pad-control": {
+      "$value": "{core.space.6} {core.space.12}",
+      "$description": "A button."
+    },
+    "pad-card": {
+      "$value": "{core.space.14}",
+      "$description": "Card body (the concept pads cards 14px)."
+    },
+    "pad-screen": {
+      "$value": "{core.space.20}",
+      "$description": "Screen edge (the concept: 20px)."
+    },
+    "pad-cell": {
+      "$value": "{core.space.7} {core.space.10}",
+      "$description": "A table cell."
+    },
+    "pad-nav": {
+      "$value": "{core.space.8} {core.space.12}",
+      "$description": "A list entry."
+    },
+    "pad-toggle": {
+      "$value": "{core.space.5} {core.space.10}",
+      "$description": "A segment."
+    },
+    "pad-segment-track": {
+      "$value": "{core.space.0}",
+      "$description": "A segmented group has no inset track; the border is the group's edge."
+    },
+    "pad-group-heading": {
+      "$value": "{core.space.12} {core.space.0} {core.space.4}",
+      "$description": "A group heading inside a list."
+    },
+    "pad-table-gutter": {
+      "$value": "{core.space.0} {core.space.12} {core.space.0} {core.space.0}",
+      "$description": "A scrolling table's right-hand gutter. Moves only together with pad-cell-gutter."
+    },
+    "pad-cell-gutter": {
+      "$value": "{core.space.6} {core.space.24} {core.space.6} {core.space.12}",
+      "$description": "Header padding that matches the table gutter."
+    },
+    "pad-nav-count": {
+      "$value": "{core.space.0} {core.space.5}",
+      "$description": "Inside an area's decision chip (`.cm-navcnt`), so two digits stay round-ended: HeaderBand (X-33)."
+    },
+    "pad-search-field": {
+      "$value": "{core.space.0} {core.space.0} {core.space.0} {core.space.10}",
+      "$description": "The room before the search icon in the open search field (`.cm-search`): HeaderBand (X-33)."
+    },
+    "pad-table-edge": {
+      "$value": "{core.space.16}",
+      "$description": "A scorebook's first and last cells, its totals strip and its caption, set into the panel's edge (board TableB, 2026-11-24)."
+    },
+    "pad-option": {
+      "$value": "{core.space.6} {core.space.8}",
+      "$description": "An option in a Select's list (board DropB, 2026-11-24)."
+    },
+    "pad-select-search": {
+      "$value": "{core.space.8} {core.space.12}",
+      "$description": "A Select's search row, full bleed across the panel's head (board DropB, 2026-11-24). Equal to pad-nav by value only."
+    },
+    "pad-toggle-pill": {
+      "$value": "{core.space.5} {core.space.12}",
+      "$description": "A segment of a pill Segmented (board Aerial25D)."
+    },
+    "pad-stage": {
+      "$value": "{core.space.10} {core.space.12}",
+      "$description": "A PlayerCard's Stage header."
+    }
+  }
+}

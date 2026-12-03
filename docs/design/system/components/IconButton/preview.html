@@ -1,0 +1,15 @@
+<!-- @dsCard group="Atoms" height=150 -->
+<!doctype html>
+<html><head><meta charset="utf-8"><title>IconButton</title>
+<style>body{margin:0;padding:16px}.g{display:grid;gap:12px}.r{display:flex;align-items:center;gap:10px;flex-wrap:wrap}</style>
+</head><body><div id="root"></div>
+<script>
+var C=window.CricketManagerDesignSystem_9ca33b,h=React.createElement;
+function row(){return h.apply(null,["div",{className:"r"}].concat([].slice.call(arguments)))}
+function lab(k){var a=[].slice.call(arguments,1);return h.apply(null,["div",{className:"r"},h(C.Text,{role:"label",style:{minWidth:76}},k)].concat(a))}
+function mount(el){ReactDOM.createRoot(document.getElementById("root")).render(el)}
+mount(h("div",{className:"g"},
+ lab("quiet",h(C.IconButton,{icon:"play",label:"Watch the over back"}),h(C.IconButton,{icon:"up",label:"Move up"}),h(C.IconButton,{icon:"dots",label:"More"}),h(C.IconButton,{icon:"x",label:"Remove",size:"small"})),
+ lab("bordered",h(C.IconButton,{icon:"minus",label:"Less",variant:"bordered"}),h(C.IconButton,{icon:"plus",label:"More",variant:"bordered"}),h(C.IconButton,{icon:"minus",label:"Less",variant:"bordered",size:"small"}),h(C.IconButton,{icon:"plus",label:"More",variant:"bordered",size:"small"})),
+ lab("states",h(C.IconButton,{icon:"field",label:"Field view",active:true}),h(C.IconButton,{icon:"plus",label:"More",variant:"bordered",disabled:true}))));
+</script></body></html>

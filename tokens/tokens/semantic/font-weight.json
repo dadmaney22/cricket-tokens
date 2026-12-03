@@ -1,0 +1,22 @@
+{
+  "fontWeight": {
+    "$type": "fontWeight",
+    "$description": "The four weights the system uses.",
+    "weight-regular": {
+      "$value": "{core.font.weight.regular}",
+      "$description": "Running text and figures in a row."
+    },
+    "weight-medium": {
+      "$value": "{core.font.weight.medium}",
+      "$description": "A quieter emphasis: a crumb, a team's word."
+    },
+    "weight-semibold": {
+      "$value": "{core.font.weight.semibold}",
+      "$description": "Inter emphasis: title, heading, label, a <b> inside a role."
+    },
+    "weight-bold": {
+      "$value": "{core.font.weight.bold}",
+      "$description": "The display face, always."
+    }
+  }
+}

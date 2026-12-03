@@ -1,0 +1,69 @@
+<!-- @dsCard group="Desktop app" viewport="1440x900" name="The application, an earlier stage" subtitle="Eleven reference drawings of an earlier stage. The P2-07 boards and the app are the reference" -->
+<!doctype html>
+<html data-theme="dark" lang="en"><head><meta charset="utf-8">
+<title>Cricket Manager — desktop app</title>
+<link rel="stylesheet" href="../../tokens.css">
+<link rel="stylesheet" href="../../components/bundle.css">
+<link rel="stylesheet" href="./kit.css">
+<style>html,body{height:100%;margin:0;overflow:hidden}#root{height:100%}</style>
+</head><body><div id="root"></div>
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+<script src="../../components/bundle.js"></script>
+<script type="text/babel" src="./data.jsx"></script>
+<script type="text/babel" src="./Shell.jsx"></script>
+<script type="text/babel" src="./MatchDay.jsx"></script>
+<script type="text/babel" src="./Hub.jsx"></script>
+<script type="text/babel" src="./SquadSelection.jsx"></script>
+<script type="text/babel" src="./Statistics.jsx"></script>
+<script type="text/babel" src="./PlayerProfile.jsx"></script>
+<script type="text/babel" src="./Surfaces.jsx"></script>
+<script type="text/babel">
+/* The kit's entry point: the shell, and whichever screen the header has chosen.
+   Start on match day, because match day is the product. */
+function App() {
+  const [route, setRoute] = React.useState("matchday");
+  const [theme, setTheme] = React.useState("Dark");
+  const [density, setDensity] = React.useState("Comfortable");
+  const [player, setPlayer] = React.useState(null);
+
+  React.useEffect(() => {
+    document.documentElement.setAttribute("data-theme", theme === "Light" ? "light" : "dark");
+  }, [theme]);
+
+  const go = (next) => { setRoute(next); setPlayer(null); };
+  const openPlayer = (p) => { setPlayer(p); setRoute("players"); };
+
+  /* The breadcrumb is carried on detail screens, so the header never claims you are on the screen
+     underneath. The Hub, match day and the list screens have none. */
+  const trail =
+    route === "players" ? ["Squad", "Players", { label: player ? player.name : "Saud Shakeel" }]
+    : route === "selection" ? ["Squad", "Selection", { label: "3rd Test squad" }]
+    : null;
+
+  /* Match day lays out its own band, scroll area and play bar, so the shell does not pad it. */
+  const bare = route === "matchday";
+
+  const screen =
+      route === "matchday" ? <window.MatchDay />
+    : route === "hub" ? <window.Hub onGo={go} />
+    : route === "selection" ? <window.SquadSelection onOpenPlayer={openPlayer} />
+    : route === "statistics" ? <window.Statistics />
+    : route === "players" ? <window.PlayerProfile />
+    : route === "calendar" ? <window.Calendar />
+    : route === "competitions" ? <window.Competitions />
+    : route === "inbox" ? <window.Inbox onGo={go} />
+    : route === "treatment" ? <window.Treatment />
+    : route === "press" ? <window.Press />
+    : route === "settings" ? <window.Settings theme={theme} onTheme={setTheme} density={density} onDensity={setDensity} />
+    : <window.Hub onGo={go} />;
+
+  return (
+    <window.Shell route={route} onRoute={go} trail={trail} bare={bare} density={density === "Compact" ? "compact" : "comfortable"}>
+      {screen}
+    </window.Shell>
+  );
+}
+ReactDOM.createRoot(document.getElementById("root")).render(<App />);
+</script></body></html>

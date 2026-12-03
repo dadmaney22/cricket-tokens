@@ -1,0 +1,7 @@
+# PlanLayers
+
+The layers a plan is made of, and what wins: Tactics · Bowling's pairing editor (10d), "Shaheen Shah Afridi to Joe Root". One row per setting (Line · length, Field, Variation, Longest spell, New ball), one column per layer (Team plan, Bowler's plan, Batter-specific) and the result column, **What he bowls**, after a strong rule and in 600, so the manager sees where each part of the delivery comes from before he changes it.
+
+A layer's cell is `win` (the layer that decides it: text colour over the accent's 2px rule, the non-colour channel), `lost` (set but overridden: muted and struck through) or `none` (unset: a muted dash). `editing` names the layer being edited; its cells are raised between accent edges and each holds the editor the screen gives it (`editor`): **a boxed Select**, the regular variant, as board 10d boxes each one. These five are the controls being edited, not a long table's quiet pickers, so the inline form's borderless rest is the wrong signal. **Every head is the table's muted label, the editing layer's too**, as the board heads it: the raised column starts at the cells. The setting's name is the caption.
+
+An organism: a table of Text atoms, the editors being whatever Select or Stepper the screen puts in. Added in phase G2 (2026-10-29); the pairing editor had drawn it on the canvas (`md-merge`). Parity round 3 (2026-10-30): the head muted (it was the accent, raised between the edges) and the preview's Selects boxed (they were inline).

@@ -1,0 +1,94 @@
+{
+  "segment-item": {
+    "$description": "One item of a segmented control, a tab row, a page row or the header band's areas. Selection is a fill in a segmented control, an accent edge in a tab or page row, and the accent in the ink for an area.",
+    "text": {
+      "padding": {
+        "$type": "spacing",
+        "$value": "{padding.pad-toggle}"
+      },
+      "font-size": {
+        "$type": "dimension",
+        "$value": "{fontSize.font-caption}"
+      },
+      "color": {
+        "$type": "color",
+        "$value": "{color.text-secondary}"
+      },
+      "background-hover": {
+        "$type": "color",
+        "$value": "{color.surface-overlay}"
+      },
+      "color-hover": {
+        "$type": "color",
+        "$value": "{color.text-primary}"
+      },
+      "background-on": {
+        "$type": "color",
+        "$value": "{color.accent}"
+      },
+      "color-on": {
+        "$type": "color",
+        "$value": "{color.text-on-accent}"
+      }
+    },
+    "icon": {
+      "color": {
+        "$type": "color",
+        "$value": "{color.text-muted}"
+      },
+      "background-hover": {
+        "$type": "color",
+        "$value": "{color.surface-raised}"
+      },
+      "color-hover": {
+        "$type": "color",
+        "$value": "{color.text-primary}"
+      },
+      "background-on": {
+        "$type": "color",
+        "$value": "{color.accent-selected-fill}"
+      },
+      "color-on": {
+        "$type": "color",
+        "$value": "{color.text-primary}"
+      },
+      "edge-on": {
+        "$type": "color",
+        "$value": "{color.accent}"
+      }
+    },
+    "tab": {
+      "$description": "Read by the page kind too: a row of pages is a row of tabs.",
+      "color": {
+        "$type": "color",
+        "$value": "{color.text-muted}"
+      },
+      "color-hover": {
+        "$type": "color",
+        "$value": "{color.text-primary}"
+      },
+      "color-on": {
+        "$type": "color",
+        "$value": "{color.text-primary}"
+      },
+      "edge-on": {
+        "$type": "color",
+        "$value": "{color.accent}"
+      }
+    },
+    "area": {
+      "color": {
+        "$type": "color",
+        "$value": "{color.text-primary}"
+      },
+      "color-hover": {
+        "$type": "color",
+        "$value": "{color.accent-hover}"
+      },
+      "color-on": {
+        "$type": "color",
+        "$value": "{color.accent}"
+      }
+    }
+  }
+}

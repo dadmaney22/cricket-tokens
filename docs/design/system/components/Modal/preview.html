@@ -1,0 +1,23 @@
+<!-- @dsCard group="Organisms" height=900 subtitle="The result, with its rows; the wicket card as board FrameB draws it: the band, the compact head with its score, Hawk-Eye beside the batter's innings, four foot buttons" -->
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Modal</title>
+<style>body{margin:0;padding:16px}.g{display:grid;gap:10px}</style>
+</head><body><div id="root"></div>
+<script>
+var C=window.CricketManagerDesignSystem_9ca33b,h=React.createElement;
+function mount(el){ReactDOM.createRoot(document.getElementById("root")).render(el)}
+var eye=h(C.HawkEye,{pitch:[-0.2,0.22],release:0.3,stumps:-0.3,height:0.9,
+ caption:{beats:["Full on the fourth stump,","driven,","out, caught by B Jeavons"],tone:"wicket"},
+ label:"Hawk-Eye, 0.3, Kirkbride to Ashcroft: full, fourth stump, caught"});
+var inn=h(C.InningsSummary,{name:"Ashcroft",fours:"0",sixes:"0",strikeRate:"0.00",dots:1,control:1});
+mount(h("div",{className:"g"},
+ h("div",{style:{position:"relative",height:300,overflow:"hidden"}},h(C.Modal,{width:460,eyebrow:"Result",roundel:"ENG",title:"England won by four wickets",sub:"With 26 overs left on day four",
+  rows:[{icon:"medal",label:"Player of the match",value:"Brydon Carse",aside:"4-58 and 3-41",figure:true},{icon:"trophy",label:"Series",value:"England lead 2-0",aside:"1 Test to play"}],
+  actions:h(C.Button,null,"Close")})),
+ h("div",{style:{position:"relative",height:560,overflow:"hidden"}},h(C.Modal,{width:"var(--modal-summary-width)",compact:true,
+  band:{kind:"Wicket",tone:"negative",state:["2nd innings","Powerplay"],time:"19:04"},
+  title:"Ashcroft c Jeavons b Kirkbride 0 (1)",sub:"Next in: I Fairweather",
+  score:{code:"AUS",value:"7/1",overs:"0.3 ov",note:"Need 214"},
+  actions:[h(C.Button,{key:"r",icon:"undo"},"Replay"),h(C.Button,{key:"s",icon:"clip"},"Scorecard"),h(C.Button,{key:"t",icon:"plan"},"Tactics"),h(C.Button,{key:"c",variant:"primary"},"Continue")]},
+  h("div",{style:{display:"grid",gridTemplateColumns:"var(--moment-hawkeye-width) minmax(0, 1fr)",gap:"var(--margin-modal-inset)",alignItems:"start"}},eye,inn)))));
+</script></body></html>

@@ -1,0 +1,88 @@
+{
+  "core": {
+    "duration": {
+      "$type": "duration",
+      "$description": "The times motion takes (docs/pm/motion-direction.md, the user's direction of 2026-11-23). Short steps for the office and the controls: 80 a press, 120 a thing leaving, 140 hover and focus, 180 a thing arriving, 200 a change of screen, 220 a thing moving to a new place. Longer ones for match day and the rare moments: 320 a beat of emphasis, 900 a highlight fading back, 1400 the coin toss, 1500 a ceremony, 2000 a passing status held. 20 is the step between items revealed in turn, 300 the wait before a hover preview. 360 and 520 are a ball landing on the pitch map and its puff of dust, 1100 and 2600 the seam's turn and wobble, and 1200 a press held to confirm (the user's second brainstorm, 2026-11-23, board Subtle).",
+      "20": {
+        "$value": "20ms"
+      },
+      "80": {
+        "$value": "80ms"
+      },
+      "120": {
+        "$value": "120ms"
+      },
+      "140": {
+        "$value": "140ms"
+      },
+      "180": {
+        "$value": "180ms"
+      },
+      "200": {
+        "$value": "200ms"
+      },
+      "220": {
+        "$value": "220ms"
+      },
+      "300": {
+        "$value": "300ms"
+      },
+      "320": {
+        "$value": "320ms"
+      },
+      "360": {
+        "$value": "360ms"
+      },
+      "520": {
+        "$value": "520ms"
+      },
+      "900": {
+        "$value": "900ms"
+      },
+      "1100": {
+        "$value": "1100ms"
+      },
+      "1200": {
+        "$value": "1200ms"
+      },
+      "1400": {
+        "$value": "1400ms"
+      },
+      "1500": {
+        "$value": "1500ms"
+      },
+      "2000": {
+        "$value": "2000ms"
+      },
+      "2600": {
+        "$value": "2600ms"
+      }
+    },
+    "ease": {
+      "$type": "cubicBezier",
+      "$description": "Easing curves, written as their CSS function (the build passes a DTCG bezier array through unconverted). Linear for colour and opacity; out for things arriving or moving into place; in for things leaving; settle for the few things that land (the toss, a headline, a count's bump).",
+      "linear": {
+        "$value": "linear"
+      },
+      "out": {
+        "$value": "cubic-bezier(0.2, 0.7, 0.2, 1)"
+      },
+      "in": {
+        "$value": "cubic-bezier(0.4, 0, 1, 1)"
+      },
+      "settle": {
+        "$value": "cubic-bezier(0.2, 0.8, 0.25, 1)"
+      }
+    },
+    "scale": {
+      "$type": "number",
+      "$description": "Multipliers on a time, keyed in percent: 100 as written; 50 halved, which is how match-day motion runs while the match is simulated quickly.",
+      "100": {
+        "$value": 1
+      },
+      "50": {
+        "$value": 0.5
+      }
+    }
+  }
+}

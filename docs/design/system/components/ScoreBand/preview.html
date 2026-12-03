@@ -1,0 +1,13 @@
+<!-- @dsCard group="Organisms" height=300 subtitle="Live while batting, live while bowling, the finished match" -->
+<!doctype html>
+<html><head><meta charset="utf-8"><title>ScoreBand</title>
+<style>body{margin:0;padding:16px}.g{display:grid;gap:12px;min-width:1240px;zoom:.7}</style>
+</head><body><div id="root"></div>
+<script>
+var C=window.CricketManagerDesignSystem_9ca33b,h=React.createElement;
+function mount(el){ReactDOM.createRoot(document.getElementById("root")).render(el)}
+mount(h("div",{className:"g"},
+ h(C.ScoreBand,{team:{code:"PAK"},score:"163/3",overs:"52.0 ov",line:"Pakistan \u00b7 1st innings \u00b7 1st Test v England",versus:{code:"ENG",name:"England",score:h("span",{style:{color:"var(--text-muted)",fontFamily:"var(--font-sans)",fontSize:"var(--font-small)",fontWeight:400}},"yet to bat")},over:{label:"This over \u00b7 Bashir",balls:[{outcome:"dot"},{outcome:"run",label:"1"},{outcome:"dot"},{outcome:"boundary",label:"4"},{outcome:"dot"},{outcome:"dot"}]}}),
+ h(C.ScoreBand,{team:{code:"ENG"},score:"41/1",overs:"14.0 ov",line:"England \u00b7 1st innings \u00b7 trail by 246",versus:{code:"PAK",name:"Pakistan",score:"287"},over:{label:"Last over \u00b7 Shaheen",balls:[{outcome:"dot"},{outcome:"dot"},{outcome:"run",label:"2"},{outcome:"dot"},{outcome:"wicket"},{outcome:"dot"}]}}),
+ h(C.ScoreBand,{team:{code:"ENG"},score:"183/6",overs:"39.4 ov",line:"England \u00b7 2nd innings \u00b7 won by four wickets",versus:{code:"PAK",name:"Pakistan",score:"287 & 196"},figures:[{icon:"up",label:"Run rate",value:"4.61"}],tag:h(C.Tag,{tone:"accent"},"Play concluded")})));
+</script></body></html>

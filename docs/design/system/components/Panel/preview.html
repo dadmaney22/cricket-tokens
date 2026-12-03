@@ -1,0 +1,16 @@
+<!-- @dsCard group="Molecules" height=200 -->
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Panel</title>
+<style>body{margin:0;padding:16px}.g{display:grid;gap:12px}.r{display:flex;align-items:center;gap:10px;flex-wrap:wrap}</style>
+</head><body><div id="root"></div>
+<script>
+var C=window.CricketManagerDesignSystem_9ca33b,h=React.createElement;
+function row(){return h.apply(null,["div",{className:"r"}].concat([].slice.call(arguments)))}
+function mount(el){ReactDOM.createRoot(document.getElementById("root")).render(el)}
+var t=function(s){return h("div",{style:{fontSize:"var(--font-caption)",color:"var(--text-secondary)"}},s)};
+mount(h("div",{className:"g"},
+ h("div",{style:{display:"grid",gridTemplateColumns:"1fr 1fr",gap:12}},
+ h(C.Panel,{title:"Next",aside:h(C.Tag,{kind:"fact"},"TEST")},t("South Africa, Lord's, in 3 days")),
+ h(C.Panel,{title:"Over break",asking:true},t("Mint title: only when an answer is required"))),
+ h(C.Panel,{title:"Shaheen Shah Afridi to Joe Root",icon:"role-swing-bowler",iconLabel:"Swing bowler",trail:"role-batter",trailLabel:"Batter",aside:h(C.Text,{role:"caption"},"Editing the batter-specific plan")},t("A pairing's head: the bowler's role icon before the title, the batter's after it"))));
+</script></body></html>

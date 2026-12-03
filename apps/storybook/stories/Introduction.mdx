@@ -1,0 +1,34 @@
+import { Meta } from '@storybook/addon-docs/blocks';
+import { TierCounts } from './docs/blocks.jsx';
+
+<Meta title="Introduction" />
+
+# The game's design system
+
+The component kit the game is built from, on the tokens the game loads. Nothing here is a copy:
+the kit is read in place from `docs/design/system/components` (`@kit`), and the stylesheets are
+the committed build in `tokens/build/css`.
+
+```
+tokens/tokens/              W3C DTCG, three tiers, dark only: the source
+        │  npm run tokens          Style Dictionary 5 (tokens/scripts/build.mjs)
+        ▼
+tokens/build/css/           primitives.css, then tokens.css: what the game and this Storybook load
+tokens/build/flat/          the design-system artifact's own tokens.json and tokens.css
+```
+
+## Three tiers
+
+<TierCounts />
+
+- **Primitive**: what values exist (a colour step, a pixel on the space grid). Read only by the semantic tier.
+- **Semantic**: what a value is for (`--surface-panel`, `--space-4`). What pages and the kit read.
+- **Component**: which role a part plays (`--button-padding-regular`). Read by no component yet.
+
+## What to look at
+
+- **Tokens**: the palette, the semantic roles with their reasoning, the component tier.
+- **Kit**: every part, run unmodified on the generated tokens. A missing or misnamed token shows here as a part that has lost its colour or spacing.
+- **Pipeline**: how the build works, and which variables the kit reads and what defines each.
+
+Dark is the only theme; there is no theme switch.

@@ -1,0 +1,25 @@
+<!-- @dsCard group="Organisms" height=660 subtitle="Balls, an event between them, a matchup's face-off, and balls with a replay action" -->
+<!doctype html>
+<html><head><meta charset="utf-8"><title>BallFeed</title>
+<style>body{margin:0;padding:16px}.g{display:grid;gap:10px}</style>
+</head><body><div id="root"></div>
+<script>
+var C=window.CricketManagerDesignSystem_9ca33b,h=React.createElement;
+function mount(el){ReactDOM.createRoot(document.getElementById("root")).render(el)}
+function Demo(){var v=React.useState("47.6");return h("div",{style:{width:720}},h(C.BallFeed,{value:v[0],onSelect:v[1],balls:[
+ {id:"47.6",over:"47.6",outcome:"wicket",text:"Woakes to Shafique, edged, taken by Root at slip. Shafique c Root b Woakes 47 (102)."},
+ {id:"47.5",over:"47.5",outcome:"boundary",label:"4",text:"Woakes to Shafique, overpitched, driven through cover for four."},
+ {over:"47.1",event:{icon:"field",title:"Field change",text:"Three slips and a gully"}},
+ {over:"47.0",event:{icon:"swap",title:"Bowling change",text:"Chris Woakes, Pavilion End"}},
+ {matchup:{bowler:{name:"Chris Woakes",initials:"CW",team:"ENG",line:"Right arm \u00b7 Fast-medium \u00b7 8-2-21-2"},
+  batter:{name:"Abdullah Shafique",initials:"AS",team:"PAK",line:"Right \u00b7 Opener \u00b7 43* (94)"},
+  figures:[{label:"Balls",value:31},{label:"Runs",value:14},{label:"Dots",value:22},{label:"Beaten",value:4},{label:"Edges",value:1},{label:"Out",value:0},{label:"SR",value:"45.2"}],
+  label:"This match",note:h(C.PlanSource,{from:"team"},"Rotate")}},
+ {summary:"End of over 46 \u00b7 Pakistan 152/3"}]}));}
+/* Review item 20: each ball with its own action, a play button at the row's end (the Commentary tab's form). */
+function Actions(){var v=React.useState("");return h("div",{style:{width:720,marginTop:16}},h(C.BallFeed,{onAction:v[1],balls:[
+ {id:"13.6",over:"13.6",outcome:"dot",label:"•",text:"Shaheen to Pope, left alone outside off.",action:{label:"Replay ball 13.6"}},
+ {id:"13.5",over:"13.5",outcome:"wicket",label:"W",text:"Through the gate. Bowled.",action:{label:"Replay ball 13.5"}},
+ {summary:"End of over 13, 4 runs"}]}));}
+mount(h("div",null,h(Demo),h(Actions)));
+</script></body></html>

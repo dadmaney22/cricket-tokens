@@ -1,0 +1,16 @@
+<!-- @dsCard group="Organisms" height=520 subtitle="The band cards: striker, non-striker, bowler; open and folded" -->
+<!doctype html>
+<html><head><meta charset="utf-8"><title>CreaseCard</title>
+<style>body{margin:0;padding:16px}.stage{position:relative;background:var(--outfield);padding:16px}.cap{font:var(--weight-regular) var(--font-micro) var(--font-sans);color:var(--text-muted);margin:6px 0 0}</style>
+</head><body><div id="root"></div>
+<script>
+var C=window.CricketManagerDesignSystem_9ca33b,h=React.createElement;
+
+var G=[{label:"Settled",value:4,tone:"ok",word:"Set"},{label:"Tiredness",value:2,tone:"info",word:"Fresh"}],B=[{label:"Stamina",value:3,tone:"ok",word:"Fresh"},{label:"Rhythm",value:4,tone:"ok",word:"Grooved"}];
+var S=[{label:"4s",value:"11"},{label:"6s",value:"0"},{label:"Dots",value:"61%"},{label:"Control",value:"88%"}];
+function row(folded){return h("div",{className:"stage",style:{display:"grid",gridTemplateColumns:"repeat(3,1fr)",gap:12,marginBottom:12}},
+ h(C.CreaseCard,{name:"Joe Root",initials:"JR",team:"ENG",mark:"striker",yours:true,figure:"93* (162)",sub:"Right-hand batsman, strike rate 57",gauges:G,stats:S,folded:folded}),
+ h(C.CreaseCard,{name:"Wanindu Hasaranga de Silva",initials:"WH",team:"ENG",mark:"partner",yours:true,figure:"12* (31)",sub:"Left-hand batsman, strike rate 39",gauges:G,stats:S,folded:folded}),
+ h(C.CreaseCard,{name:"Pat Cummins",initials:"PC",team:"AUS",figure:"2-45 (14.3)",sub:"Fast bowler, economy 3.10",gauges:B,stats:[{label:"Dots",value:"70%"},{label:"Maidens",value:"3"}],folded:folded}))}
+ReactDOM.createRoot(document.getElementById("root")).render(h("div",null,row(false),row(true),h("p",{className:"cap"},"Open, then folded. The striker's mark is filled and the non-striker's a hollow ring; a long name shortens and keeps its mark.")));
+</script></body></html>

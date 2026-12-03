@@ -1,0 +1,32 @@
+import { Meta } from '@storybook/addon-docs/blocks';
+
+<Meta title="Pipeline/How it builds" />
+
+# How it builds
+
+From `apps/storybook`:
+
+```bash
+npm run tokens         # tokens/tokens -> tokens/build (Style Dictionary), then the flat export
+npm run tokens:check   # fails unless the committed build is what the source builds to
+npm run storybook      # regenerates the kit stories, then serves this
+```
+
+The build is **committed**, so a fresh clone needs only `npm ci` here. Rebuild after editing a
+token file under `tokens/tokens` (that needs `npm ci` in `tokens/` too); `tokens:check` fails on
+a stale build.
+
+## Outputs
+
+| File | For |
+|---|---|
+| `tokens/build/css/primitives.css` | The primitive tier, at `:root`. Loaded first |
+| `tokens/build/css/tokens.css` | The semantic and component tiers, referring into the primitives. Loaded second |
+| `tokens/build/flat/tokens.json`, `tokens.css` | What the design-system artifact holds, mirrored into `docs/design/system` |
+| `tokens/build/js/` | A flat map for scripts, and a type that makes a misspelt token name a compile error |
+
+## The kit stories
+
+`scripts/gen-stories.mjs` turns each part's `preview.html` into a story without touching it: the
+script runs inside a render function with a stand-in `createRoot` that hands the element back.
+The stories are generated into `stories/kit`, which is git-ignored.

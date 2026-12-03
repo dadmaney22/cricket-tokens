@@ -1,0 +1,12 @@
+<!-- @dsCard group="Organisms" height=420 subtitle="Six panels, an icon over a word, on glass" -->
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Dock</title>
+<style>body{margin:0;padding:16px}.stage{position:relative;height:360px;background:var(--outfield);overflow:hidden}.cap{font:var(--weight-regular) var(--font-micro) var(--font-sans);color:var(--text-muted);margin:6px 0 0}</style>
+</head><body><div id="root"></div>
+<script>
+var C=window.CricketManagerDesignSystem_9ca33b,h=React.createElement;
+var ITEMS=[{id:"players",label:"Players",icon:"users"},{id:"scorecard",label:"Scorecard",icon:"list"},{id:"commentary",label:"Commentary",icon:"chat"},{id:"tactics",label:"Tactics",icon:"plan"},{id:"stats",label:"Stats",icon:"trend"},{id:"conditions",label:"Conditions",icon:"conditions"}];
+function Demo(){var s=React.useState("scorecard");return h("div",null,h("div",{className:"stage",style:{padding:16}},h(C.Dock,{items:ITEMS,value:s[0],onChange:s[1]})),
+ h("p",{className:"cap"},"Open: "+(s[0]||"none")+". Press a button to open its panel, the open one to close it."))}
+ReactDOM.createRoot(document.getElementById("root")).render(h(Demo));
+</script></body></html>

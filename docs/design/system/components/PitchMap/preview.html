@@ -1,0 +1,18 @@
+<!-- @dsCard group="Organisms" height=820 -->
+<!doctype html>
+<html><head><meta charset="utf-8"><title>PitchMap</title>
+<style>body{margin:0;padding:16px}.g{display:grid;gap:12px}.r{display:flex;align-items:center;gap:10px;flex-wrap:wrap}</style>
+</head><body><div id="root"></div><div id="more" class="r" style="margin-top:20px;align-items:flex-start"></div>
+<script>
+var C=window.CricketManagerDesignSystem_9ca33b,h=React.createElement;
+function row(){return h.apply(null,["div",{className:"r"}].concat([].slice.call(arguments)))}
+function mount(el){ReactDOM.createRoot(document.getElementById("root")).render(el)}
+var m=[{x:.42,y:.31,ballInOver:1},{x:.55,y:.62,ballInOver:2},{x:.48,y:.34,ballInOver:3,wicket:true},{x:.6,y:.8,ballInOver:4},{x:.38,y:.28,ballInOver:5},{x:.5,y:.45,ballInOver:6}];
+mount(row(h(C.PitchMap,{marks:m,colourByBall:true,keyed:true}),h(C.PitchMap,{marks:m,width:100})));
+var prev=[{x:.45,y:.3},{x:.52,y:.33},{x:.6,y:.58},{x:.4,y:.66},{x:.5,y:.74},{x:.57,y:.52},{x:.44,y:.4},{x:.36,y:.84}];
+var stack=[{x:.5,y:.4,ballInOver:1},{x:.5,y:.4,ballInOver:2},{x:.51,y:.41,ballInOver:3},{x:.5,y:.4,ballInOver:4,wicket:true},{x:.62,y:.7,ballInOver:5},{x:.63,y:.7,ballInOver:6}];
+ReactDOM.createRoot(document.getElementById("more")).render(h(React.Fragment,null,
+ h("div",null,h(C.PitchMap,{marks:stack,previous:prev,width:200}),h("p",{style:{font:"var(--weight-regular) var(--font-micro) var(--font-sans)",color:"var(--text-muted)",margin:"6px 0 0",maxWidth:200}},"previous: the spell's earlier balls, ghosted")),
+ h("div",null,h(C.PitchMap,{marks:stack,previous:prev,spread:true,keyed:true,width:200}),h("p",{style:{font:"var(--weight-regular) var(--font-micro) var(--font-sans)",color:"var(--text-muted)",margin:"6px 0 0",maxWidth:200}},"spread: six balls on one spot, six readable numbers")),
+ h("div",null,h(C.PitchMap,{marks:[{x:.5,y:.44,ballInOver:1},{x:.45,y:.43,ballInOver:2}],bands:[1.5,4.3,7.1],width:200}),h("p",{style:{font:"var(--weight-regular) var(--font-micro) var(--font-sans)",color:"var(--text-muted)",margin:"6px 0 0",maxWidth:200}},"bands: the engine's 1.5, 4.3, 7.1; 4.4 m is good, not full"))));
+</script></body></html>

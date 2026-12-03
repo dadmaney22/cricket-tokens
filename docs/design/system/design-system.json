@@ -1,0 +1,86 @@
+{
+  "v": 3,
+  "assetGroups": {
+    "Brand": {
+      "name": "Brand",
+      "tile": "s",
+      "order": [
+        "total-cricket-mark.svg",
+        "total-cricket-mark-small.svg",
+        "total-cricket-mark-light.svg"
+      ],
+      "files": {
+        "total-cricket-mark.svg": {
+          "name": "total-cricket-mark.svg",
+          "blob": "8fbb1dd00b58e65dc86b13ffdb22c87b",
+          "size": 1152,
+          "type": "image/svg+xml"
+        },
+        "total-cricket-mark-small.svg": {
+          "name": "total-cricket-mark-small.svg",
+          "blob": "cf6c0bf2a7c0ebcb1355d5bfbdc902f0",
+          "size": 415,
+          "type": "image/svg+xml"
+        },
+        "total-cricket-mark-light.svg": {
+          "name": "total-cricket-mark-light.svg",
+          "blob": "ec4104908c64c6044607321e511dbdbb",
+          "size": 1152,
+          "type": "image/svg+xml"
+        }
+      }
+    },
+    "Other": {
+      "files": {},
+      "name": "Other",
+      "order": []
+    },
+    "notes": {
+      "files": {},
+      "name": "notes",
+      "order": []
+    },
+    "uploads": {
+      "name": "uploads",
+      "files": {},
+      "order": []
+    }
+  },
+  "blobs": {},
+  "createdOnFiles": {
+    "at": "2026-10-20T23:20:27.695Z",
+    "v": 1
+  },
+  "docs": {
+    "readme": "project/README.md",
+    "sections": [
+      "project/ui_kits/desktop-app/README.md"
+    ]
+  },
+  "groups": [
+    "Brand",
+    "Other",
+    "notes",
+    "uploads"
+  ],
+  "layout": "files",
+  "libraries": [
+    {
+      "name": "react",
+      "version": "18"
+    },
+    {
+      "name": "react-dom",
+      "version": "18"
+    }
+  ],
+  "namespace": "CricketManagerDesignSystem_9ca33b",
+  "sections": {},
+  "title": "Total Cricket Design System",
+  "lastChange": {
+    "by": "Daniyal",
+    "at": "2026-11-26T20:00:00Z",
+    "via": "Claude Code",
+    "note": "Three kit fixes the Storybook walks found: a held Button's second press takes the action by pointer and key (X-38); HeaderBand's search moves through its results with the arrows, Enter and Escape (X-39); TabBar is a tablist the arrows move along (X-40)."
+  }
+}

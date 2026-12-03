@@ -1,0 +1,14 @@
+<!-- @dsCard group="Atoms" height=150 -->
+<!doctype html>
+<html><head><meta charset="utf-8"><title>GradeMark</title>
+<style>body{margin:0;padding:16px}.g{display:grid;gap:12px}.r{display:flex;align-items:center;gap:10px;flex-wrap:wrap}</style>
+</head><body><div id="root"></div>
+<script>
+var C=window.CricketManagerDesignSystem_9ca33b,h=React.createElement;
+function row(){return h.apply(null,["div",{className:"r"}].concat([].slice.call(arguments)))}
+function lab(k){var a=[].slice.call(arguments,1);return h.apply(null,["div",{className:"r"},h(C.Text,{role:"label",style:{minWidth:76}},k)].concat(a))}
+function mount(el){ReactDOM.createRoot(document.getElementById("root")).render(el)}
+mount(h("div",{className:"g"},
+ lab("pill",h(C.GradeMark,{grade:"high"},"54.17"),h(C.GradeMark,{grade:"mid"},"43.70"),h(C.GradeMark,{grade:"low"},"31.20"),h(C.GradeMark,{grade:"poor"},"14.20"),h(C.GradeMark,{value:"–"})),
+ lab("figure",h(C.GradeMark,{grade:1,variant:"figure"},"54.17"),h(C.GradeMark,{grade:2,variant:"figure"},"43.70"),h(C.GradeMark,{grade:3,variant:"figure"},"31.20"),h(C.GradeMark,{grade:4,variant:"figure"},"14.20"),h(C.GradeMark,{value:"53.00",title:"Not ranked: fewer than five innings"}))));
+</script></body></html>

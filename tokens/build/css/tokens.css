@@ -1,0 +1,474 @@
+/**
+ * Semantic and component tiers. Load after primitives.css. Generated from tokens/: edit those.
+ */
+
+:root {
+  --surface-canvas: var(--core-color-slate-1); /** Page background and the lowest step of the surface ramp (the concept's --bg). The darkest surface. */
+  --surface-panel: var(--core-color-slate-2); /** Panels and cards (the concept's --panel). The surface the text tiers are measured against. */
+  --surface-raised: var(--core-color-slate-3); /** A table head band, a hovered row, the footer bar, a pressed control (the concept's --panel2). */
+  --surface-overlay: var(--core-color-slate-4); /** The top step: tag and pill grounds, inactive grade boxes, avatars, ladder cells (the concept's --panel3). Do not invent a step between two surfaces. Near border (slate 5) to the eye, on purpose: the concept draws a border one shade above the top surface, so a line is felt rather than seen. */
+  --text-primary: var(--core-color-slate-12); /** The thing being read. Dark 15.7:1 on surface-panel, clears 4.5:1 on every surface. */
+  --text-secondary: var(--core-color-slate-11); /** Supports the primary text. Dark 8.8:1 on surface-panel, clears 4.5:1 on every surface. */
+  --text-muted: var(--core-color-slate-9); /** Labels, units, sub-lines. Dark 4.6:1 on surface-panel; misses 4.5:1 on raised (4.23:1), overlay (3.85:1). FLAGGED: this is the concept's own colour, and on the raised and overlay surfaces it falls under 4.5:1 (see the figures above); keep it to non-essential labels and never for the only copy of a value. */
+  --accent: var(--core-color-mint-9); /** The one accent: the current selection and the primary action. Mint in dark. Dark 10.2:1 on surface-panel, clears 4.5:1 on every surface. */
+  --accent-hover: var(--core-color-mint-10); /** Hover state of the accent (the concept's #6BE8B2). Dark 11.9:1 on surface-panel, clears 4.5:1 on every surface. */
+  --accent-subtle: rgba(61, 220, 151, 0.14); /** Tinted fill behind a selected item, a tag or a switch that is on (the concept's --accent-soft). The accent at 14%, the one subtle strength every hue shares (it was 13%). Near lane-pace-fill and striker-row-fill (16%), kept apart: a tint behind a selected thing, a step quieter than a lane or a striker's row. */
+  --accent-border: rgba(61, 220, 151, 0.45); /** Border of an accent-tinted surface: the card of the side you manage on match day. */
+  --text-on-accent: var(--core-color-mint-1); /** Text on a filled accent surface. Dark: 10.7:1 on its fill. */
+  --text-on-accent-muted: rgba(4, 20, 12, 0.75); /** Second line inside a filled accent control (the concept sets it at 75% of the ink). */
+  --focus-ring: var(--core-color-gold-9); /** The keyboard focus ring, solid, 2px, offset 2px. Gold, the opposite temperature to the mint accent, so focused and selected never look alike. Dark 9.3:1 on surface-panel, clears 3.0:1 on every surface. It shares gold 9 with rating-fill, kept apart on purpose: a focus ring and a rating must stay free to part. */
+  --focus-ring-muted: rgba(227, 179, 65, 0.4); /** The focus ring at 40% opacity. */
+  --negative: var(--core-color-red-9); /** A hard block, a wicket, a loss, an injury. Never the only signal. Dark 6.1:1 on surface-panel, clears 4.5:1 on every surface. */
+  --warning: var(--core-color-orange-9); /** Something is waiting or near a limit (the Continue button with a decision outstanding). Never the only signal: the label changes with it. Dark 7.7:1 on surface-panel, clears 4.5:1 on every surface. */
+  --info: var(--core-color-blue-9); /** Neutral notices and confidence. Dark 8.0:1 on surface-panel, clears 4.5:1 on every surface. */
+  --negative-subtle: rgba(255, 93, 108, 0.14); /** Tinted fill for a negative state or tag. */
+  --warning-subtle: rgba(255, 138, 61, 0.14); /** Tinted fill for a warning state or tag. Warning at 14%, the one subtle strength every hue shares (it was 13%). */
+  --warning-border: rgba(255, 138, 61, 0.45); /** Border of a warning-tinted surface: the Banner's warning tone (the board's final warning, P2-04). The warning's own accent-border; it carries no meaning alone, the icon and the words do. */
+  --info-subtle: rgba(106, 176, 255, 0.14); /** Tinted fill for an info state or tag. Near lane-spin-fill (info at 16%), kept apart: a lane is drawn a step stronger than a fill behind text. */
+  --text-on-warning: var(--core-color-orange-1); /** Text on a filled warning surface (Continue with a decision waiting). Dark: 8.2:1 on its fill. */
+  --text-on-negative: var(--core-color-red-1); /** Text on a filled negative surface (the wicket pip, a broken-rule mark). Dark: 6.5:1 on its fill. */
+  --text-on-info: var(--core-color-blue-1); /** Text on a filled info surface (the VC box). Dark: 8.4:1 on its fill. */
+  --lime: var(--core-color-lime-9); /** The second step of the grade ramp. Dark 12.5:1 on surface-panel, clears 4.5:1 on every surface. */
+  --grade-low: var(--core-color-olive-8); /** Third band (g3), an olive. The form strip uses form-low for the same step because the concept draws squares in a slightly lighter olive. */
+  --grade-mid-text: var(--core-color-lime-1); /** Text on a g2 fill. 12.3:1 on its fill */
+  --grade-low-text: var(--core-color-olive-12); /** Text on a g3 fill. 4.1:1 on its fill (misses 4.5:1) FLAGGED: the concept's own pair, under 4.5:1; the number is 12px at 700 and is always also printed, so it is kept as drawn. */
+  --form-low: var(--core-color-olive-9); /** Third step of the form strip's squares (concept.css draws it #7F8A5E, not the pill's olive). On the panel: 4.9:1 (non-text 3:1). */
+  --ball-1: var(--core-color-ball-1); /** Ball 1 of an over (Okabe-Ito). The ball key is kept from the earlier system. The concept's pitch drawing numbers its four balls in a different order (orange, sky, green, yellow), which this key does not follow. */
+  --ball-2: var(--core-color-ball-2); /** Ball 2 of an over (Okabe-Ito orange). */
+  --ball-3: var(--core-color-ball-3); /** Ball 3 of an over (Okabe-Ito green; the dark theme lifts it). */
+  --ball-4: var(--core-color-ball-4); /** Ball 4 of an over (Okabe-Ito yellow). */
+  --ball-5: var(--core-color-ball-5); /** Ball 5 of an over (Okabe-Ito pink). */
+  --ball-6: var(--core-color-ball-6); /** Ball 6 of an over (Okabe-Ito vermilion). */
+  --length-short: rgba(0, 0, 0, 0.18); /** Short band on the pitch (the farthest 30%): a dark shade over the pitch, as in the concept. */
+  --length-good: rgba(61, 220, 151, 0.5); /** Good length band: mint at 50%, the one band that carries the accent, because it is the emphasis. */
+  --length-full: rgba(255, 255, 255, 0.3); /** Full band: white at 30% over the pitch. Equal to fielding-circle, kept apart: see that token. */
+  --length-yorker: rgba(255, 255, 255, 0.45); /** Yorker band: white at 45%, the lightest. */
+  --length-good-marker: rgba(227, 179, 65, 0.9); /** The earlier gold marker on the good length. The restyled PitchMap no longer draws it (mint marks the good length); kept so older screens still resolve. */
+  --border-strong: var(--core-color-slate-6); /** Control borders: buttons, segmented groups, the tools group, switches (the concept's --line2). On panel: 1.57:1, below 3:1 by the concept's design; never use a border to carry meaning on its own. Equal to pip-run, kept apart: see that token. */
+  --border: var(--core-color-slate-5); /** Card and row borders (the concept's --line). On panel: 1.27:1, deliberately faint. */
+  --rating-fill: var(--core-color-gold-9); /** The earned part of a star rating (gold). On panel dark: 9.3:1 (non-text 3:1). Equal to focus-ring and kept apart on purpose: a rating and a focus ring share the gold, not a meaning. */
+  --rating-track: var(--core-color-slate-7); /** The unearned part of a star rating (the concept's #3A4853). On panel: 1.92:1 (non-text 3:1 not met; the filled stars and the printed value carry the meaning). */
+  --meter-track: rgba(255, 255, 255, 0.08); /** The empty part of a bar. White at 8%, the first step of the opacity scale (it was 7%). */
+  --scrim: rgba(0, 0, 0, 0.75); /** The dimming scrim. Black at 75% (it was 72%; the opacity scale has no step between 50 and 75). */
+  --outfield: var(--core-color-mint-3); /** Painted fill of the ground and the wagon wheel. */
+  --outfield-border: var(--core-color-mint-6); /** Edge of the drawn outfield. */
+  --pitch-surface: var(--core-color-sand-9); /** The drawn pitch (the concept's #B9A77A). */
+  --pitch-strip: var(--core-color-sand-10); /** The strip down the middle of the wagon wheel. */
+  --fielding-circle: rgba(255, 255, 255, 0.3); /** The boundary and fielding circle lines on the ground (white at 30%; the dashed 30-yard ring is 22%, drawn in the kit). Equal to length-full (white at 30%) and kept apart on purpose: the circle and a length band are different drawings on one ground. */
+  --pip-run: var(--core-color-slate-6); /** A delivery that scored runs, or a ball pip that was played: the concept's #2A3945. Text on it is text-primary: 10.3:1. Equal to border-strong (slate 6) and kept apart on purpose: an unscored pip is a fill, a strong border is a line; they share the step, not the job. */
+  --attr-key-fill: rgba(61, 220, 151, 0.08); /** The tint behind a key attribute for the selected role, with a 3px accent edge. The accent at 8%, the first step of the opacity scale (it was 9%). */
+  --team-pak: var(--core-color-team-pak); /** Pakistan's roundel fill. White code on it: 5.4:1. */
+  --team-eng: var(--core-color-team-eng); /** England's roundel fill. White code on it: 9.9:1. Near team-sl to the eye; see the team set. */
+  --team-aus: var(--core-color-team-aus); /** Australia's roundel fill. Dark code (#1A1300) on it: 9.3:1. */
+  --team-ind: var(--core-color-team-ind); /** India's roundel fill. White code on it: 5.8:1. */
+  --team-sa: var(--core-color-team-sa); /** South Africa's roundel fill, with a gold ring. White code on it: 6.5:1. Near team-ban to the eye; see the team set. */
+  --team-nz: var(--core-color-team-nz); /** New Zealand's roundel fill, with a light ring. White code on it: 18.9:1. */
+  --team-sl: var(--core-color-team-sl); /** Sri Lanka's roundel fill, with a gold ring. White code on it: 9.6:1. Near team-eng to the eye; see the team set. */
+  --team-wi: var(--core-color-team-wi); /** West Indies' roundel fill. White code on it: 10.1:1. */
+  --team-ban: var(--core-color-team-ban); /** Bangladesh's roundel fill, with a red ring. White code on it: 6.6:1. Near team-sa to the eye; see the team set. */
+  --team-ire: var(--core-color-team-ire); /** Ireland's roundel fill, with an orange ring (#ff883e). White code on it: 5.8:1. Added for career setup's side list (U1, 2026-11-03). */
+  --team-zim: var(--core-color-team-zim); /** Zimbabwe's roundel fill, with a gold ring (#f2c200). White code on it: 7.5:1. Added for career setup's side list (U1, 2026-11-03). */
+  --team-afg: var(--core-color-team-afg); /** Afghanistan's roundel fill, with a red ring (#d1262e). White code on it: 8.3:1. Added for career setup's side list (U1, 2026-11-03). */
+  --accent-selected-fill: rgba(61, 220, 151, 0.24); /** A selected spell, a selected field-lane span, a chosen picture card. The accent at 24%, stronger than accent-subtle because the thing is chosen, not hovered. */
+  --lane-pace-fill: rgba(61, 220, 151, 0.16); /** A pace bowler’s span on the over timeline. The accent at 16%. Equal to striker-row-fill, kept apart: see that token. */
+  --lane-pace-border: rgba(61, 220, 151, 0.4); /** The edge of a pace span. The accent at 40%, the same strength as the spin edge. */
+  --lane-spin-fill: rgba(106, 176, 255, 0.16); /** A spinner’s span on the over timeline. Info at 16%, so pace and spin differ in lightness as well as hue. Near info-subtle (14%), kept a step stronger on purpose, the same strength as the pace lane, so the two lanes read as a pair. */
+  --lane-spin-border: rgba(106, 176, 255, 0.4); /** The edge of a spin span. Info at 40%. */
+  --striker-row-fill: rgba(61, 220, 151, 0.16); /** The start of the striker’s row gradient in At the crease, fading to clear by two-thirds of the row. No edge bar: the gradient alone marks the striker (2026-10-26). Equal to lane-pace-fill (the accent at 16%) and kept apart on purpose: a striker's row and a pace lane are different drawings that happen to share a strength. */
+  --warning-row-fill: rgba(255, 138, 61, 0.08); /** A check or a row that needs fixing. Warning at 8%, behind a warning glyph; never the only signal. Near negative-row-fill to the eye, kept apart on purpose: the hue is the point, and the glyph and the edge carry the meaning. */
+  --negative-row-fill: rgba(255, 93, 108, 0.1); /** A row that breaks a Law, such as a third fielder behind square. Negative at 10%, with the edge and a glyph. Near warning-row-fill to the eye, kept apart: see that token. Drawn at 10% against the warning's 8% because the red reads weaker on the dark ground. */
+  --transparent: var(--core-color-transparent); /** No fill: the ground of a component whose look is its outline alone (a bordered button, a pending pip), until it is hovered. Read by the component tier, which may not name a primitive. Over surface-panel it composites to the panel itself, which is why a check of colour distance puts the two together: they are the same to the eye and opposite in meaning (a fill, and no fill). */
+  --glass: rgba(22, 32, 41, 0.82); /** The glass surface: a card over the ground in the rail (Surface variant glass; the motion ideation's kit batch, board Aerial25D). Surface-raised at 82%, raised from 75% on 2026-11-25 (the user's ruling on the Sit back review's R2): at 75% secondary ink on the glass over pure white measured 3.54:1; 82% is the lowest step at which it passes 4.5:1 (4.53:1; primary ink 8.07:1), and the board's 72% and the spec's 78% (3.94:1) do not. Behind it the ground blurs (blur-glass). Under prefers-reduced-transparency it is drawn as surface-raised, opaque. */
+  --glass-edge: rgba(43, 59, 71, 0.9); /** A glass card's line: border-strong at 90%, the board's 85%. */
+  --glass-shadow: rgba(0, 0, 0, 0.3); /** The shadow under a glass card and the Stage header's portrait: black at 30%, the board's 28% and 35%. Shadows are drawn only on glass (the user's ruling of 2026-11-24, which lifted the no-shadow rule for glass and the Sit back match view). Within ΔE 2 of length-short and segment-pill-track over the panel, and kept apart: a shadow, a band on the pitch and a control's track are different things that happen to be dark and faint. */
+  --segment-pill-track: rgba(8, 12, 16, 0.5); /** The track behind a pill Segmented (variant pill): the canvas at 50%, the board's 55%. Within ΔE 2 of length-short and glass-shadow, kept apart (see glass-shadow). */
+  --scene-ball-red: var(--core-color-scene-ball); /** The red ball in the aerial ground (AerialGround). Drawn inside a light edge (text-primary), because red on the grass is 1.6:1 and the edge is what makes it read (the design review's R4): the edge against the grass is the pair the contrast guard holds. */
+  --scene-night: var(--core-color-scene-night); /** The night over the aerial ground: the picture is multiplied by it (72%, or 42% under the floodlights), and a wet outfield is darkened with it. Never text, never a fill of its own. */
+  --scene-rain: var(--core-color-scene-rain); /** Rain over the aerial ground: the grey the picture is multiplied by while play is stopped for it, and the streaks. */
+  --duration-instant: var(--core-duration-80); /** A press: colour only. */
+  --duration-exit: var(--core-duration-120); /** Anything leaving: a pop-up closing, a card dismissed. Exits are quicker than entries. */
+  --duration-fast: var(--core-duration-140); /** Hover and focus on a control, its colour changes, and the Saved mark fading in and out. */
+  --duration-enter: var(--core-duration-180); /** Anything arriving: a pop-up, a popover, a new row, a tab's content, a bar growing. */
+  --duration-screen: var(--core-duration-200); /** Changing screen: the directional slide in the office, the fade and lift into and out of a match. */
+  --duration-slow: var(--core-duration-220); /** A panel's colour change. Equal to duration-move and kept apart: a colour settling and a thing travelling are different decisions that happen to take the same time. */
+  --duration-move: var(--core-duration-220); /** Something moving to a new place: rows re-sorting or making room, a tab's underline, a fielder to a new position, a meter to a new value. Equal to duration-slow and kept apart (see there). */
+  --duration-moment: var(--core-duration-320); /** A beat of emphasis: the gap between the band's sweep and a moment card, each beat of the result, a ripple on Hawk-Eye, the inbox count's bump. */
+  --duration-land: var(--core-duration-360); /** A delivery dropping onto the pitch map (board Subtle, tile 2). */
+  --duration-puff: var(--core-duration-520); /** The puff of dust where a delivery lands on the pitch map (board Subtle, tile 2). Never drawn while simulating quickly or with motion reduced; the scuff it leaves is the still form. */
+  --duration-linger: var(--core-duration-900); /** A highlight fading back: the score's colour flash, the sweep across the band or a commentary row, a figure that changed in the office. */
+  --duration-stagger: var(--core-duration-20); /** The step between items revealed in turn: a chart's bars rising left to right. */
+  --duration-spin: var(--core-duration-1100); /** One turn of the seam, the loading mark (board Subtle, tile 1): the ball turns on its seam while the game works. */
+  --duration-hold-confirm: var(--core-duration-1200); /** How long a press is held to confirm a decision that cannot be taken back: declaring, stepping in over a plan (board Subtle, tile 7). A wait, not a movement: reduced motion keeps it, and the fill steps instead of growing. */
+  --duration-toss: var(--core-duration-1400); /** The coin toss, flip and land (review item 16, the user's option B, 2026-11-23): it rises tumbling, falls and settles in 1.4 seconds. */
+  --duration-ceremony: var(--core-duration-1500); /** The rare big moments: a trophy, a job offer, being sacked, the launch wordmark. Always skippable by a click or a key. */
+  --duration-hold: var(--core-duration-2000); /** How long a passing status (Saved) stays before it fades. A wait, not a movement: reduced motion keeps it, and the status is shown, then removed. */
+  --duration-wobble: var(--core-duration-2600); /** The seam's slow wobble off its axis while it turns (board Subtle, tile 1). */
+  --delay-hover: var(--core-duration-300); /** How long the pointer rests before a hover preview appears, so sweeping across a table does not flicker it. A wait, not a movement: reduced motion keeps it. */
+  --ease: var(--core-ease-linear); /** Colour and opacity changes. */
+  --ease-out: var(--core-ease-out); /** Things arriving or moving into place. */
+  --ease-in: var(--core-ease-in); /** Things leaving. */
+  --ease-settle: var(--core-ease-settle); /** The few things that land: the toss (review item 16), a ceremony's headline, the inbox count's bump. Quick out, a long gentle landing. */
+  --motion-rise: var(--core-space-6); /** How far a screen's or a tab's content, or a commentary row, rises as it arrives. */
+  --motion-lift: var(--core-space-8); /** How far a pop-up, a card or a beat of the result lifts as it arrives. */
+  --motion-slide: var(--core-space-24); /** How far a screen slides in from the side of the nav item it was reached from. */
+  --motion-scale: var(--core-scale-100); /** Multiplies the match-day durations. 1 while watching; ScreenFrame sets it to motion-scale-fast while the match is simulated quickly. */
+  --motion-scale-fast: var(--core-scale-50); /** motion-scale while simulating quickly: every match-day duration halves, so motion is never the reason a fast sim feels slow. */
+  --font-display: var(--core-font-family-barlow-condensed); /** Barlow Condensed, always bold: headlines, scores, names, panel titles. */
+  --font-sans: var(--core-font-family-inter); /** Inter: every figure and every line of running text. */
+  --font-mono: var(--core-font-family-cascadia-mono); /** Cascadia Mono: code. Drawn by nothing in the kit yet. */
+  --font-title: var(--core-font-size-21); /** The title role (Inter 600). */
+  --font-heading: var(--core-font-size-16); /** The heading role (Inter 600). */
+  --font-body: var(--core-font-size-14); /** The body role and the page's default size. */
+  --font-small: var(--core-font-size-13); /** The small role: profile and card text. */
+  --font-table: var(--core-font-size-12p5); /** Table cells and buttons; compact density swaps it for micro through --table-font in bundle.css. */
+  --font-caption: var(--core-font-size-12); /** The caption role: secondary lines. */
+  --font-note: var(--core-font-size-11p5); /** The note role: a sub-line under a figure. */
+  --font-micro: var(--core-font-size-11); /** The micro role: legends, the smallest running text. */
+  --font-label: var(--core-font-size-10p5); /** The label role: uppercase, tracked, muted. */
+  --font-headline: var(--core-font-size-38); /** The headline role: the one story a screen leads with. */
+  --font-screen-title: var(--core-font-size-34); /** The display role: a screen's title. */
+  --font-score: var(--core-font-size-40); /** The score role: the live score. */
+  --font-figure: var(--core-font-size-30); /** The figure role: the big figure on a card. */
+  --font-score-small: var(--core-font-size-24); /** A score in a small card (no Text role). */
+  --font-nav: var(--core-font-size-22); /** An area in the header band (no Text role). */
+  --font-name: var(--core-font-size-20); /** The name role: a player's name on a card. */
+  --font-panel-title: var(--core-font-size-19); /** A panel's or card's header (no Text role; bundle.css called it --font-band). */
+  --font-mini-title: var(--core-font-size-17); /** The mini-title role: a small card's title. */
+  --font-cta: var(--core-font-size-18); /** The call to action's face: ContinueButton and the large Button, and a feed date (no Text role). */
+  --font-card-title: var(--core-font-size-28); /** A hero card's title: CareerCard and JobOffer (no Text role). */
+  --font-mark: var(--core-font-size-10); /** A mark, not text: a letter in a 16px badge, a large roundel's letters, a batting ladder's number (no Text role). */
+  --font-mark-small: var(--core-font-size-9); /** A smaller mark: a badge's subscript, a chart's tick figure, a fielder's label on the ground (no Text role). */
+  --font-mark-tiny: var(--core-font-size-8p5); /** The smallest mark: a roundel's letters, an outlined badge's letter (no Text role). */
+  --font-word: var(--core-font-size-96); /** The moment word across the Sit back scene (MomentWord): Four, Six, Out. The board's 130 brought down so it clears the band at 720 high. */
+  --font-word-fast: var(--core-font-size-56); /** The moment word while play runs at x4: smaller and shorter, as the motion direction says for fast simulation. */
+  --weight-regular: var(--core-font-weight-regular); /** Running text and figures in a row. */
+  --weight-medium: var(--core-font-weight-medium); /** A quieter emphasis: a crumb, a team's word. */
+  --weight-semibold: var(--core-font-weight-semibold); /** Inter emphasis: title, heading, label, a <b> inside a role. */
+  --weight-bold: var(--core-font-weight-bold); /** The display face, always. */
+  --layout-floor-width: var(--core-size-1280); /** The design floor: every screen must work here. */
+  --layout-floor-height: var(--core-size-720); /** Floor height. */
+  --layout-wide-width: var(--core-size-1600); /** First breakpoint above the floor. */
+  --layout-tall-height: var(--core-size-860); /** Below this height the score band collapses. */
+  --nav-rail-width: var(--core-size-208); /** The earlier navigation rail. The concept screens use the two-row top bar instead; the rail is kept for older screens. */
+  --header-height: var(--core-size-56); /** The earlier simple header band. */
+  --tab-row-height: var(--core-size-36); /** The tab row. */
+  --breadcrumb-height: var(--core-size-30); /** The breadcrumb. */
+  --score-bar-height: var(--core-size-72); /** The earlier score bar. */
+  --score-bar-height-collapsed: var(--core-size-34); /** The score bar collapsed. */
+  --decision-column-width: var(--core-size-384); /** Match day's fixed right-hand column (the concept: 384px). */
+  --list-pane-width: var(--core-size-210); /** The list beside a detail in a ListDetail whose rows are a name and a line (the post-match players page, X-35 W3 fix): a narrow list, narrower than the decision column (decision-column-width), which the inbox takes. */
+  --ground-height: var(--core-size-320); /** The ground drawing. */
+  --reel-list-max-height: var(--core-size-420); /** The live screen's list of moments scrolls inside itself at this height (Avalonia's ReelListMaxHeight), so a long day does not push the controls below it off the screen. */
+  --scroll-list-max-height: var(--core-size-640); /** A long list inside a card scrolls at this height so it does not push the cards below it under the fold: the hub's inbox, the field library on the tactics screen. Twice the ground's height by value only. */
+  --select-min-width: var(--core-size-64); /** A select in a toolbar row takes its column's width, which is nothing there; this is the width of its longest word (a format name). Equal to two space-8 steps by value only. */
+  --pitch-map-width: var(--core-size-200); /** The pitch map (the concept draws it 200px wide). */
+  --measure-narrative: var(--core-measure-62ch); /** Line length of narration. */
+  --row-height: var(--core-size-30); /** Comfortable density. Equal to breadcrumb-height by value only. */
+  --row-height-relaxed: var(--core-size-34); /** Relaxed row height. Equal to score-bar-height-collapsed by value only. */
+  --cell-pad-y: var(--core-space-7); /** Table cell vertical padding (the concept: 7px). */
+  --cell-pad-x: var(--core-space-10); /** Table cell horizontal padding (the concept: 10px). */
+  --modal-moment-width: var(--core-size-620); /** A moment card: a wicket, a milestone, a record, a dropped catch (P2-08). */
+  --modal-summary-width: var(--core-size-760); /** A session's end and an innings' end: two tables side by side and the fall of wickets' ten columns (P2-08 3A, boards H and I). At 620 the side-by-side tables scrolled. Avalonia's ModalSummaryWidth. A screen names this and never writes a multiple of modal-moment-width (X-35 R3). */
+  --modal-day-width: var(--core-size-980); /** Stumps: the day's sessions and a column of moments per session (P2-08 3A, board J). Avalonia's ModalDayWidth. A screen names this and never writes a multiple of modal-moment-width (X-35 R3). */
+  --modal-question-width: var(--core-size-1240); /** A question play waits on, its body a grouped DataTable: who bowls, who goes in next (P2-08). Narrower screens hold the name column and scroll. */
+  --search-width: var(--core-size-280); /** The band's search field when open: it takes the search button's place (X-33). */
+  --select-panel-max-height: var(--core-size-300); /** The most a Select's open list grows before its options scroll inside the panel (review item 2, the user's option B, 2026-11-23): about eleven options at the table size. */
+  --select-inline-panel-width: var(--core-size-200); /** The least an inline Select's open list is wide, right-aligned to its table cell, so a short cell's choices are not cut to the cell (review item 2, 2026-11-23). Equal to pitch-map-width by value only. */
+  --conditions-popover-width: var(--core-size-320); /** The conditions reading, opened from ConditionsRow as a Popover floating over the panels below it (review item 37, 2026-11-23). Equal to ground-height by value only. */
+  --moment-hawkeye-width: var(--core-size-340); /** Hawk-Eye's column on a wicket card, beside the batter's innings (review item 18, board FrameB, 2026-11-23). */
+  --meter-cell-width: var(--core-size-96); /** A ruled Meter in a table cell (the team sheet's Condition column, review item 13): room for its word and its bar on one line, since the Meter became one row (item 3, 2026-11-23). Equal to objective-importance-width by value only. */
+  --moment-wheel-width: var(--core-size-300); /** The wagon wheel's (or a bowler's pitch map's) column on a milestone card, beside the innings (review item 19, board CardMilestone, 2026-11-23). Equal to select-panel-max-height by value only. */
+  --scorebook-name-width: var(--core-size-170); /** A scorebook's name column, batting (board TableB, 2026-11-24). */
+  --scorebook-runs-width: var(--core-size-64); /** A scorebook's runs column (batting) and wickets column (bowling) (board TableB). Equal to select-min-width by value only. */
+  --scorebook-figure-width: var(--core-size-56); /** A scorebook's narrow figure columns: B, 4s, 6s; O, M, R (board TableB). Equal to header-height by value only. */
+  --scorebook-rate-width: var(--core-size-72); /** A scorebook's rate column: SR, Econ (board TableB). Equal to score-bar-height by value only. */
+  --tracking-label: var(--core-font-tracking-0p7); /** A column header or a fact label: uppercase, muted, tracked. */
+  --tracking-score: var(--core-font-tracking-0); /** The display face is never tracked; the score says so explicitly. */
+  --line-title: var(--core-font-line-28); /** title. */
+  --line-heading: var(--core-font-line-22); /** heading. */
+  --line-body: var(--core-font-line-20); /** body and small. */
+  --line-table: var(--core-font-line-18); /** table. */
+  --line-caption: var(--core-font-line-16); /** caption and note. */
+  --line-micro: var(--core-font-line-14); /** micro and label. */
+  --line-display: var(--core-font-line-1p15); /** Every display-face style (Barlow Condensed 700). Unitless, so it scales with the size. A line equal to the size clips the face's descenders, the g of Bowling (the visual sweep, 2026-10-28). */
+  --line-mark: var(--core-font-line-1); /** A mark centred in its own box (a badge, a roundel, a count): the box sets the height, so the line is the size. */
+  --line-narrative: var(--core-font-line-1p55); /** Narration at the narrative measure: the press, a report, a moment's prose. */
+  --line-stack: var(--core-font-line-1p25); /** A name stacked over its sub-line (PlayerName): two lines that read as one. */
+  --margin-heading: var(--core-space-16); /** Under a screen's heading block. */
+  --margin-column-gap: var(--core-space-14); /** Gap between columns and cards (the concept: 14px). */
+  --margin-group-gap: var(--core-space-8); /** Gap between groups. */
+  --margin-band: var(--core-space-12); /** A stacked band's gap from its neighbour. */
+  --margin-row: var(--core-space-3); /** Vertical rhythm of a table. */
+  --margin-modal-score: var(--core-space-20); /** The gap either side of the rule between a modal's title and its score (P2-08). */
+  --nav-dot-gap: var(--core-space-6); /** Between a sub-link's name and its decision dot (`.cm-nav2 a`): HeaderBand (X-33). */
+  --margin-modal-inset: var(--core-space-20); /** The moment card's inset: the sides of its band, head, body and foot, and the gap between its columns and between its strip and its columns (board FrameB, fidelity to the boards for steps 1 to 3, 2026-11-24). Equal to pad-screen and margin-modal-score by value only. */
+  --margin-label-control: var(--core-space-6); /** Between a field's label and its control, a Select's (board DropB, 2026-11-24). Equal to nav-dot-gap by value only. */
+  --margin-option-mark: var(--core-space-10); /** Between an option's mark (a Roundel, an icon) and its words in a Select's list (board DropB, 2026-11-24). */
+  --opacity-disabled: var(--core-opacity-45); /** How far a control fades when it is unavailable (the concept uses .45 on disabled buttons). */
+  --opacity-stage-wash-top: var(--core-opacity-30); /** The team colour at the top of a Stage header's wash, fading down to opacity-stage-wash-foot (the user's later form, 2026-11-24: 28% to 8%, here on the scale's 30 and 8). */
+  --opacity-stage-wash-foot: var(--core-opacity-8); /** The team colour at the foot of a Stage header's wash. */
+  --pad-tight: var(--core-space-2) var(--core-space-7); /** A tag. */
+  --pad-control: var(--core-space-6) var(--core-space-12); /** A button. */
+  --pad-card: var(--core-space-14); /** Card body (the concept pads cards 14px). */
+  --pad-screen: var(--core-space-20); /** Screen edge (the concept: 20px). */
+  --pad-cell: var(--core-space-7) var(--core-space-10); /** A table cell. */
+  --pad-nav: var(--core-space-8) var(--core-space-12); /** A list entry. */
+  --pad-toggle: var(--core-space-5) var(--core-space-10); /** A segment. */
+  --pad-segment-track: var(--core-space-0); /** A segmented group has no inset track; the border is the group's edge. */
+  --pad-group-heading: var(--core-space-12) var(--core-space-0) var(--core-space-4); /** A group heading inside a list. */
+  --pad-table-gutter: var(--core-space-0) var(--core-space-12) var(--core-space-0) var(--core-space-0); /** A scrolling table's right-hand gutter. Moves only together with pad-cell-gutter. */
+  --pad-cell-gutter: var(--core-space-6) var(--core-space-24) var(--core-space-6) var(--core-space-12); /** Header padding that matches the table gutter. */
+  --pad-nav-count: var(--core-space-0) var(--core-space-5); /** Inside an area's decision chip (`.cm-navcnt`), so two digits stay round-ended: HeaderBand (X-33). */
+  --pad-search-field: var(--core-space-0) var(--core-space-0) var(--core-space-0) var(--core-space-10); /** The room before the search icon in the open search field (`.cm-search`): HeaderBand (X-33). */
+  --pad-table-edge: var(--core-space-16); /** A scorebook's first and last cells, its totals strip and its caption, set into the panel's edge (board TableB, 2026-11-24). */
+  --pad-option: var(--core-space-6) var(--core-space-8); /** An option in a Select's list (board DropB, 2026-11-24). */
+  --pad-select-search: var(--core-space-8) var(--core-space-12); /** A Select's search row, full bleed across the panel's head (board DropB, 2026-11-24). Equal to pad-nav by value only. */
+  --pad-toggle-pill: var(--core-space-5) var(--core-space-12); /** A segment of a pill Segmented (board Aerial25D). */
+  --pad-stage: var(--core-space-10) var(--core-space-12); /** A PlayerCard's Stage header. */
+  --radius-tiny: var(--core-radius-2); /** A gauge cell, a stepper cell. */
+  --radius-small: var(--core-radius-4); /** Tags, pills, grade boxes, ladder cells (the concept: 4). */
+  --radius-medium: var(--core-radius-7); /** Buttons, inputs, segmented groups and the tools group (the concept: 5 to 7; 7 is used throughout). */
+  --radius-large: var(--core-radius-10); /** Cards and panels. */
+  --radius-pill: var(--core-radius-pill); /** A switch track. Tags and pills are no longer fully rounded. */
+  --radius-round: var(--core-radius-round); /** Avatars, roundels and ball pips. */
+  --radius-glass: var(--core-radius-14); /** A glass card's corners: the larger curve of the glass rail's cards (board Aerial25D). */
+  --border-width: var(--core-size-1); /** Every structural border. */
+  --focus-ring-width: var(--core-size-2); /** Width of the focus ring. */
+  --focus-ring-offset: var(--core-size-2); /** Offset of the focus ring. Equal to focus-ring-width by value, not by meaning: how far the ring stands off and how thick it is are separate decisions. */
+  --icon-size: var(--core-size-16); /** A line icon at body size (24px viewBox, 1.7px stroke). */
+  --icon-size-caret: var(--core-size-12); /** A dropdown caret or a nav arrow (the Icon atom’s size caret); never below 11px. */
+  --icon-size-small: var(--core-size-13); /** A status mark, a check’s tick, the icon in a button (the Icon atom’s size small). Was 12px, which is now icon-size-caret. */
+  --icon-size-tile: var(--core-size-20); /** An icon on a tile or in an empty state (the Icon atom’s size tile). */
+  --roundel-size: var(--core-size-22); /** A team roundel in a row. */
+  --roundel-size-small: var(--core-size-18); /** A team roundel on a profile’s name line (the Roundel atom’s size small). */
+  --roundel-size-large: var(--core-size-30); /** A team roundel beside a score. */
+  --roundel-size-xlarge: var(--core-size-64); /** A team roundel as the page's subject: the team detail's head (the Roundel atom's size xlarge, X-34). */
+  --crest-size: var(--core-size-62); /** The header crest, overlapping the bottom edge. */
+  --avatar-photo: var(--core-size-52); /** A match-day player photo, with a 2px team-colour ring. */
+  --avatar-initials: var(--core-size-26); /** An initials avatar in a table. */
+  --avatar-profile: var(--core-size-56); /** The portrait on a player’s profile (the Avatar atom’s size profile). */
+  --gauge-cell-width: var(--core-size-9); /** A SegmentGauge cell. */
+  --gauge-cell-height: var(--core-size-12); /** A SegmentGauge cell. Equal to icon-size-caret by value only. */
+  --glyph-row: var(--core-size-16); /** A role glyph in a table row. Equal to icon-size by value, kept apart: a glyph in a row and a line icon are drawn by different parts. */
+  --glyph-profile: var(--core-size-22); /** A role glyph on a profile. Equal to roundel-size by value, kept apart: different parts. */
+  --glyph-shot: var(--core-size-18); /** A shot dial. Equal to roundel-size-small and nav-count-size by value only. */
+  --bar-height: var(--core-size-6); /** A bar (the concept: 6px). */
+  --strip-height: var(--core-size-24); /** A form strip. */
+  --strip-height-small: var(--core-size-14); /** A touch arc. */
+  --icon-button-size: var(--core-size-24); /** The square IconButton. Equal to strip-height by value only. */
+  --icon-button-size-small: var(--core-size-20); /** A small icon button, the − and + of a stepper inside a table row (the IconButton atom’s size small). Equal to icon-size-tile and chart-row-height by value only. */
+  --tag-dot: var(--core-size-5); /** The dot that leads a Tag. */
+  --chip-mark: var(--core-size-6); /** A Tag’s shaped mark (square, triangle, diamond, star), so a state survives colour deficiency. Equal to bar-height, unread-dot-size and nav-dot-size by value only: four different marks that are each 6px. */
+  --on-strike-dot-size: var(--core-size-7); /** The accent dot before the batter on strike (the Dot atom, on-strike). */
+  --unread-dot-size: var(--core-size-6); /** The accent dot before an unread message (the Dot atom, unread). Equal to bar-height, chip-mark and nav-dot-size by value only. */
+  --scrollbar-thickness: var(--core-size-10); /** Thin scrollbars. */
+  --avatar-faceoff: var(--core-size-44); /** A player's initials ring in the matchup face-off (BallFeed), the PlayerCard's compact head size. */
+  --chart-row-height: var(--core-size-20); /** One bar of a Partnerships row (ChartPanel), in the chart and on a moment card's stand. Equal to icon-size-tile and icon-button-size-small by value only. */
+  --nav-count-size: var(--core-size-18); /** A main area's decision chip (`.cm-navcnt`), its min-width and height: HeaderBand (X-33). Equal to roundel-size-small and glyph-shot by value only. */
+  --font-nav-count: var(--core-font-size-11); /** The number in an area's decision chip (`.cm-navcnt`), named for the part so it can move apart from `--font-micro`: HeaderBand (X-33). */
+  --nav-dot-size: var(--core-size-6); /** A link's decision dot (`.cm-navdot`), the warm dot after a sub-link that waits on a decision: HeaderBand (X-33). Equal to bar-height, chip-mark and unread-dot-size by value only. */
+  --feed-icon-size: var(--core-size-28); /** The sender's icon disc on a FeedRow: the inbox's and the Overview's items (P2-02). */
+  --feed-date-width: var(--core-size-76); /** The date column of a compact FeedRow: News, a month of the world's record (P2-02). */
+  --calendar-cell-height: var(--core-size-64); /** A day of the CalendarGrid at its least: the number and two Chips (P2-02). Equal to roundel-size-xlarge by value only. */
+  --bracket-tie-width: var(--core-size-232); /** One tie of a Bracket: a round's column, room for a Roundel, a two-word side, the You Tag and the winner's tick (P2-10). */
+  --bracket-connector-width: var(--core-size-32); /** The gap between a Bracket's rounds, where the connectors carry a winner on (P2-10). */
+  --search-results-width: var(--core-size-560); /** The header band's search results (SearchResults): wider than the field (search-width), because a result needs the line that tells two men of one name apart (X-34). */
+  --search-results-height: var(--core-size-470); /** The most the search results grow under the band at the 1280 x 720 floor; the list scrolls inside them (X-34). */
+  --objective-importance-width: var(--core-size-96); /** The importance Tag's column in an objective row (ObjectiveRow, and JobOffer's expectations): wide enough for "Hoped for" (P2-04). */
+  --pitch-report-key-width: var(--core-size-74); /** The key column of a pitch reading (PitchReport): the traits and the day's forecast line up in it, as the team sheet's card drew them; wide enough for "Days 2–3" (P5-07). */
+  --form-square-size: var(--core-size-11); /** One innings in FormStrip's squares, the player table's Last 6 column: the kit's k-sq square, small enough for six to sit in a table cell beside the figures (P2-09). Equal to font-nav-count by value only: one is a square, the other a type size. */
+  --blur-glass: var(--core-size-10); /** How far a glass card blurs the ground behind it (backdrop-filter). None under prefers-reduced-transparency. Equal to scrollbar-thickness by value, not by meaning. */
+  --stage-portrait: var(--core-size-44); /** The portrait in a PlayerCard's Stage header (the user's decision, 2026-11-23, made smaller 2026-11-24). Equal to avatar-faceoff by value and kept apart: the face-off's avatar and the Stage portrait are sized by separate boards. */
+  --rail-width: var(--core-size-460); /** A glass rail beside the dock on the Sit back screen (GlassRail): the Players, Commentary, Tactics and Conditions rails at 1280 wide and up. The board's 460. */
+  --rail-width-wide: var(--core-size-520); /** The Stats rail, whose charts need the room (GlassRail width wide). The board's 520. */
+  --rail-width-table: var(--core-size-740); /** The Scorecard rail, wide enough that the full table never scrolls sideways (GlassRail width table). The board's 740. */
+  --dock-width: var(--core-size-76); /** The Sit back dock: an icon over a word, six of them (Dock). The board's 76. Equal to feed-date-width by value, not by meaning. */
+  --space-1: var(--core-space-2); /** The one departure from the 4px grid: an optical nudge between a label and the figure above it, and the gap between gauge cells. */
+  --space-2: var(--core-space-4); /** Smallest step of the 4px scale. */
+  --space-3: var(--core-space-8); /** Between related rows. */
+  --space-4: var(--core-space-12); /** A step on the 4px scale. The column gap and a table cell's horizontal padding. */
+  --space-5: var(--core-space-16); /** Between groups. Card padding. */
+  --space-6: var(--core-space-24); /** A step on the 4px scale. Screen padding. */
+  --space-7: var(--core-space-32); /** Between sections. */
+  --space-8: var(--core-space-48); /** Largest step. */
+  --surface-sunken: var(--surface-canvas); /** Wells: text inputs and the translucent stat boxes. The concept has no step between the canvas and a panel (its wells are canvas-dark at 45% over a panel), so in dark this equals the canvas. An alias of surface-canvas, for that reason. */
+  --text-faint: var(--text-muted); /** The concept has three text tiers, so in dark this is the same grey as text-muted. Dark 4.6:1 on surface-panel; misses 4.5:1 on raised (4.23:1), overlay (3.85:1). FLAGGED: the same source-pair shortfall as text-muted; do not use it for anything a player must read. An alias of text-muted: the same grey on purpose. Nothing should choose it over text-muted; it is a candidate to delete (review A4). */
+  --accent-press: var(--accent); /** Pressed state. The concept has no pressed colour, so in dark it equals the accent rather than inventing one. An alias of accent, for that reason. Read by nothing; a candidate to delete (review A4). */
+  --positive: var(--accent); /** A rule that is met, a win, a good outcome. In the concept it is the accent mint. Never the only signal: pair it with a word, an icon or a shape. Dark 10.2:1 on surface-panel, clears 4.5:1 on every surface. An alias of accent: a good outcome is drawn in the accent on purpose (the concept's decision), so the two cannot drift apart. Tag tones positive and accent are the same colour because of it. */
+  --positive-subtle: var(--accent-subtle); /** Tinted fill for a positive state or tag. An alias of accent-subtle, because positive is an alias of accent. */
+  --grade-high: var(--accent); /** Top band of the grade ramp (g1): a graded pill, a graded attribute figure, a form square. Never the only signal: the figure is always printed. */
+  --grade-mid: var(--lime); /** Second band (g2). */
+  --grade-poor: var(--surface-overlay); /** Bottom band (g4): the panel's top step, so a poor figure is the quietest thing in the row rather than a red one. */
+  --grade-high-text: var(--text-on-accent); /** Text on a g1 fill. 10.7:1 on its fill */
+  --grade-poor-text: var(--text-secondary); /** Text on a g4 fill. 7.3:1 on its fill */
+  --form-poor: var(--negative); /** Bottom step of the form strip's squares: red here, where the grade pill's bottom step is a quiet grey. The concept makes this difference, so it is kept; the square is paired with the printed score. */
+  --divider: var(--border); /** Rule between rows inside one structure. The concept uses the same line colour as the card border. An alias of border, on purpose. */
+  --gauge-cell: var(--meter-track); /** An empty cell of a SegmentGauge or an ApproachStepper. An alias of meter-track: an empty gauge cell and an empty meter are one kind of empty (review A1; the cell was white at 8%, the track at 7%, too close to tell apart). */
+  --certainty-band: var(--accent-selected-fill); /** The band behind a range: the accent at 24%. An alias of accent-selected-fill: the band of what a scout is sure of is the chosen strength of the accent (review A1; it was 22%, against 24%). */
+  --team-color: var(--accent); /** The side the manager runs. Set --team-color on the shell element; it defaults to the accent. It tints the header band, the profile header, the score band and the player-card heads, as gradients (see the team tint card), and nothing else. */
+  --cta-alert: var(--warning); /** Fill of Continue when a decision is waiting. Warning rather than negative, because negative is a hard block. The label changes with it: colour is never alone. */
+  --cta-alert-text: var(--text-on-warning); /** Text on the alerting Continue button. */
+  --chart-area-info: var(--info-subtle); /** The area under the opposition’s line on an innings chart. Info at 14%. An alias of info-subtle (review A1; it was info at 12%, against 14%). Read by nothing. */
+  --scene-evening: var(--warning); /** The evening's light over the aerial ground: the warning orange, which is the low sun's colour, laid over the whole picture in soft light at 40%. An alias of warning; never text, never a fill of its own. */
+  --search-icon-gap: var(--nav-dot-gap); /** Between the search icon and the input in the open search field (`.cm-search`): HeaderBand (X-33). An alias of nav-dot-gap: both are an icon beside its word in the header band, one gap on purpose (review A1 proposes naming it gap-icon). */
+  --margin-band-icon: var(--nav-dot-gap); /** Between the clock and the time in a moment card's band (board FrameB, fidelity to the boards for steps 1 to 3, 2026-11-24). An alias of nav-dot-gap: an icon beside its word. */
+  --radius-box: var(--radius-small); /** A letter box (C, VC, Wkld), a rule's name label, an order badge, a pressed icon. An alias of radius-small since K6: the 1px between a letter box and a tag was a step nobody could see (review A1; it was 5px). */
+  --radius-search-field: var(--radius-medium); /** The open search field's frame (`.cm-search`), which carries the focus ring for its input: HeaderBand (X-33). An alias of radius-medium since K6: the search field is an input and rounds like one (review A1; it was 8px). */
+  --typography-title: 600 21px/28px "Inter", "Segoe UI", system-ui, sans-serif; /** Top of the data scale. */
+  --typography-heading: 600 16px/22px "Inter", "Segoe UI", system-ui, sans-serif; /** Heading in Inter. */
+  --typography-body: 400 14px/20px "Inter", "Segoe UI", system-ui, sans-serif; /** Default text (the concept: 14px / 1.43). */
+  --typography-small: 400 13px/20px "Inter", "Segoe UI", system-ui, sans-serif; /** Profile and card text. Its line is body's, 20px: what the Text atom renders and the boards were drawn with. */
+  --typography-table: 400 12.5px/18px "Inter", "Segoe UI", system-ui, sans-serif; /** Table cells and buttons (the concept: 12.5px). Fractional sizes are used where the concept uses them. */
+  --typography-caption: 400 12px/16px "Inter", "Segoe UI", system-ui, sans-serif; /** Secondary lines and segmented controls. */
+  --typography-note: 400 11.5px/16px "Inter", "Segoe UI", system-ui, sans-serif; /** Sub-lines under a figure. */
+  --typography-micro: 400 11px/14px "Inter", "Segoe UI", system-ui, sans-serif; /** Smallest running text: legends and captions. */
+  --typography-label: 600 10.5px/14px "Inter", "Segoe UI", system-ui, sans-serif; /** The micro label: uppercase, muted, tracked 0.6 to 0.8px (the concept: 0.7px). Column heads, fact labels. */
+  --typography-headline: 700 38px/1.15 "Barlow Condensed", "Arial Narrow", sans-serif; /** A news headline on the hub. Mixed case, never tracked. */
+  --typography-screen-title: 700 34px/1.15 "Barlow Condensed", "Arial Narrow", sans-serif; /** A player's name in the profile header. One per screen. */
+  --typography-score: 700 40px/1.15 "Barlow Condensed", "Arial Narrow", sans-serif; /** The live score in the score band. Tabular numerals. */
+  --typography-figure: 700 30px/1.15 "Barlow Condensed", "Arial Narrow", sans-serif; /** The big figure on a player card (3-70, 71*). */
+  --typography-score-small: 700 24px/1.15 "Barlow Condensed", "Arial Narrow", sans-serif; /** A score in a small card. */
+  --typography-nav: 700 22px/1.15 "Barlow Condensed", "Arial Narrow", sans-serif; /** Primary navigation in the top bar. */
+  --typography-name: 700 20px/1.15 "Barlow Condensed", "Arial Narrow", sans-serif; /** A player's name on a match-day card. */
+  --typography-panel-title: 700 19px/1.15 "Barlow Condensed", "Arial Narrow", sans-serif; /** A panel or card header. Nothing in the concept sets display type below 17px. */
+  --typography-mini-title: 700 17px/1.15 "Barlow Condensed", "Arial Narrow", sans-serif; /** The title of a small card, in the accent colour. */
+  --button-padding-regular: var(--pad-control);
+  --button-padding-small: var(--pad-tight);
+  --button-radius: var(--radius-medium);
+  --button-border-width: var(--border-width);
+  --button-font-size-regular: var(--font-table);
+  --button-font-size-small: var(--font-caption);
+  --button-font-weight: var(--weight-semibold);
+  --button-disabled-opacity: var(--opacity-disabled);
+  --button-primary-background: var(--accent);
+  --button-primary-background-hover: var(--accent-hover);
+  --button-primary-text: var(--text-on-accent);
+  --button-emphasis-background: var(--accent-subtle);
+  --button-emphasis-background-hover: var(--accent-subtle);
+  --button-emphasis-text: var(--text-primary);
+  --button-emphasis-border: var(--accent-border);
+  --button-emphasis-border-hover: var(--accent);
+  --button-default-background: var(--transparent);
+  --button-default-background-hover: var(--surface-overlay);
+  --button-default-text: var(--text-primary);
+  --button-default-border: var(--border-strong);
+  --button-quiet-background: var(--transparent);
+  --button-quiet-background-hover: var(--surface-overlay);
+  --button-quiet-text: var(--text-muted);
+  --button-quiet-text-hover: var(--text-primary);
+  --button-danger-background: var(--transparent);
+  --button-danger-background-hover: var(--negative-subtle);
+  --button-danger-text: var(--negative);
+  --button-danger-border: var(--negative);
+  --button-row-background: var(--transparent);
+  --button-row-background-hover: var(--surface-raised);
+  --button-row-text: var(--text-secondary);
+  --button-row-text-hover: var(--text-primary);
+  --divider-thickness: var(--border-width);
+  --divider-section: var(--border);
+  --divider-marker: var(--accent-border);
+  --grade-pill-radius: var(--radius-small);
+  --grade-pill-font-size: var(--font-caption);
+  --grade-pill-mid-text: var(--grade-mid-text);
+  --grade-pill-low-background: var(--grade-low);
+  --grade-pill-low-text: var(--grade-low-text);
+  --icon-button-radius: var(--radius-small);
+  --icon-button-square-regular: var(--icon-button-size);
+  --icon-button-square-small: var(--icon-button-size-small);
+  --icon-button-text: var(--text-muted);
+  --icon-button-background-hover: var(--surface-overlay);
+  --icon-button-text-hover: var(--text-primary);
+  --icon-button-bordered-text: var(--text-secondary);
+  --icon-button-bordered-border: var(--border-strong);
+  --link-font-size: var(--font-caption);
+  --link-radius: var(--radius-tiny);
+  --link-text: var(--accent);
+  --link-text-hover: var(--accent-hover);
+  --link-on-name-text-hover: var(--accent);
+  --pip-font-size: var(--font-caption);
+  --pip-background: var(--surface-overlay);
+  --pip-text: var(--text-secondary);
+  --pip-run-background: var(--pip-run);
+  --pip-run-text: var(--text-primary);
+  --pip-boundary-background: var(--accent);
+  --pip-boundary-text: var(--text-on-accent);
+  --pip-wicket-background: var(--negative);
+  --pip-wicket-text: var(--text-on-negative);
+  --pip-extra-background: var(--info-subtle);
+  --pip-extra-text: var(--info);
+  --pip-pending-background: var(--transparent);
+  --pip-pending-border: var(--border-strong);
+  --segment-item-text-padding: var(--pad-toggle);
+  --segment-item-text-font-size: var(--font-caption);
+  --segment-item-text-color: var(--text-secondary);
+  --segment-item-text-background-hover: var(--surface-overlay);
+  --segment-item-text-color-hover: var(--text-primary);
+  --segment-item-text-background-on: var(--accent);
+  --segment-item-text-color-on: var(--text-on-accent);
+  --segment-item-icon-color: var(--text-muted);
+  --segment-item-icon-background-hover: var(--surface-raised);
+  --segment-item-icon-color-hover: var(--text-primary);
+  --segment-item-icon-background-on: var(--accent-selected-fill);
+  --segment-item-icon-color-on: var(--text-primary);
+  --segment-item-icon-edge-on: var(--accent);
+  --segment-item-tab-color: var(--text-muted);
+  --segment-item-tab-color-hover: var(--text-primary);
+  --segment-item-tab-color-on: var(--text-primary);
+  --segment-item-tab-edge-on: var(--accent);
+  --segment-item-area-color: var(--text-primary);
+  --segment-item-area-color-hover: var(--accent-hover);
+  --segment-item-area-color-on: var(--accent);
+  --surface-padding: var(--pad-card);
+  --surface-border-width: var(--border-width);
+  --surface-card-background: var(--surface-panel);
+  --surface-card-border: var(--border);
+  --surface-card-radius: var(--radius-large);
+  --surface-panel-background: var(--surface-panel);
+  --surface-raised-background: var(--surface-raised);
+  --surface-raised-border: var(--border);
+  --surface-raised-radius: var(--radius-medium);
+  --surface-overlay-background: var(--surface-overlay);
+  --surface-overlay-border: var(--border-strong);
+  --surface-overlay-radius: var(--radius-medium);
+  --surface-outline-border: var(--border);
+  --surface-outline-radius: var(--radius-medium);
+  --surface-edge-negative: var(--negative);
+  --surface-edge-warning: var(--warning);
+  --surface-glass-background: var(--glass);
+  --surface-glass-border: var(--glass-edge);
+  --surface-glass-shadow: var(--glass-shadow);
+  --surface-glass-radius: var(--radius-glass);
+  --surface-glass-blur: var(--blur-glass);
+  --tag-padding: var(--pad-tight);
+  --tag-font-size: var(--font-caption);
+  --tag-font-weight: var(--weight-semibold);
+  --tag-outline-width: var(--border-width);
+  --tag-accent-background: var(--accent-subtle);
+  --tag-accent-text: var(--accent);
+  --tag-warning-background: var(--warning-subtle);
+  --tag-warning-text: var(--warning);
+  --tag-negative-background: var(--negative-subtle);
+  --tag-negative-text: var(--negative);
+  --tag-info-background: var(--info-subtle);
+  --tag-info-text: var(--info);
+  --tag-neutral-text: var(--text-secondary);
+  --tag-pill-background: var(--surface-overlay);
+  --tag-pill-text: var(--text-secondary);
+  --tag-action-background: var(--transparent);
+  --tag-action-text: var(--text-secondary);
+  --tag-action-border: var(--border);
+  --tag-action-background-hover: var(--surface-overlay);
+  --tag-action-text-hover: var(--text-primary);
+  --tag-action-border-hover: var(--border-strong);
+  --tag-fact-text: var(--text-primary);
+  --button-alert-background: var(--cta-alert);
+  --button-alert-text: var(--cta-alert-text);
+  --divider-rule: var(--divider);
+  --grade-pill-high-background: var(--grade-high);
+  --grade-pill-high-text: var(--grade-high-text);
+  --grade-pill-mid-background: var(--grade-mid);
+  --grade-pill-poor-background: var(--grade-poor);
+  --grade-pill-poor-text: var(--grade-poor-text);
+  --tag-positive-background: var(--positive-subtle);
+  --tag-positive-text: var(--positive);
+}

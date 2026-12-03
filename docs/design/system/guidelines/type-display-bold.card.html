@@ -1,0 +1,19 @@
+<!-- @dsCard group="Type" viewport="700x230" name="Display type" subtitle="Barlow Condensed 700 for names, titles, scores and nav; Inter for every data word" -->
+<!doctype html>
+<html data-theme="dark"><head><meta charset="utf-8"><title>Display type</title>
+<link rel="stylesheet" href="../tokens.css">
+<link rel="stylesheet" href="../components/bundle.css">
+<style>
+body{margin:0;padding:14px;background:var(--surface-canvas);color:var(--text-primary);font-family:var(--font-sans)}
+.row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.cap{font-size:10px;line-height:1.5;color:var(--text-muted);margin:8px 0 0}
+.cap strong{color:var(--text-secondary)}
+.fig{margin:0;display:grid;gap:4px;font-size:10px;color:var(--text-muted);font-variant-numeric:tabular-nums}
+.fig b{color:var(--text-secondary);font-weight:600}
+
+</style></head><body>
+<div style="display:grid;gap:8px"><div style="font:700 40px/1 var(--font-display)">231-6 <span style="font-size:24px;color:var(--text-secondary)">72 ov</span></div>
+<div style="font:700 34px/1 var(--font-display)">Saud Shakeel</div><div style="font:700 22px/1 var(--font-display)">Hub &nbsp; Squad &nbsp; Match day</div><div style="font:700 19px/1 var(--font-display)">Over break</div><div style="font:700 17px/1 var(--font-display);color:var(--accent)">Pitch report</div>
+<div class="row" style="margin-top:6px"><span class="cm-mlab">Micro label 10.5px 600 tracked 0.7px</span><span style="font-size:12.5px">Inter data 12.5px</span><span style="font-size:14px;font-variant-numeric:tabular-nums lining-nums">1,684 runs at 48.10</span></div></div>
+<p class="cap">Sizes: 40 score, 38 headline, 34 screen title, 30 figure, 24 small score, 22 nav, 20 name, 19 panel title, 17 mini title. <strong>Weight 700 only, mixed case, never tracked, nothing smaller than 17px.</strong> Fractional data sizes (10.5, 11.5, 12.5) are used because the concept uses them; they render slightly softer than whole pixels.</p>
+</body></html>

@@ -1,0 +1,123 @@
+{
+  "tag": {
+    "$description": "The Tag atom: a small label in one of six tones. The plain shape (item 3 of the 2026-11-23 review) is the word at the caption size in the tone's ink, with a state's icon, no container; a fact is the primary ink. The pill keeps a fill; the action form a border.",
+    "padding": {
+      "$type": "spacing",
+      "$value": "{padding.pad-tight}"
+    },
+    "font-size": {
+      "$type": "dimension",
+      "$value": "{fontSize.font-caption}"
+    },
+    "font-weight": {
+      "$type": "fontWeight",
+      "$value": "{fontWeight.weight-semibold}"
+    },
+    "outline-width": {
+      "$type": "dimension",
+      "$value": "{size.border-width}"
+    },
+    "accent": {
+      "background": {
+        "$type": "color",
+        "$value": "{color.accent-subtle}"
+      },
+      "text": {
+        "$type": "color",
+        "$value": "{color.accent}"
+      }
+    },
+    "positive": {
+      "background": {
+        "$type": "color",
+        "$value": "{color.positive-subtle}"
+      },
+      "text": {
+        "$type": "color",
+        "$value": "{color.positive}"
+      }
+    },
+    "warning": {
+      "background": {
+        "$type": "color",
+        "$value": "{color.warning-subtle}"
+      },
+      "text": {
+        "$type": "color",
+        "$value": "{color.warning}"
+      }
+    },
+    "negative": {
+      "background": {
+        "$type": "color",
+        "$value": "{color.negative-subtle}"
+      },
+      "text": {
+        "$type": "color",
+        "$value": "{color.negative}"
+      }
+    },
+    "info": {
+      "background": {
+        "$type": "color",
+        "$value": "{color.info-subtle}"
+      },
+      "text": {
+        "$type": "color",
+        "$value": "{color.info}"
+      }
+    },
+    "neutral": {
+      "$description": "A neutral state: the secondary ink.",
+      "text": {
+        "$type": "color",
+        "$value": "{color.text-secondary}"
+      }
+    },
+    "pill": {
+      "$description": "The pill shape's neutral: a filled overlay, no outline. Its other tones are the shared ones above.",
+      "background": {
+        "$type": "color",
+        "$value": "{color.surface-overlay}"
+      },
+      "text": {
+        "$type": "color",
+        "$value": "{color.text-secondary}"
+      }
+    },
+    "action": {
+      "$description": "The action form: a small bordered button, always a pill.",
+      "background": {
+        "$type": "color",
+        "$value": "{color.transparent}"
+      },
+      "text": {
+        "$type": "color",
+        "$value": "{color.text-secondary}"
+      },
+      "border": {
+        "$type": "color",
+        "$value": "{color.border}"
+      },
+      "background-hover": {
+        "$type": "color",
+        "$value": "{color.surface-overlay}"
+      },
+      "text-hover": {
+        "$type": "color",
+        "$value": "{color.text-primary}"
+      },
+      "border-hover": {
+        "$type": "color",
+        "$value": "{color.border-strong}"
+      }
+    },
+    "fact": {
+      "$description": "A fact that is not a state (a format): the plain word in the primary ink.",
+      "text": {
+        "$type": "color",
+        "$value": "{color.text-primary}"
+      }
+    }
+  }
+}

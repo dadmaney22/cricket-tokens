@@ -1,0 +1,19 @@
+<!-- @dsCard group="Organisms" height=430 subtitle="Typing: a player highlighted; two men of one name, nothing highlighted" -->
+<!doctype html>
+<html><head><meta charset="utf-8"><title>SearchResults</title>
+<style>body{margin:0;padding:16px}.r{display:flex;gap:16px;align-items:flex-start;zoom:.72}</style>
+</head><body><div id="root"></div>
+<script>
+var C=window.CricketManagerDesignSystem_9ca33b,h=React.createElement;
+function mount(el){ReactDOM.createRoot(document.getElementById("root")).render(el)}
+var NONE=[{name:"Sides",count:0},{name:"Competitions",count:0},{name:"Venues",count:0}];
+var SAME={text:"Same name",tone:"info"};
+mount(h("div",{className:"r"},
+ h(C.SearchResults,{id:"a",groups:[{name:"Players",count:3,items:[
+  {id:"a1",role:"role-batter",name:"Babar Azam",line:"Pakistan \u00b7 Top-order batter \u00b7 born 1994 \u00b7 61 Tests",meta:"Player",selected:true},
+  {id:"a2",role:"role-batter",name:"Babar Rehman",line:"Pakistan \u00b7 Middle-order batter \u00b7 born 1999 \u00b7 uncapped \u00b7 PAK North",meta:"Player"},
+  {id:"a3",role:"role-seam-bowler",name:"Mohammad Babar",line:"Pakistan \u00b7 Seam bowler \u00b7 born 2003 \u00b7 uncapped \u00b7 PAK South",meta:"Player"}]}].concat(NONE)}),
+ h(C.SearchResults,{id:"b",groups:[{name:"Players",count:2,items:[
+  {id:"b1",role:"role-seam-bowler",name:"Khurram Shahzad",tags:[SAME],line:"Pakistan \u00b7 Seam bowler \u00b7 born 1999 \u00b7 9 Tests \u00b7 Cricsheet 27c5715d",meta:"Player"},
+  {id:"b2",role:"role-batter",name:"Khurram Shahzad",tags:[SAME],line:"Pakistan \u00b7 Middle-order batter \u00b7 born 2008 \u00b7 uncapped \u00b7 PAK North \u00b7 new this world",meta:"Player"}]}].concat(NONE)})));
+</script></body></html>

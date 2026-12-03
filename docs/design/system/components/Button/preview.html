@@ -1,0 +1,22 @@
+<!-- @dsCard group="Atoms" height=690 -->
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Button</title>
+<style>body{margin:0;padding:16px}.g{display:grid;gap:12px}.r{display:flex;align-items:center;gap:10px;flex-wrap:wrap}</style>
+</head><body><div id="root"></div>
+<script>
+var C=window.CricketManagerDesignSystem_9ca33b,h=React.createElement;
+function row(){return h.apply(null,["div",{className:"r"}].concat([].slice.call(arguments)))}
+function lab(k){var a=[].slice.call(arguments,1);return h.apply(null,["div",{className:"r"},h(C.Text,{role:"label",style:{minWidth:76}},k)].concat(a))}
+function mount(el){ReactDOM.createRoot(document.getElementById("root")).render(el)}
+mount(h("div",{className:"g"},
+ lab("variant",h(C.Button,{variant:"primary"},"Play on"),h(C.Button,{variant:"emphasis"},"Name the XI"),h(C.Button,null,"Back"),h(C.Button,{variant:"quiet"},"Leave it"),h(C.Button,{variant:"danger"},"Declare")),
+ lab("small",h(C.Button,{variant:"primary",size:"small"},"Save"),h(C.Button,{size:"small"},"Reset"),h(C.Button,{variant:"quiet",size:"small"},"Clear"),h(C.Button,{variant:"danger",size:"small"},"Remove")),
+ lab("icon",h(C.Button,{icon:"swap"},"Change bowler"),h(C.Button,{variant:"quiet",icon:"undo"},"Undo"),h(C.Button,{size:"small",icon:"plus"},"Add trigger")),
+ lab("alert",h(C.Button,{variant:"alert"},"Pick the XI"),h(C.Button,{variant:"primary",size:"large",style:{minWidth:180,justifyContent:"space-between"}},"Continue",h(C.Icon,{name:"right"})),h(C.Button,{variant:"alert",size:"large",style:{minWidth:180,justifyContent:"space-between"}},h("span",null,"Continue",h("small",null,"Select playing XI")),h(C.Icon,{name:"right"}))),
+ lab("row",h("div",{style:{width:220,display:"grid"}},h(C.Button,{variant:"row"},"Test standard"),h(C.Button,{variant:"row",selected:true},"New ball, 3 slips"),h(C.Button,{variant:"row",disabled:true},"Spin attack"))),
+ lab("choice",h("div",{style:{width:320,display:"grid",gap:6}},h(C.Button,{variant:"emphasis",block:true,align:"left",caption:"Take charge of a country."},"New game"),h(C.Button,{block:true,align:"left",caption:"Two sides, one game. No career, no season."},"Play a single match"),h(C.Button,{block:true,align:"left",caption:"Carry on a career."},"Load game"))),
+ lab("inbox",h("div",{style:{width:320,display:"grid"},role:"list"},h(C.Button,{variant:"row",ruled:true,tone:"warm"},"Over break. Who bowls the 73rd?"),h(C.Button,{variant:"row",ruled:true,selected:true},"Squad named for the second Test"),h(C.Button,{variant:"row",ruled:true,tone:"warm",selected:true},"Contract offer: reply by Friday"))),
+ lab("option",h("div",{style:{width:220,display:"grid"},role:"listbox","aria-label":"Charts"},h(C.Button,{variant:"row",option:true},"Run rate"),h(C.Button,{variant:"row",option:true,selected:true},"Manhattan"))),
+ lab("hold",h(C.Button,{variant:"danger",hold:true,onClick:function(){}},"Declare"),h("span",{"data-motion":"reduced",style:{display:"contents"}},h(C.Button,{variant:"danger",hold:true,onClick:function(){}},"Declare, still form"))),
+ lab("states",h(C.Button,{disabled:true},"Disabled"),h(C.Button,{variant:"primary",disabled:true},"Disabled"),h(C.Button,{variant:"primary",caption:"Squad due Wednesday"},"Name the party"),h(C.Button,{selected:true,size:"small",icon:"lines"},"Filter, 2"))));
+</script></body></html>

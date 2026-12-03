@@ -1,29 +1,20 @@
 {
   "name": "cricket-tokens",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "private": true,
-  "description": "The design-token pipeline behind a cricket management game: one W3C DTCG source in three tiers, built by Style Dictionary into CSS for the web kit and XAML for the Avalonia desktop app, shown in Storybook.",
+  "description": "The design-token pipeline of a cricket management game: hand-authored W3C DTCG tokens in three tiers, built by Style Dictionary into the CSS the game loads, and the game's whole component kit in Storybook.",
   "type": "module",
   "scripts": {
-    "import": "node scripts/import-source.mjs",
-    "build:tokens": "node scripts/build.mjs",
-    "check": "node scripts/compare-avalonia.mjs",
-    "storybook": "npm run build:tokens && storybook dev -p 6006",
-    "build-storybook": "storybook build -o storybook-static",
-    "build": "npm run build:tokens && npm run check && npm run coverage && npm run build-storybook",
-    "sync-kit": "node scripts/sync-kit.mjs",
-    "coverage": "node scripts/coverage-kit.mjs"
+    "setup": "npm --prefix tokens ci && npm --prefix apps/storybook ci",
+    "sync": "node scripts/sync-from-game.mjs",
+    "build:tokens": "npm --prefix tokens run build",
+    "check": "npm --prefix tokens run check",
+    "coverage": "npm --prefix tokens run coverage",
+    "check:game": "node scripts/check-game.mjs",
+    "storybook": "npm --prefix apps/storybook run storybook",
+    "build-storybook": "npm --prefix apps/storybook run build-storybook",
+    "test:stories": "npm --prefix apps/storybook run test:stories",
+    "build": "npm run check && npm run coverage && npm run check:game && npm run build-storybook"
   },
-  "license": "MIT",
-  "devDependencies": {
-    "@storybook/addon-docs": "^10.6.7",
-    "@storybook/addon-themes": "^10.6.7",
-    "@storybook/react-vite": "^10.6.7",
-    "@vitejs/plugin-react": "^6.3.0",
-    "react": "^19.3.1",
-    "react-dom": "^19.3.1",
-    "storybook": "^10.6.7",
-    "style-dictionary": "^5.8.0",
-    "vite": "^8.3.8"
-  }
+  "license": "MIT"
 }

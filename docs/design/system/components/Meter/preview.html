@@ -1,0 +1,13 @@
+<!-- @dsCard group="Molecules" height=120 -->
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Meter</title>
+<style>body{margin:0;padding:16px}.g{display:grid;gap:12px}.r{display:flex;align-items:center;gap:10px;flex-wrap:wrap}</style>
+</head><body><div id="root"></div>
+<script>
+var C=window.CricketManagerDesignSystem_9ca33b,h=React.createElement;
+function row(){return h.apply(null,["div",{className:"r"}].concat([].slice.call(arguments)))}
+function mount(el){ReactDOM.createRoot(document.getElementById("root")).render(el)}
+mount(h("div",{className:"g",style:{width:260}},
+ h(C.Meter,{value:.82,band:"positive"}),h(C.Meter,{value:.6,band:"accent"}),h(C.Meter,{value:.35,band:"warning"}),h(C.Meter,{value:.15,band:"negative"}),
+ h(C.Meter,{value:.7,label:"Stamina",figure:"70"})));
+</script></body></html>

@@ -1,0 +1,127 @@
+{
+  "duration": {
+    "$type": "duration",
+    "$description": "Motion (docs/pm/motion-direction.md, 2026-11-23): crisp with accents. The office moves quickly and plainly; match day has a livelier set, carried mostly by the score band and the commentary. Motion only says that something arrived, left, moved or changed; it never blocks input and never holds back a result. Every time, easing and distance here is the only place one is written: a screen names none, and the kit's parts carry the moves. prefers-reduced-motion, or the game's own Motion: Reduced, sets every duration to 0ms (bundle.css) and the distances to 0, so everything appears in its final place; the three waits (delay-hover, duration-hold-confirm, duration-hold) are not movement and are kept.",
+    "duration-instant": {
+      "$value": "{core.duration.80}",
+      "$description": "A press: colour only."
+    },
+    "duration-exit": {
+      "$value": "{core.duration.120}",
+      "$description": "Anything leaving: a pop-up closing, a card dismissed. Exits are quicker than entries."
+    },
+    "duration-fast": {
+      "$value": "{core.duration.140}",
+      "$description": "Hover and focus on a control, its colour changes, and the Saved mark fading in and out."
+    },
+    "duration-enter": {
+      "$value": "{core.duration.180}",
+      "$description": "Anything arriving: a pop-up, a popover, a new row, a tab's content, a bar growing."
+    },
+    "duration-screen": {
+      "$value": "{core.duration.200}",
+      "$description": "Changing screen: the directional slide in the office, the fade and lift into and out of a match."
+    },
+    "duration-slow": {
+      "$value": "{core.duration.220}",
+      "$description": "A panel's colour change. Equal to duration-move and kept apart: a colour settling and a thing travelling are different decisions that happen to take the same time."
+    },
+    "duration-move": {
+      "$value": "{core.duration.220}",
+      "$description": "Something moving to a new place: rows re-sorting or making room, a tab's underline, a fielder to a new position, a meter to a new value. Equal to duration-slow and kept apart (see there)."
+    },
+    "duration-moment": {
+      "$value": "{core.duration.320}",
+      "$description": "A beat of emphasis: the gap between the band's sweep and a moment card, each beat of the result, a ripple on Hawk-Eye, the inbox count's bump."
+    },
+    "duration-land": {
+      "$value": "{core.duration.360}",
+      "$description": "A delivery dropping onto the pitch map (board Subtle, tile 2)."
+    },
+    "duration-puff": {
+      "$value": "{core.duration.520}",
+      "$description": "The puff of dust where a delivery lands on the pitch map (board Subtle, tile 2). Never drawn while simulating quickly or with motion reduced; the scuff it leaves is the still form."
+    },
+    "duration-linger": {
+      "$value": "{core.duration.900}",
+      "$description": "A highlight fading back: the score's colour flash, the sweep across the band or a commentary row, a figure that changed in the office."
+    },
+    "duration-stagger": {
+      "$value": "{core.duration.20}",
+      "$description": "The step between items revealed in turn: a chart's bars rising left to right."
+    },
+    "duration-spin": {
+      "$value": "{core.duration.1100}",
+      "$description": "One turn of the seam, the loading mark (board Subtle, tile 1): the ball turns on its seam while the game works."
+    },
+    "duration-hold-confirm": {
+      "$value": "{core.duration.1200}",
+      "$description": "How long a press is held to confirm a decision that cannot be taken back: declaring, stepping in over a plan (board Subtle, tile 7). A wait, not a movement: reduced motion keeps it, and the fill steps instead of growing."
+    },
+    "duration-toss": {
+      "$value": "{core.duration.1400}",
+      "$description": "The coin toss, flip and land (review item 16, the user's option B, 2026-11-23): it rises tumbling, falls and settles in 1.4 seconds."
+    },
+    "duration-ceremony": {
+      "$value": "{core.duration.1500}",
+      "$description": "The rare big moments: a trophy, a job offer, being sacked, the launch wordmark. Always skippable by a click or a key."
+    },
+    "duration-hold": {
+      "$value": "{core.duration.2000}",
+      "$description": "How long a passing status (Saved) stays before it fades. A wait, not a movement: reduced motion keeps it, and the status is shown, then removed."
+    },
+    "duration-wobble": {
+      "$value": "{core.duration.2600}",
+      "$description": "The seam's slow wobble off its axis while it turns (board Subtle, tile 1)."
+    },
+    "delay-hover": {
+      "$value": "{core.duration.300}",
+      "$description": "How long the pointer rests before a hover preview appears, so sweeping across a table does not flicker it. A wait, not a movement: reduced motion keeps it."
+    },
+    "ease": {
+      "$type": "cubicBezier",
+      "$value": "{core.ease.linear}",
+      "$description": "Colour and opacity changes."
+    },
+    "ease-out": {
+      "$type": "cubicBezier",
+      "$value": "{core.ease.out}",
+      "$description": "Things arriving or moving into place."
+    },
+    "ease-in": {
+      "$type": "cubicBezier",
+      "$value": "{core.ease.in}",
+      "$description": "Things leaving."
+    },
+    "ease-settle": {
+      "$type": "cubicBezier",
+      "$value": "{core.ease.settle}",
+      "$description": "The few things that land: the toss (review item 16), a ceremony's headline, the inbox count's bump. Quick out, a long gentle landing."
+    },
+    "motion-rise": {
+      "$type": "dimension",
+      "$value": "{core.space.6}",
+      "$description": "How far a screen's or a tab's content, or a commentary row, rises as it arrives."
+    },
+    "motion-lift": {
+      "$type": "dimension",
+      "$value": "{core.space.8}",
+      "$description": "How far a pop-up, a card or a beat of the result lifts as it arrives."
+    },
+    "motion-slide": {
+      "$type": "dimension",
+      "$value": "{core.space.24}",
+      "$description": "How far a screen slides in from the side of the nav item it was reached from."
+    },
+    "motion-scale": {
+      "$type": "number",
+      "$value": "{core.scale.100}",
+      "$description": "Multiplies the match-day durations. 1 while watching; ScreenFrame sets it to motion-scale-fast while the match is simulated quickly."
+    },
+    "motion-scale-fast": {
+      "$type": "number",
+      "$value": "{core.scale.50}",
+      "$description": "motion-scale while simulating quickly: every match-day duration halves, so motion is never the reason a fast sim feels slow."
+    }
+  }
+}

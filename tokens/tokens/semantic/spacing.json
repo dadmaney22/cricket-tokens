@@ -1,0 +1,37 @@
+{
+  "spacing": {
+    "$type": "dimension",
+    "space-1": {
+      "$value": "{core.space.2}",
+      "$description": "The one departure from the 4px grid: an optical nudge between a label and the figure above it, and the gap between gauge cells."
+    },
+    "space-2": {
+      "$value": "{core.space.4}",
+      "$description": "Smallest step of the 4px scale."
+    },
+    "space-3": {
+      "$value": "{core.space.8}",
+      "$description": "Between related rows."
+    },
+    "space-4": {
+      "$value": "{core.space.12}",
+      "$description": "A step on the 4px scale. The column gap and a table cell's horizontal padding."
+    },
+    "space-5": {
+      "$value": "{core.space.16}",
+      "$description": "Between groups. Card padding."
+    },
+    "space-6": {
+      "$value": "{core.space.24}",
+      "$description": "A step on the 4px scale. Screen padding."
+    },
+    "space-7": {
+      "$value": "{core.space.32}",
+      "$description": "Between sections."
+    },
+    "space-8": {
+      "$value": "{core.space.48}",
+      "$description": "Largest step."
+    }
+  }
+}

@@ -1,0 +1,167 @@
+{
+  "button": {
+    "$description": "The Button atom, in the variants it draws: primary, emphasis, default, quiet, danger, alert and row. Every colour a variant uses is named here and read by its rule in the kit's stylesheet; a component decides which role a colour plays for it, never which colour. The earlier ghost variant reads default's tokens and link reads default's ink: they are the same look.",
+    "padding": {
+      "$description": "Regular and small.",
+      "regular": {
+        "$type": "spacing",
+        "$value": "{padding.pad-control}"
+      },
+      "small": {
+        "$type": "spacing",
+        "$value": "{padding.pad-tight}"
+      }
+    },
+    "radius": {
+      "$type": "dimension",
+      "$value": "{radius.radius-medium}"
+    },
+    "border-width": {
+      "$type": "dimension",
+      "$value": "{size.border-width}"
+    },
+    "font-size": {
+      "regular": {
+        "$type": "dimension",
+        "$value": "{fontSize.font-table}"
+      },
+      "small": {
+        "$type": "dimension",
+        "$value": "{fontSize.font-caption}"
+      }
+    },
+    "font-weight": {
+      "$type": "fontWeight",
+      "$value": "{fontWeight.weight-semibold}"
+    },
+    "disabled-opacity": {
+      "$type": "number",
+      "$value": "{opacity.opacity-disabled}"
+    },
+    "primary": {
+      "$description": "The one action a screen exists for. At most one per screen.",
+      "background": {
+        "$type": "color",
+        "$value": "{color.accent}"
+      },
+      "background-hover": {
+        "$type": "color",
+        "$value": "{color.accent-hover}"
+      },
+      "text": {
+        "$type": "color",
+        "$value": "{color.text-on-accent}"
+      }
+    },
+    "emphasis": {
+      "$description": "A lead that is not the one primary action: the accent's tint and edge, with ordinary ink.",
+      "background": {
+        "$type": "color",
+        "$value": "{color.accent-subtle}"
+      },
+      "background-hover": {
+        "$type": "color",
+        "$value": "{color.accent-subtle}"
+      },
+      "text": {
+        "$type": "color",
+        "$value": "{color.text-primary}"
+      },
+      "border": {
+        "$type": "color",
+        "$value": "{color.accent-border}"
+      },
+      "border-hover": {
+        "$type": "color",
+        "$value": "{color.accent}"
+      }
+    },
+    "default": {
+      "$description": "Every other action, secondary ones included.",
+      "background": {
+        "$type": "color",
+        "$value": "{color.transparent}"
+      },
+      "background-hover": {
+        "$type": "color",
+        "$value": "{color.surface-overlay}"
+      },
+      "text": {
+        "$type": "color",
+        "$value": "{color.text-primary}"
+      },
+      "border": {
+        "$type": "color",
+        "$value": "{color.border-strong}"
+      }
+    },
+    "quiet": {
+      "$description": "Text only, beside content it must not compete with.",
+      "background": {
+        "$type": "color",
+        "$value": "{color.transparent}"
+      },
+      "background-hover": {
+        "$type": "color",
+        "$value": "{color.surface-overlay}"
+      },
+      "text": {
+        "$type": "color",
+        "$value": "{color.text-muted}"
+      },
+      "text-hover": {
+        "$type": "color",
+        "$value": "{color.text-primary}"
+      }
+    },
+    "danger": {
+      "$description": "An action that loses something: Declare, Leave the match.",
+      "background": {
+        "$type": "color",
+        "$value": "{color.transparent}"
+      },
+      "background-hover": {
+        "$type": "color",
+        "$value": "{color.negative-subtle}"
+      },
+      "text": {
+        "$type": "color",
+        "$value": "{color.negative}"
+      },
+      "border": {
+        "$type": "color",
+        "$value": "{color.negative}"
+      }
+    },
+    "alert": {
+      "$description": "The primary action when a decision is waiting. Its hover is the fill mixed 14% towards white, which the stylesheet computes from this token, so there is no hover token.",
+      "background": {
+        "$type": "color",
+        "$value": "{color.cta-alert}"
+      },
+      "text": {
+        "$type": "color",
+        "$value": "{color.cta-alert-text}"
+      }
+    },
+    "row": {
+      "$description": "A button that is one row of a list: no fill until it is hovered.",
+      "background": {
+        "$type": "color",
+        "$value": "{color.transparent}"
+      },
+      "background-hover": {
+        "$type": "color",
+        "$value": "{color.surface-raised}"
+      },
+      "text": {
+        "$type": "color",
+        "$value": "{color.text-secondary}"
+      },
+      "text-hover": {
+        "$type": "color",
+        "$value": "{color.text-primary}"
+      }
+    }
+  }
+}

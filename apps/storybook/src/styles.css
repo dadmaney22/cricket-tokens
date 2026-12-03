@@ -1,0 +1,17 @@
+@import url("../../../tokens/build/css/primitives.css");
+@import url("../../../tokens/build/css/tokens.css");
+@import url("./fonts.css");
+@import url("@kit/bundle.css");
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  background: var(--surface-canvas);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+}

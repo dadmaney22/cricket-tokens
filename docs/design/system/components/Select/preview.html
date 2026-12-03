@@ -1,0 +1,15 @@
+<!-- @dsCard group="Atoms" height=560 subtitle="Board DropB: the twelve-country list open with its search; an inline cell open in a table row" -->
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Select</title>
+<style>body{margin:0;padding:16px}.g{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px;align-items:start}</style>
+</head><body><div id="root"></div>
+<script>
+var C=window.CricketManagerDesignSystem_9ca33b,h=React.createElement;
+function mount(el){ReactDOM.createRoot(document.getElementById("root")).render(el)}
+var NATIONS=[["AFG","Afghanistan"],["AUS","Australia"],["BAN","Bangladesh"],["ENG","England"],["IND","India"],["IRE","Ireland"],["NZ","New Zealand"],["PAK","Pakistan"],["SA","South Africa"],["SL","Sri Lanka"],["WI","West Indies"],["ZIM","Zimbabwe"]].map(function(n){return {value:n[0],label:n[1],mark:{roundel:n[0]}}});
+mount(h("div",{className:"g"},
+ h("div",{style:{width:280}},h(C.Select,{label:"Nationality",options:NATIONS,defaultValue:"PAK",searchPlaceholder:"Type to find a country",defaultOpen:true})),
+ h("div",{style:{display:"grid",gridTemplateColumns:"1fr auto",alignItems:"center",gap:8}},
+  h(C.Text,{role:"small"},h("b",null,"Shaheen Afridi")),
+  h(C.Select,{variant:"inline","aria-label":"Applies to",options:["All batters","Right-handers","Left-handers","Tail"],defaultValue:"All batters"}))));
+</script></body></html>

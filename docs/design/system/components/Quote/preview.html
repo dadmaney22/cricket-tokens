@@ -1,0 +1,14 @@
+<!-- @dsCard group="Molecules" height=330 subtitle="A headline (lead), a journalist's question (body), lines quoted back (small)" -->
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Quote</title>
+<style>body{margin:0;padding:16px 24px}.g{display:grid;gap:16px;max-width:560px}</style>
+</head><body><div id="root"></div>
+<script>
+var C=window.CricketManagerDesignSystem_9ca33b,h=React.createElement;
+function mount(el){ReactDOM.createRoot(document.getElementById("root")).render(el)}
+mount(h("div",{className:"g"},
+ h(C.Quote,{by:"Nadia Farooqi",source:"The Daily Crease",when:"Mon 8 Jun",says:"wrote",size:"lead"},"Shafique's omission still unexplained"),
+ h(C.Quote,{by:"Nadia Farooqi",source:"The Daily Crease",says:"asks"},"Abdullah Shafique was certain to play this series and he watched it from the balcony. Was that a cricket decision or a message?"),
+ h(C.Quote,{by:"You, to Asif Mirza",when:"Mon 8 Jun",says:"said",size:"small"},"Shan is our captain for this series."),
+ h(C.Quote,{by:"Javed Lodhi",source:"broadcaster",when:"Wed 10 Jun",says:"wrote",size:"small"},"Changing captains mid-series is a gamble. Shakeel has the head for it; the timing is the question.")));
+</script></body></html>

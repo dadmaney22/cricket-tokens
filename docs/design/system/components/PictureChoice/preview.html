@@ -1,0 +1,13 @@
+<!-- @dsCard group="Molecules" height=170 -->
+<!doctype html>
+<html><head><meta charset="utf-8"><title>PictureChoice</title>
+<style>body{margin:0;padding:16px}.g{display:grid;gap:12px}.r{display:flex;align-items:center;gap:10px;flex-wrap:wrap}</style>
+</head><body><div id="root"></div>
+<script>
+var C=window.CricketManagerDesignSystem_9ca33b,h=React.createElement;
+function mount(el){ReactDOM.createRoot(document.getElementById("root")).render(el)}
+function dot(x,y){return h("circle",{key:x+"-"+y,cx:x,cy:y,r:9,className:"gr-f",style:{fill:"var(--text-primary)"}})}
+function pic(p){return h("svg",{viewBox:"0 0 320 320",width:44,height:44,"aria-hidden":"true"},h("circle",{cx:160,cy:160,r:152,style:{fill:"var(--outfield)"}}),h("rect",{x:151,y:118,width:18,height:84,style:{fill:"var(--pitch-surface)"}}),p.map(function(q){return dot(q[0],q[1])}))}
+function Demo(){var v=React.useState("bal");return h(C.PictureChoice,{label:"Captain’s style",value:v[0],onChange:v[1],options:[{value:"att",label:"Attack",sub:"4 close",picture:pic([[141,86],[124,93],[108,103],[90,122]])},{value:"bal",label:"Balanced",sub:"2 close, 2 out",picture:pic([[141,86],[124,93],[62,146],[252,134]])},{value:"save",label:"Save runs",sub:"1 close, 4 out",picture:pic([[141,86],[40,140],[280,220],[110,300]])}]});}
+mount(h(Demo));
+</script></body></html>

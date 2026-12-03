@@ -1,0 +1,12 @@
+<!-- @dsCard group="Molecules" height=110 -->
+<!doctype html>
+<html><head><meta charset="utf-8"><title>MetaLine</title>
+<style>body{margin:0;padding:16px}.g{display:grid;gap:14px}</style>
+</head><body><div id="root"></div>
+<script>
+var C=window.CricketManagerDesignSystem_9ca33b,h=React.createElement;
+function mount(el){ReactDOM.createRoot(document.getElementById("root")).render(el)}
+mount(h("div",{className:"g"},
+ h(C.Text,{role:"caption",tone:"secondary"},h(C.MetaLine,{items:["1st Test of 3","Lord's","Thu 4 Jun","five days"]})),
+ h(C.Text,{role:"body"},h(C.MetaLine,{items:["PAK","2026","31 players","23 Nov 14:02"]}))));
+</script></body></html>

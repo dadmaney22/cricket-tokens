@@ -1,0 +1,11 @@
+<!-- @dsCard group="Molecules" height=110 subtitle="The four levels in the game's words, and a level with a sentence" -->
+<!doctype html>
+<html><head><meta charset="utf-8"><title>KnowledgeMeter</title>
+<style>body{margin:0;padding:16px}.g{display:grid;gap:12px}.r{display:flex;align-items:center;gap:10px;flex-wrap:wrap}</style>
+</head><body><div id="root"></div>
+<script>
+var C=window.CricketManagerDesignSystem_9ca33b,h=React.createElement;
+function row(){return h.apply(null,["div",{className:"r"}].concat([].slice.call(arguments)))}
+function mount(el){ReactDOM.createRoot(document.getElementById("root")).render(el)}
+mount(h("div",{className:"g"},row(h(C.KnowledgeMeter,{level:1}),h(C.KnowledgeMeter,{level:2}),h(C.KnowledgeMeter,{level:3}),h(C.KnowledgeMeter,{level:4})),row(h(C.KnowledgeMeter,{level:2,note:"Watched a few times: the figures are an opinion"}))));
+</script></body></html>

@@ -1,0 +1,18 @@
+<!-- @dsCard group="Organisms" height=300 subtitle="A pairing being edited: Shaheen Shah Afridi to Joe Root" -->
+<!doctype html>
+<html><head><meta charset="utf-8"><title>PlanLayers</title>
+<style>body{margin:0;padding:16px}.g{display:grid;gap:10px;max-width:900px}</style>
+</head><body><div id="root"></div>
+<script>
+var C=window.CricketManagerDesignSystem_9ca33b,h=React.createElement;
+function mount(el){ReactDOM.createRoot(document.getElementById("root")).render(el)}
+function S(v){return h(C.Select,{options:[v],"aria-label":v})}
+mount(h("div",{className:"g"},h(C.PlanLayers,{editing:"bat",
+ layers:[{key:"team",label:"Team plan"},{key:"bowl",label:"Bowler’s plan"},{key:"bat",label:"Batter-specific"}],
+ rows:[
+  {key:"ll",label:"Line, length",cells:{team:{value:"Fourth stump, good length",state:"lost"},bowl:{value:"Fourth stump, full",state:"lost"},bat:{editor:S("Fourth stump, full")}},result:"Fourth stump, full"},
+  {key:"f",label:"Field",cells:{team:{value:"Test standard",state:"lost"},bowl:{value:"New ball, 3 slips",state:"win"},bat:{editor:S("Use the bowler’s plan")}},result:"New ball, 3 slips"},
+  {key:"v",label:"Variation",cells:{team:{value:"Bowler’s choice",state:"lost"},bowl:{value:"Inswinger, 2 an over",state:"lost"},bat:{editor:S("Inswinger, 1 an over")}},result:"Inswinger, 1 an over"},
+  {key:"s",label:"Longest spell",cells:{team:{state:"none"},bowl:{value:"7 overs",state:"win"},bat:{editor:S("Use the bowler’s plan")}},result:"7 overs"},
+  {key:"n",label:"New ball",cells:{team:{value:"Take it when due",state:"win"},bowl:{state:"none"},bat:{editor:S("Use the team plan")}},result:"Take it when due"}]})));
+</script></body></html>

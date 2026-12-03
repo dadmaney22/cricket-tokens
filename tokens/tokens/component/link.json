@@ -1,0 +1,27 @@
+{
+  "link": {
+    "$description": "The Link atom: accent text that underlines on hover, or a name that opens a profile in its line's own type.",
+    "font-size": {
+      "$type": "dimension",
+      "$value": "{fontSize.font-caption}"
+    },
+    "radius": {
+      "$type": "dimension",
+      "$value": "{radius.radius-tiny}"
+    },
+    "text": {
+      "$type": "color",
+      "$value": "{color.accent}"
+    },
+    "text-hover": {
+      "$type": "color",
+      "$value": "{color.accent-hover}"
+    },
+    "on-name": {
+      "text-hover": {
+        "$type": "color",
+        "$value": "{color.accent}"
+      }
+    }
+  }
+}

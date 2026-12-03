@@ -1,0 +1,17 @@
+{
+  "opacity": {
+    "$type": "number",
+    "opacity-disabled": {
+      "$value": "{core.opacity.45}",
+      "$description": "How far a control fades when it is unavailable (the concept uses .45 on disabled buttons)."
+    },
+    "opacity-stage-wash-top": {
+      "$value": "{core.opacity.30}",
+      "$description": "The team colour at the top of a Stage header's wash, fading down to opacity-stage-wash-foot (the user's later form, 2026-11-24: 28% to 8%, here on the scale's 30 and 8)."
+    },
+    "opacity-stage-wash-foot": {
+      "$value": "{core.opacity.8}",
+      "$description": "The team colour at the foot of a Stage header's wash."
+    }
+  }
+}

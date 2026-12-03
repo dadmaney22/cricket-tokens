@@ -1,0 +1,50 @@
+{
+  "lineHeight": {
+    "$type": "dimension",
+    "$description": "The type scale's lines. Two styles share a line where the Text atom draws them on one (small on body's, note on caption's, label on micro's); every display-face style takes line-display.",
+    "line-title": {
+      "$value": "{core.font.line.28}",
+      "$description": "title."
+    },
+    "line-heading": {
+      "$value": "{core.font.line.22}",
+      "$description": "heading."
+    },
+    "line-body": {
+      "$value": "{core.font.line.20}",
+      "$description": "body and small."
+    },
+    "line-table": {
+      "$value": "{core.font.line.18}",
+      "$description": "table."
+    },
+    "line-caption": {
+      "$value": "{core.font.line.16}",
+      "$description": "caption and note."
+    },
+    "line-micro": {
+      "$value": "{core.font.line.14}",
+      "$description": "micro and label."
+    },
+    "line-display": {
+      "$value": "{core.font.line.1p15}",
+      "$description": "Every display-face style (Barlow Condensed 700). Unitless, so it scales with the size. A line equal to the size clips the face's descenders, the g of Bowling (the visual sweep, 2026-10-28).",
+      "$type": "number"
+    },
+    "line-mark": {
+      "$value": "{core.font.line.1}",
+      "$description": "A mark centred in its own box (a badge, a roundel, a count): the box sets the height, so the line is the size.",
+      "$type": "number"
+    },
+    "line-narrative": {
+      "$value": "{core.font.line.1p55}",
+      "$description": "Narration at the narrative measure: the press, a report, a moment's prose.",
+      "$type": "number"
+    },
+    "line-stack": {
+      "$value": "{core.font.line.1p25}",
+      "$description": "A name stacked over its sub-line (PlayerName): two lines that read as one.",
+      "$type": "number"
+    }
+  }
+}

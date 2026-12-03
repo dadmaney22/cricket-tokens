@@ -1,0 +1,11 @@
+<!-- @dsCard group="Templates" height=260 -->
+<!doctype html>
+<html><head><meta charset="utf-8"><title>MainRail</title>
+<style>body{margin:0;padding:16px}.g{display:grid;gap:10px}</style>
+</head><body><div id="root"></div>
+<script>
+var C=window.CricketManagerDesignSystem_9ca33b,h=React.createElement;
+function mount(el){ReactDOM.createRoot(document.getElementById("root")).render(el)}
+function P(t,g){return h("div",{className:g?"cm-grow":"",style:{border:"1px solid var(--border)",borderRadius:8,padding:12,fontSize:12,color:"var(--text-secondary)",minHeight:40}},t)}
+mount(h("div",{style:{height:220,display:"flex"}},h(C.MainRail,{style:{flex:1},main:[P("At the crease"),P("Last over",1)],rail:[P("Decision column"),P("Your bowler")]})));
+</script></body></html>

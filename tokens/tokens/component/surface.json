@@ -1,0 +1,106 @@
+{
+  "surface": {
+    "$description": "The Surface atom: card, panel, raised, overlay and outline, padded or not, with an optional state-coloured edge. The card is panel colour, a 1px line, 10px corners and no shadow; an edge swaps its line for a state colour, and a word inside should say the state too.",
+    "padding": {
+      "$type": "spacing",
+      "$value": "{padding.pad-card}"
+    },
+    "border-width": {
+      "$type": "dimension",
+      "$value": "{size.border-width}"
+    },
+    "card": {
+      "background": {
+        "$type": "color",
+        "$value": "{color.surface-panel}"
+      },
+      "border": {
+        "$type": "color",
+        "$value": "{color.border}"
+      },
+      "radius": {
+        "$type": "dimension",
+        "$value": "{radius.radius-large}"
+      }
+    },
+    "panel": {
+      "$description": "The ground alone: no line, no corners.",
+      "background": {
+        "$type": "color",
+        "$value": "{color.surface-panel}"
+      }
+    },
+    "raised": {
+      "background": {
+        "$type": "color",
+        "$value": "{color.surface-raised}"
+      },
+      "border": {
+        "$type": "color",
+        "$value": "{color.border}"
+      },
+      "radius": {
+        "$type": "dimension",
+        "$value": "{radius.radius-medium}"
+      }
+    },
+    "overlay": {
+      "background": {
+        "$type": "color",
+        "$value": "{color.surface-overlay}"
+      },
+      "border": {
+        "$type": "color",
+        "$value": "{color.border-strong}"
+      },
+      "radius": {
+        "$type": "dimension",
+        "$value": "{radius.radius-medium}"
+      }
+    },
+    "outline": {
+      "$description": "An edge and no fill.",
+      "border": {
+        "$type": "color",
+        "$value": "{color.border}"
+      },
+      "radius": {
+        "$type": "dimension",
+        "$value": "{radius.radius-medium}"
+      }
+    },
+    "edge": {
+      "negative": {
+        "$type": "color",
+        "$value": "{color.negative}"
+      },
+      "warning": {
+        "$type": "color",
+        "$value": "{color.warning}"
+      }
+    },
+    "glass": {
+      "$description": "Glass: a translucent card over the ground, the ground blurred behind it, a larger curve and a soft shadow (board Aerial25D). Opaque surface-raised under prefers-reduced-transparency.",
+      "background": {
+        "$type": "color",
+        "$value": "{color.glass}"
+      },
+      "border": {
+        "$type": "color",
+        "$value": "{color.glass-edge}"
+      },
+      "shadow": {
+        "$type": "color",
+        "$value": "{color.glass-shadow}"
+      },
+      "radius": {
+        "$type": "dimension",
+        "$value": "{radius.radius-glass}"
+      },
+      "blur": {
+        "$type": "dimension",
+        "$value": "{size.blur-glass}"
+      }
+    }
+  }
+}

@@ -1,0 +1,11 @@
+<!-- @dsCard group="Molecules" height=140 -->
+<!doctype html>
+<html><head><meta charset="utf-8"><title>RuleSentence</title>
+<style>body{margin:0;padding:16px}.g{display:grid;gap:10px}</style>
+</head><body><div id="root"></div>
+<script>
+var C=window.CricketManagerDesignSystem_9ca33b,h=React.createElement;
+function mount(el){ReactDOM.createRoot(document.getElementById("root")).render(el)}
+function S(v,o){return h(C.Select,{inline:true,value:v,options:o,onChange:function(){}})}
+mount(h("div",{style:{width:560}},h(C.RuleSentence,{onRemove:function(){}},"If",S("2 wickets",["1 wicket","2 wickets","3 wickets"]),"fall in",S("5 overs",["3 overs","5 overs","10 overs"]),",",S("Block",["Block","Rotate","Attack","Go hard"]),"for",S("5 overs",["5 overs","10 overs"]))));
+</script></body></html>

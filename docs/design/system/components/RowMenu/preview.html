@@ -1,0 +1,18 @@
+<!-- @dsCard group="Molecules" height=400 subtitle="A man in the side, and a reserve: as the team sheet's boards draw them" -->
+<!doctype html>
+<html><head><meta charset="utf-8"><title>RowMenu</title>
+<style>body{margin:0;padding:16px}.g{display:flex;gap:24px;align-items:flex-start;flex-wrap:wrap}</style>
+</head><body><div id="root"></div>
+<script>
+var C=window.CricketManagerDesignSystem_9ca33b,h=React.createElement;
+function mount(el){ReactDOM.createRoot(document.getElementById("root")).render(el)}
+mount(h("div",{className:"g"},
+ h("div",{style:{width:268}},h(C.RowMenu,{title:"Babar Azam \u00b7 No. 4",items:[
+  {badge:"C",label:"Make captain"},{icon:"role-keeper",label:"Set wicketkeeper"},
+  {icon:"ball",sub:"1",label:"First bowler",disabled:true,reason:"Not a bowler"},{icon:"ball",sub:"2",label:"Second bowler",disabled:true,reason:"Not a bowler"},
+  {divider:true},{icon:"swap",label:"Replace\u2026"},{icon:"up",label:"Move up the order"},{icon:"down",label:"Move down the order"},
+  {divider:true},{icon:"user",label:"View profile"}]})),
+ h("div",{style:{width:268}},h(C.RowMenu,{title:"Mir Hamza \u00b7 reserve",items:[
+  {icon:"swap",label:"Add to XI\u2026",disabled:true,reason:"Injured"},{badge:"12",badgeOutline:true,label:"Make 12th man",disabled:true,reason:"Injured"},
+  {divider:true},{icon:"user",label:"View profile"}]}))));
+</script></body></html>

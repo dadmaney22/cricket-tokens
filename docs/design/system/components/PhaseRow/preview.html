@@ -1,0 +1,11 @@
+<!-- @dsCard group="Molecules" height=160 -->
+<!doctype html>
+<html><head><meta charset="utf-8"><title>PhaseRow</title>
+<style>body{margin:0;padding:16px}.g{display:grid;gap:10px}</style>
+</head><body><div id="root"></div>
+<script>
+var C=window.CricketManagerDesignSystem_9ca33b,h=React.createElement;
+function mount(el){ReactDOM.createRoot(document.getElementById("root")).render(el)}
+function L(t,v){return h("div",{style:{display:"grid",gridTemplateColumns:"34px 1fr",gap:8,alignItems:"center"}},h(C.Text,{kind:"caption"},t),h(C.ApproachSlider,{value:v,label:t}))}
+mount(h("div",{className:"cm-surface card",style:{width:460}},h(C.PhaseRow,{phase:"New ball",sub:"Overs 1–15",now:true},L("Pace",1),L("Spin",2)),h(C.PhaseRow,{phase:"Old ball",sub:"Overs 16–80"},L("Pace",2),L("Spin",3))));
+</script></body></html>

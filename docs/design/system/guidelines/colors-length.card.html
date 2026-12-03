@@ -1,0 +1,21 @@
+<!-- @dsCard group="Colors" viewport="700x210" name="Length bands" subtitle="Four bands over the pitch surface, named on the drawing" -->
+<!doctype html>
+<html data-theme="dark"><head><meta charset="utf-8"><title>Length bands</title>
+<link rel="stylesheet" href="../tokens.css">
+<link rel="stylesheet" href="../components/bundle.css">
+<style>
+body{margin:0;padding:14px;background:var(--surface-canvas);color:var(--text-primary);font-family:var(--font-sans)}
+.row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.cap{font-size:10px;line-height:1.5;color:var(--text-muted);margin:8px 0 0}
+.cap strong{color:var(--text-secondary)}
+.fig{margin:0;display:grid;gap:4px;font-size:10px;color:var(--text-muted);font-variant-numeric:tabular-nums}
+.fig b{color:var(--text-secondary);font-weight:600}
+
+</style></head><body>
+<div style="display:grid;grid-template-columns:1fr;gap:10px"><div style="display:flex;height:64px;border-radius:var(--radius-medium);overflow:hidden;border:1px solid var(--border);background:var(--pitch-surface)">
+<div style="flex:1;background:var(--length-yorker);padding:4px 6px;font-size:10px;font-weight:700;color:#10171d;display:flex;align-items:flex-end">Yorker</div>
+<div style="flex:1;background:var(--length-full);padding:4px 6px;font-size:10px;font-weight:700;color:#10171d;display:flex;align-items:flex-end">Full</div>
+<div style="flex:1;background:var(--length-good);padding:4px 6px;font-size:10px;font-weight:700;color:#10171d;display:flex;align-items:flex-end">Good</div>
+<div style="flex:1;background:var(--length-short);padding:4px 6px;font-size:10px;font-weight:700;color:#10171d;display:flex;align-items:flex-end">Short</div></div></div>
+<p class="cap">The bands are laid over <strong>pitch-surface</strong> in the order a ball travels: yorker, full, good, short. <strong>This changed with the bold direction.</strong> The earlier ramp was ordered by lightness because length is ordinal. The concept draws white at 45% and 30%, mint at 50% and dark at 18%, so the shades are no longer ordered. The cost is carried by words: every band is named on the drawing and its count is printed as a number, so the order never depends on the shade. Good length is mint because it is the length that matters, and mint is also the accent, so on a pitch map the band is not a state.</p>
+</body></html>

@@ -1,0 +1,22 @@
+<!-- @dsCard group="Atoms" height=340 -->
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Surface</title>
+<style>body{margin:0;padding:16px}.g{display:grid;gap:12px}.r{display:flex;align-items:center;gap:10px;flex-wrap:wrap}</style>
+</head><body><div id="root"></div>
+<script>
+var C=window.CricketManagerDesignSystem_9ca33b,h=React.createElement;
+function row(){return h.apply(null,["div",{className:"r"}].concat([].slice.call(arguments)))}
+function lab(k){var a=[].slice.call(arguments,1);return h.apply(null,["div",{className:"r"},h(C.Text,{role:"label",style:{minWidth:76}},k)].concat(a))}
+function mount(el){ReactDOM.createRoot(document.getElementById("root")).render(el)}
+mount(h("div",{className:"g",style:{gridTemplateColumns:"repeat(2,minmax(0,1fr))"}},
+ h(C.Surface,{padded:true},h(C.Text,{role:"label"},"card"),h(C.Text,{as:"div",role:"small"},"A block on the canvas")),
+ h(C.Surface,{padded:true},h(C.Surface,{variant:"panel",padded:true},h(C.Text,{role:"label"},"panel"),h(C.Text,{as:"div",role:"small"},"A section inside a card"))),
+ h(C.Surface,{padded:true},h(C.Surface,{variant:"raised",padded:true},h(C.Text,{role:"label"},"raised"),h(C.Text,{as:"div",role:"small"},"Standing up from a card"))),
+ h(C.Surface,{variant:"overlay",padded:true},h(C.Text,{role:"label"},"overlay"),h(C.Text,{as:"div",role:"small"},"Above the page")),
+ h(C.Surface,{variant:"outline",padded:true},h(C.Text,{role:"label"},"outline"),h(C.Text,{as:"div",role:"small"},"An edge, no fill")),
+ h(C.Surface,{padded:true,tone:"negative"},h(C.Text,{role:"label"},"card, negative"),h(C.Text,{as:"div",role:"small"},"The edge carries the state")),
+ h(C.Surface,{padded:true,tone:"warning"},h(C.Text,{role:"label"},"card, warning"),h(C.Text,{as:"div",role:"small"},"The edge carries the state")),
+ h(C.Surface,null,h(C.Text,{as:"div",role:"small"},"card, not padded"))));
+</script><div id="batch" style="padding:16px"></div>
+<script>(function(){var C=window.CricketManagerDesignSystem_9ca33b,h=React.createElement;ReactDOM.createRoot(document.getElementById("batch")).render(h("div",{style:{padding:16,background:"linear-gradient(135deg,var(--outfield),var(--surface-canvas))",borderRadius:12}},h(C.Surface,{variant:"glass",padded:true},"glass: a card on the glass rail")));})();</script>
+</body></html>

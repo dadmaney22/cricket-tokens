@@ -1,0 +1,11 @@
+<!-- @dsCard group="Organisms" height=390 -->
+<!doctype html>
+<html><head><meta charset="utf-8"><title>RuleCard</title>
+<style>body{margin:0;padding:16px}.g{display:grid;gap:12px}.r{display:flex;align-items:center;gap:10px;flex-wrap:wrap}</style>
+</head><body><div id="root"></div>
+<script>
+var C=window.CricketManagerDesignSystem_9ca33b,h=React.createElement;
+function row(){return h.apply(null,["div",{className:"r"}].concat([].slice.call(arguments)))}
+function mount(el){ReactDOM.createRoot(document.getElementById("root")).render(el)}
+mount(h("div",{style:{display:"grid",gap:8,maxWidth:340}},h(C.RuleCard,{name:"Wicketkeeper",count:"2 of 2",status:"Met",description:"At least one keeper in the squad."}),h(C.RuleCard,{name:"Fast bowlers",count:"4 of 4",state:"warn",status:"At the limit",description:"One more and the workload rule trips."}),h(C.RuleCard,{name:"Overseas",count:"5 of 4",state:"bad",status:"Over the limit",description:"Remove one before naming the squad."})));
+</script></body></html>

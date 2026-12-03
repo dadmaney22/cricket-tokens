@@ -1,0 +1,68 @@
+{
+  "pip": {
+    "$description": "The ball pip: one delivery of an over. Its fill says what happened and its figure says it too, so the fill is never alone.",
+    "font-size": {
+      "$type": "dimension",
+      "$value": "{fontSize.font-caption}"
+    },
+    "background": {
+      "$type": "color",
+      "$value": "{color.surface-overlay}"
+    },
+    "text": {
+      "$type": "color",
+      "$value": "{color.text-secondary}"
+    },
+    "run": {
+      "background": {
+        "$type": "color",
+        "$value": "{color.pip-run}"
+      },
+      "text": {
+        "$type": "color",
+        "$value": "{color.text-primary}"
+      }
+    },
+    "boundary": {
+      "background": {
+        "$type": "color",
+        "$value": "{color.accent}"
+      },
+      "text": {
+        "$type": "color",
+        "$value": "{color.text-on-accent}"
+      }
+    },
+    "wicket": {
+      "background": {
+        "$type": "color",
+        "$value": "{color.negative}"
+      },
+      "text": {
+        "$type": "color",
+        "$value": "{color.text-on-negative}"
+      }
+    },
+    "extra": {
+      "background": {
+        "$type": "color",
+        "$value": "{color.info-subtle}"
+      },
+      "text": {
+        "$type": "color",
+        "$value": "{color.info}"
+      }
+    },
+    "pending": {
+      "$description": "A delivery not yet bowled: a dashed edge and no fill.",
+      "background": {
+        "$type": "color",
+        "$value": "{color.transparent}"
+      },
+      "border": {
+        "$type": "color",
+        "$value": "{color.border-strong}"
+      }
+    }
+  }
+}

@@ -1,0 +1,168 @@
+{
+  "core": {
+    "font": {
+      "$description": "Type. Two faces carry the interface: Inter for data and Barlow Condensed, always bold, for display; a mono face is kept for code and is drawn by nothing yet.",
+      "family": {
+        "$type": "fontFamily",
+        "$description": "Font stacks, as CSS writes them, each falling back to a face Windows has.",
+        "barlow-condensed": {
+          "$value": "\"Barlow Condensed\", \"Arial Narrow\", sans-serif"
+        },
+        "inter": {
+          "$value": "\"Inter\", \"Segoe UI\", system-ui, sans-serif"
+        },
+        "cascadia-mono": {
+          "$value": "\"Cascadia Mono\", Consolas, ui-monospace, monospace"
+        }
+      },
+      "size": {
+        "$type": "dimension",
+        "$description": "Font sizes, in px. Inter's data sizes run in half pixels from 8.5 to 14, then 16 and 21; Barlow Condensed's display sizes run in whole pixels from 17 to 40. The half-pixel steps are the concept's, kept because the boards were drawn with them.",
+        "8p5": {
+          "$value": "8.5px"
+        },
+        "9": {
+          "$value": "9px"
+        },
+        "10": {
+          "$value": "10px"
+        },
+        "10p5": {
+          "$value": "10.5px"
+        },
+        "11": {
+          "$value": "11px"
+        },
+        "11p5": {
+          "$value": "11.5px"
+        },
+        "12": {
+          "$value": "12px"
+        },
+        "12p5": {
+          "$value": "12.5px"
+        },
+        "13": {
+          "$value": "13px"
+        },
+        "14": {
+          "$value": "14px"
+        },
+        "16": {
+          "$value": "16px"
+        },
+        "17": {
+          "$value": "17px"
+        },
+        "18": {
+          "$value": "18px"
+        },
+        "19": {
+          "$value": "19px"
+        },
+        "20": {
+          "$value": "20px"
+        },
+        "21": {
+          "$value": "21px"
+        },
+        "22": {
+          "$value": "22px"
+        },
+        "24": {
+          "$value": "24px"
+        },
+        "28": {
+          "$value": "28px"
+        },
+        "30": {
+          "$value": "30px"
+        },
+        "34": {
+          "$value": "34px"
+        },
+        "38": {
+          "$value": "38px"
+        },
+        "40": {
+          "$value": "40px"
+        },
+        "96": {
+          "$value": "96px"
+        },
+        "56": {
+          "$value": "56px"
+        }
+      },
+      "line": {
+        "$description": "Line heights. In px for Inter, where each role sits on a fixed line so rows of mixed sizes align; as a ratio for the display face and for running prose, where the line follows the size.",
+        "14": {
+          "$type": "dimension",
+          "$value": "14px"
+        },
+        "16": {
+          "$type": "dimension",
+          "$value": "16px"
+        },
+        "18": {
+          "$type": "dimension",
+          "$value": "18px"
+        },
+        "20": {
+          "$type": "dimension",
+          "$value": "20px"
+        },
+        "22": {
+          "$type": "dimension",
+          "$value": "22px"
+        },
+        "28": {
+          "$type": "dimension",
+          "$value": "28px"
+        },
+        "1": {
+          "$type": "number",
+          "$value": 1
+        },
+        "1p15": {
+          "$type": "number",
+          "$value": 1.15
+        },
+        "1p25": {
+          "$type": "number",
+          "$value": 1.25
+        },
+        "1p55": {
+          "$type": "number",
+          "$value": 1.55
+        }
+      },
+      "weight": {
+        "$type": "fontWeight",
+        "$description": "The four weights, by the names a typesetter uses.",
+        "regular": {
+          "$value": 400
+        },
+        "medium": {
+          "$value": 500
+        },
+        "semibold": {
+          "$value": 600
+        },
+        "bold": {
+          "$value": 700
+        }
+      },
+      "tracking": {
+        "$type": "dimension",
+        "$description": "Letter spacing: none for everything except the uppercase label, tracked 0.7px.",
+        "0": {
+          "$value": "0px"
+        },
+        "0p7": {
+          "$value": "0.7px"
+        }
+      }
+    }
+  }
+}

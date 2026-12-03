@@ -1,0 +1,188 @@
+{
+  "layout": {
+    "layout-floor-width": {
+      "$type": "dimension",
+      "$value": "{core.size.1280}",
+      "$description": "The design floor: every screen must work here."
+    },
+    "layout-floor-height": {
+      "$type": "dimension",
+      "$value": "{core.size.720}",
+      "$description": "Floor height."
+    },
+    "layout-wide-width": {
+      "$type": "dimension",
+      "$value": "{core.size.1600}",
+      "$description": "First breakpoint above the floor."
+    },
+    "layout-tall-height": {
+      "$type": "dimension",
+      "$value": "{core.size.860}",
+      "$description": "Below this height the score band collapses."
+    },
+    "nav-rail-width": {
+      "$type": "dimension",
+      "$value": "{core.size.208}",
+      "$description": "The earlier navigation rail. The concept screens use the two-row top bar instead; the rail is kept for older screens."
+    },
+    "header-height": {
+      "$type": "dimension",
+      "$value": "{core.size.56}",
+      "$description": "The earlier simple header band."
+    },
+    "tab-row-height": {
+      "$type": "dimension",
+      "$value": "{core.size.36}",
+      "$description": "The tab row."
+    },
+    "breadcrumb-height": {
+      "$type": "dimension",
+      "$value": "{core.size.30}",
+      "$description": "The breadcrumb."
+    },
+    "score-bar-height": {
+      "$type": "dimension",
+      "$value": "{core.size.72}",
+      "$description": "The earlier score bar."
+    },
+    "score-bar-height-collapsed": {
+      "$type": "dimension",
+      "$value": "{core.size.34}",
+      "$description": "The score bar collapsed."
+    },
+    "decision-column-width": {
+      "$type": "dimension",
+      "$value": "{core.size.384}",
+      "$description": "Match day's fixed right-hand column (the concept: 384px)."
+    },
+    "list-pane-width": {
+      "$type": "dimension",
+      "$value": "{core.size.210}",
+      "$description": "The list beside a detail in a ListDetail whose rows are a name and a line (the post-match players page, X-35 W3 fix): a narrow list, narrower than the decision column (decision-column-width), which the inbox takes."
+    },
+    "ground-height": {
+      "$type": "dimension",
+      "$value": "{core.size.320}",
+      "$description": "The ground drawing."
+    },
+    "reel-list-max-height": {
+      "$type": "dimension",
+      "$value": "{core.size.420}",
+      "$description": "The live screen's list of moments scrolls inside itself at this height (Avalonia's ReelListMaxHeight), so a long day does not push the controls below it off the screen."
+    },
+    "scroll-list-max-height": {
+      "$type": "dimension",
+      "$value": "{core.size.640}",
+      "$description": "A long list inside a card scrolls at this height so it does not push the cards below it under the fold: the hub's inbox, the field library on the tactics screen. Twice the ground's height by value only."
+    },
+    "select-min-width": {
+      "$type": "dimension",
+      "$value": "{core.size.64}",
+      "$description": "A select in a toolbar row takes its column's width, which is nothing there; this is the width of its longest word (a format name). Equal to two space-8 steps by value only."
+    },
+    "pitch-map-width": {
+      "$type": "dimension",
+      "$value": "{core.size.200}",
+      "$description": "The pitch map (the concept draws it 200px wide)."
+    },
+    "measure-narrative": {
+      "$value": "{core.measure.62ch}",
+      "$description": "Line length of narration."
+    },
+    "row-height": {
+      "$type": "dimension",
+      "$value": "{core.size.30}",
+      "$description": "Comfortable density. Equal to breadcrumb-height by value only."
+    },
+    "row-height-relaxed": {
+      "$type": "dimension",
+      "$value": "{core.size.34}",
+      "$description": "Relaxed row height. Equal to score-bar-height-collapsed by value only."
+    },
+    "cell-pad-y": {
+      "$type": "dimension",
+      "$value": "{core.space.7}",
+      "$description": "Table cell vertical padding (the concept: 7px)."
+    },
+    "cell-pad-x": {
+      "$type": "dimension",
+      "$value": "{core.space.10}",
+      "$description": "Table cell horizontal padding (the concept: 10px)."
+    },
+    "modal-moment-width": {
+      "$type": "dimension",
+      "$value": "{core.size.620}",
+      "$description": "A moment card: a wicket, a milestone, a record, a dropped catch (P2-08)."
+    },
+    "modal-summary-width": {
+      "$type": "dimension",
+      "$value": "{core.size.760}",
+      "$description": "A session's end and an innings' end: two tables side by side and the fall of wickets' ten columns (P2-08 3A, boards H and I). At 620 the side-by-side tables scrolled. Avalonia's ModalSummaryWidth. A screen names this and never writes a multiple of modal-moment-width (X-35 R3)."
+    },
+    "modal-day-width": {
+      "$type": "dimension",
+      "$value": "{core.size.980}",
+      "$description": "Stumps: the day's sessions and a column of moments per session (P2-08 3A, board J). Avalonia's ModalDayWidth. A screen names this and never writes a multiple of modal-moment-width (X-35 R3)."
+    },
+    "modal-question-width": {
+      "$type": "dimension",
+      "$value": "{core.size.1240}",
+      "$description": "A question play waits on, its body a grouped DataTable: who bowls, who goes in next (P2-08). Narrower screens hold the name column and scroll."
+    },
+    "search-width": {
+      "$type": "dimension",
+      "$value": "{core.size.280}",
+      "$description": "The band's search field when open: it takes the search button's place (X-33)."
+    },
+    "select-panel-max-height": {
+      "$type": "dimension",
+      "$value": "{core.size.300}",
+      "$description": "The most a Select's open list grows before its options scroll inside the panel (review item 2, the user's option B, 2026-11-23): about eleven options at the table size."
+    },
+    "select-inline-panel-width": {
+      "$type": "dimension",
+      "$value": "{core.size.200}",
+      "$description": "The least an inline Select's open list is wide, right-aligned to its table cell, so a short cell's choices are not cut to the cell (review item 2, 2026-11-23). Equal to pitch-map-width by value only."
+    },
+    "conditions-popover-width": {
+      "$type": "dimension",
+      "$value": "{core.size.320}",
+      "$description": "The conditions reading, opened from ConditionsRow as a Popover floating over the panels below it (review item 37, 2026-11-23). Equal to ground-height by value only."
+    },
+    "moment-hawkeye-width": {
+      "$type": "dimension",
+      "$value": "{core.size.340}",
+      "$description": "Hawk-Eye's column on a wicket card, beside the batter's innings (review item 18, board FrameB, 2026-11-23)."
+    },
+    "meter-cell-width": {
+      "$type": "dimension",
+      "$value": "{core.size.96}",
+      "$description": "A ruled Meter in a table cell (the team sheet's Condition column, review item 13): room for its word and its bar on one line, since the Meter became one row (item 3, 2026-11-23). Equal to objective-importance-width by value only."
+    },
+    "moment-wheel-width": {
+      "$type": "dimension",
+      "$value": "{core.size.300}",
+      "$description": "The wagon wheel's (or a bowler's pitch map's) column on a milestone card, beside the innings (review item 19, board CardMilestone, 2026-11-23). Equal to select-panel-max-height by value only."
+    },
+    "scorebook-name-width": {
+      "$type": "dimension",
+      "$value": "{core.size.170}",
+      "$description": "A scorebook's name column, batting (board TableB, 2026-11-24)."
+    },
+    "scorebook-runs-width": {
+      "$type": "dimension",
+      "$value": "{core.size.64}",
+      "$description": "A scorebook's runs column (batting) and wickets column (bowling) (board TableB). Equal to select-min-width by value only."
+    },
+    "scorebook-figure-width": {
+      "$type": "dimension",
+      "$value": "{core.size.56}",
+      "$description": "A scorebook's narrow figure columns: B, 4s, 6s; O, M, R (board TableB). Equal to header-height by value only."
+    },
+    "scorebook-rate-width": {
+      "$type": "dimension",
+      "$value": "{core.size.72}",
+      "$description": "A scorebook's rate column: SR, Econ (board TableB). Equal to score-bar-height by value only."
+    }
+  }
+}

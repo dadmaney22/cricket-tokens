@@ -1,0 +1,13 @@
+<!-- @dsCard group="Atoms" height=330 -->
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Icon</title>
+<style>body{margin:0;padding:16px}.g{display:grid;gap:12px}.r{display:flex;align-items:center;gap:10px;flex-wrap:wrap}</style>
+</head><body><div id="root"></div>
+<script>
+var C=window.CricketManagerDesignSystem_9ca33b,h=React.createElement;
+function row(){return h.apply(null,["div",{className:"r"}].concat([].slice.call(arguments)))}
+function mount(el){ReactDOM.createRoot(document.getElementById("root")).render(el)}
+var cells=C.Icon.names.map(function(n){return h("span",{key:n,title:n,style:{display:"inline-grid",gap:4,justifyItems:"center",width:56,fontSize:10,color:"var(--text-muted)"}},h(C.Icon,{name:n,size:22,style:{color:"var(--text-primary)"}}),n)});
+var sizes=["caret","small","default","tile"].map(function(z){return h("span",{key:z,title:z,style:{display:"inline-grid",gap:4,justifyItems:"center",width:56}},h(C.Icon,{name:"ball",size:z}),h(C.Text,{role:"micro"},z))});
+mount(h("div",{style:{display:"grid",gap:14}},h("div",{className:"r"},sizes),h("div",{className:"r"},cells)));
+</script></body></html>

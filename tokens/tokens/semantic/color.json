@@ -1,0 +1,671 @@
+{
+  "color": {
+    "$type": "color",
+    "$description": "What each colour is for. Every token references the palette or another token here; none holds a value of its own. Dark is the only theme (decision 10, 2026-11-16).",
+    "surface-canvas": {
+      "$value": "{core.color.slate.1}",
+      "$description": "Page background and the lowest step of the surface ramp (the concept's --bg). The darkest surface."
+    },
+    "surface-sunken": {
+      "$value": "{color.surface-canvas}",
+      "$description": "Wells: text inputs and the translucent stat boxes. The concept has no step between the canvas and a panel (its wells are canvas-dark at 45% over a panel), so in dark this equals the canvas. An alias of surface-canvas, for that reason."
+    },
+    "surface-panel": {
+      "$value": "{core.color.slate.2}",
+      "$description": "Panels and cards (the concept's --panel). The surface the text tiers are measured against."
+    },
+    "surface-raised": {
+      "$value": "{core.color.slate.3}",
+      "$description": "A table head band, a hovered row, the footer bar, a pressed control (the concept's --panel2)."
+    },
+    "surface-overlay": {
+      "$value": "{core.color.slate.4}",
+      "$description": "The top step: tag and pill grounds, inactive grade boxes, avatars, ladder cells (the concept's --panel3). Do not invent a step between two surfaces. Near border (slate 5) to the eye, on purpose: the concept draws a border one shade above the top surface, so a line is felt rather than seen."
+    },
+    "text-primary": {
+      "$value": "{core.color.slate.12}",
+      "$description": "The thing being read. Dark 15.7:1 on surface-panel, clears 4.5:1 on every surface."
+    },
+    "text-secondary": {
+      "$value": "{core.color.slate.11}",
+      "$description": "Supports the primary text. Dark 8.8:1 on surface-panel, clears 4.5:1 on every surface."
+    },
+    "text-muted": {
+      "$value": "{core.color.slate.9}",
+      "$description": "Labels, units, sub-lines. Dark 4.6:1 on surface-panel; misses 4.5:1 on raised (4.23:1), overlay (3.85:1). FLAGGED: this is the concept's own colour, and on the raised and overlay surfaces it falls under 4.5:1 (see the figures above); keep it to non-essential labels and never for the only copy of a value."
+    },
+    "text-faint": {
+      "$value": "{color.text-muted}",
+      "$description": "The concept has three text tiers, so in dark this is the same grey as text-muted. Dark 4.6:1 on surface-panel; misses 4.5:1 on raised (4.23:1), overlay (3.85:1). FLAGGED: the same source-pair shortfall as text-muted; do not use it for anything a player must read. An alias of text-muted: the same grey on purpose. Nothing should choose it over text-muted; it is a candidate to delete (review A4)."
+    },
+    "accent": {
+      "$value": "{core.color.mint.9}",
+      "$description": "The one accent: the current selection and the primary action. Mint in dark. Dark 10.2:1 on surface-panel, clears 4.5:1 on every surface."
+    },
+    "accent-hover": {
+      "$value": "{core.color.mint.10}",
+      "$description": "Hover state of the accent (the concept's #6BE8B2). Dark 11.9:1 on surface-panel, clears 4.5:1 on every surface."
+    },
+    "accent-press": {
+      "$value": "{color.accent}",
+      "$description": "Pressed state. The concept has no pressed colour, so in dark it equals the accent rather than inventing one. An alias of accent, for that reason. Read by nothing; a candidate to delete (review A4)."
+    },
+    "accent-subtle": {
+      "$value": "{core.color.mint.9}",
+      "$extensions": {
+        "studio.tokens": {
+          "modify": {
+            "type": "alpha",
+            "value": "{core.opacity.14}",
+            "space": "srgb"
+          }
+        }
+      },
+      "$description": "Tinted fill behind a selected item, a tag or a switch that is on (the concept's --accent-soft). The accent at 14%, the one subtle strength every hue shares (it was 13%). Near lane-pace-fill and striker-row-fill (16%), kept apart: a tint behind a selected thing, a step quieter than a lane or a striker's row."
+    },
+    "accent-border": {
+      "$value": "{core.color.mint.9}",
+      "$extensions": {
+        "studio.tokens": {
+          "modify": {
+            "type": "alpha",
+            "value": "{core.opacity.45}",
+            "space": "srgb"
+          }
+        }
+      },
+      "$description": "Border of an accent-tinted surface: the card of the side you manage on match day."
+    },
+    "text-on-accent": {
+      "$value": "{core.color.mint.1}",
+      "$description": "Text on a filled accent surface. Dark: 10.7:1 on its fill."
+    },
+    "text-on-accent-muted": {
+      "$value": "{core.color.mint.1}",
+      "$extensions": {
+        "studio.tokens": {
+          "modify": {
+            "type": "alpha",
+            "value": "{core.opacity.75}",
+            "space": "srgb"
+          }
+        }
+      },
+      "$description": "Second line inside a filled accent control (the concept sets it at 75% of the ink)."
+    },
+    "focus-ring": {
+      "$value": "{core.color.gold.9}",
+      "$description": "The keyboard focus ring, solid, 2px, offset 2px. Gold, the opposite temperature to the mint accent, so focused and selected never look alike. Dark 9.3:1 on surface-panel, clears 3.0:1 on every surface. It shares gold 9 with rating-fill, kept apart on purpose: a focus ring and a rating must stay free to part."
+    },
+    "focus-ring-muted": {
+      "$value": "{core.color.gold.9}",
+      "$extensions": {
+        "studio.tokens": {
+          "modify": {
+            "type": "alpha",
+            "value": "{core.opacity.40}",
+            "space": "srgb"
+          }
+        }
+      },
+      "$description": "The focus ring at 40% opacity."
+    },
+    "positive": {
+      "$value": "{color.accent}",
+      "$description": "A rule that is met, a win, a good outcome. In the concept it is the accent mint. Never the only signal: pair it with a word, an icon or a shape. Dark 10.2:1 on surface-panel, clears 4.5:1 on every surface. An alias of accent: a good outcome is drawn in the accent on purpose (the concept's decision), so the two cannot drift apart. Tag tones positive and accent are the same colour because of it."
+    },
+    "negative": {
+      "$value": "{core.color.red.9}",
+      "$description": "A hard block, a wicket, a loss, an injury. Never the only signal. Dark 6.1:1 on surface-panel, clears 4.5:1 on every surface."
+    },
+    "warning": {
+      "$value": "{core.color.orange.9}",
+      "$description": "Something is waiting or near a limit (the Continue button with a decision outstanding). Never the only signal: the label changes with it. Dark 7.7:1 on surface-panel, clears 4.5:1 on every surface."
+    },
+    "info": {
+      "$value": "{core.color.blue.9}",
+      "$description": "Neutral notices and confidence. Dark 8.0:1 on surface-panel, clears 4.5:1 on every surface."
+    },
+    "positive-subtle": {
+      "$value": "{color.accent-subtle}",
+      "$description": "Tinted fill for a positive state or tag. An alias of accent-subtle, because positive is an alias of accent."
+    },
+    "negative-subtle": {
+      "$value": "{core.color.red.9}",
+      "$extensions": {
+        "studio.tokens": {
+          "modify": {
+            "type": "alpha",
+            "value": "{core.opacity.14}",
+            "space": "srgb"
+          }
+        }
+      },
+      "$description": "Tinted fill for a negative state or tag."
+    },
+    "warning-subtle": {
+      "$value": "{core.color.orange.9}",
+      "$extensions": {
+        "studio.tokens": {
+          "modify": {
+            "type": "alpha",
+            "value": "{core.opacity.14}",
+            "space": "srgb"
+          }
+        }
+      },
+      "$description": "Tinted fill for a warning state or tag. Warning at 14%, the one subtle strength every hue shares (it was 13%)."
+    },
+    "warning-border": {
+      "$value": "{core.color.orange.9}",
+      "$extensions": {
+        "studio.tokens": {
+          "modify": {
+            "type": "alpha",
+            "value": "{core.opacity.45}",
+            "space": "srgb"
+          }
+        }
+      },
+      "$description": "Border of a warning-tinted surface: the Banner's warning tone (the board's final warning, P2-04). The warning's own accent-border; it carries no meaning alone, the icon and the words do."
+    },
+    "info-subtle": {
+      "$value": "{core.color.blue.9}",
+      "$extensions": {
+        "studio.tokens": {
+          "modify": {
+            "type": "alpha",
+            "value": "{core.opacity.14}",
+            "space": "srgb"
+          }
+        }
+      },
+      "$description": "Tinted fill for an info state or tag. Near lane-spin-fill (info at 16%), kept apart: a lane is drawn a step stronger than a fill behind text."
+    },
+    "text-on-warning": {
+      "$value": "{core.color.orange.1}",
+      "$description": "Text on a filled warning surface (Continue with a decision waiting). Dark: 8.2:1 on its fill."
+    },
+    "text-on-negative": {
+      "$value": "{core.color.red.1}",
+      "$description": "Text on a filled negative surface (the wicket pip, a broken-rule mark). Dark: 6.5:1 on its fill."
+    },
+    "text-on-info": {
+      "$value": "{core.color.blue.1}",
+      "$description": "Text on a filled info surface (the VC box). Dark: 8.4:1 on its fill."
+    },
+    "lime": {
+      "$value": "{core.color.lime.9}",
+      "$description": "The second step of the grade ramp. Dark 12.5:1 on surface-panel, clears 4.5:1 on every surface."
+    },
+    "grade-high": {
+      "$value": "{color.accent}",
+      "$description": "Top band of the grade ramp (g1): a graded pill, a graded attribute figure, a form square. Never the only signal: the figure is always printed."
+    },
+    "grade-mid": {
+      "$value": "{color.lime}",
+      "$description": "Second band (g2)."
+    },
+    "grade-low": {
+      "$value": "{core.color.olive.8}",
+      "$description": "Third band (g3), an olive. The form strip uses form-low for the same step because the concept draws squares in a slightly lighter olive."
+    },
+    "grade-poor": {
+      "$value": "{color.surface-overlay}",
+      "$description": "Bottom band (g4): the panel's top step, so a poor figure is the quietest thing in the row rather than a red one."
+    },
+    "grade-high-text": {
+      "$value": "{color.text-on-accent}",
+      "$description": "Text on a g1 fill. 10.7:1 on its fill"
+    },
+    "grade-mid-text": {
+      "$value": "{core.color.lime.1}",
+      "$description": "Text on a g2 fill. 12.3:1 on its fill"
+    },
+    "grade-low-text": {
+      "$value": "{core.color.olive.12}",
+      "$description": "Text on a g3 fill. 4.1:1 on its fill (misses 4.5:1) FLAGGED: the concept's own pair, under 4.5:1; the number is 12px at 700 and is always also printed, so it is kept as drawn."
+    },
+    "grade-poor-text": {
+      "$value": "{color.text-secondary}",
+      "$description": "Text on a g4 fill. 7.3:1 on its fill"
+    },
+    "form-low": {
+      "$value": "{core.color.olive.9}",
+      "$description": "Third step of the form strip's squares (concept.css draws it #7F8A5E, not the pill's olive). On the panel: 4.9:1 (non-text 3:1)."
+    },
+    "form-poor": {
+      "$value": "{color.negative}",
+      "$description": "Bottom step of the form strip's squares: red here, where the grade pill's bottom step is a quiet grey. The concept makes this difference, so it is kept; the square is paired with the printed score."
+    },
+    "ball-1": {
+      "$value": "{core.color.ball.1}",
+      "$description": "Ball 1 of an over (Okabe-Ito). The ball key is kept from the earlier system. The concept's pitch drawing numbers its four balls in a different order (orange, sky, green, yellow), which this key does not follow."
+    },
+    "ball-2": {
+      "$value": "{core.color.ball.2}",
+      "$description": "Ball 2 of an over (Okabe-Ito orange)."
+    },
+    "ball-3": {
+      "$value": "{core.color.ball.3}",
+      "$description": "Ball 3 of an over (Okabe-Ito green; the dark theme lifts it)."
+    },
+    "ball-4": {
+      "$value": "{core.color.ball.4}",
+      "$description": "Ball 4 of an over (Okabe-Ito yellow)."
+    },
+    "ball-5": {
+      "$value": "{core.color.ball.5}",
+      "$description": "Ball 5 of an over (Okabe-Ito pink)."
+    },
+    "ball-6": {
+      "$value": "{core.color.ball.6}",
+      "$description": "Ball 6 of an over (Okabe-Ito vermilion)."
+    },
+    "length-short": {
+      "$value": "{core.color.black}",
+      "$extensions": {
+        "studio.tokens": {
+          "modify": {
+            "type": "alpha",
+            "value": "{core.opacity.18}",
+            "space": "srgb"
+          }
+        }
+      },
+      "$description": "Short band on the pitch (the farthest 30%): a dark shade over the pitch, as in the concept."
+    },
+    "length-good": {
+      "$value": "{core.color.mint.9}",
+      "$extensions": {
+        "studio.tokens": {
+          "modify": {
+            "type": "alpha",
+            "value": "{core.opacity.50}",
+            "space": "srgb"
+          }
+        }
+      },
+      "$description": "Good length band: mint at 50%, the one band that carries the accent, because it is the emphasis."
+    },
+    "length-full": {
+      "$value": "{core.color.white}",
+      "$extensions": {
+        "studio.tokens": {
+          "modify": {
+            "type": "alpha",
+            "value": "{core.opacity.30}",
+            "space": "srgb"
+          }
+        }
+      },
+      "$description": "Full band: white at 30% over the pitch. Equal to fielding-circle, kept apart: see that token."
+    },
+    "length-yorker": {
+      "$value": "{core.color.white}",
+      "$extensions": {
+        "studio.tokens": {
+          "modify": {
+            "type": "alpha",
+            "value": "{core.opacity.45}",
+            "space": "srgb"
+          }
+        }
+      },
+      "$description": "Yorker band: white at 45%, the lightest."
+    },
+    "length-good-marker": {
+      "$value": "{core.color.gold.9}",
+      "$extensions": {
+        "studio.tokens": {
+          "modify": {
+            "type": "alpha",
+            "value": "{core.opacity.90}",
+            "space": "srgb"
+          }
+        }
+      },
+      "$description": "The earlier gold marker on the good length. The restyled PitchMap no longer draws it (mint marks the good length); kept so older screens still resolve."
+    },
+    "border-strong": {
+      "$value": "{core.color.slate.6}",
+      "$description": "Control borders: buttons, segmented groups, the tools group, switches (the concept's --line2). On panel: 1.57:1, below 3:1 by the concept's design; never use a border to carry meaning on its own. Equal to pip-run, kept apart: see that token."
+    },
+    "border": {
+      "$value": "{core.color.slate.5}",
+      "$description": "Card and row borders (the concept's --line). On panel: 1.27:1, deliberately faint."
+    },
+    "divider": {
+      "$value": "{color.border}",
+      "$description": "Rule between rows inside one structure. The concept uses the same line colour as the card border. An alias of border, on purpose."
+    },
+    "rating-fill": {
+      "$value": "{core.color.gold.9}",
+      "$description": "The earned part of a star rating (gold). On panel dark: 9.3:1 (non-text 3:1). Equal to focus-ring and kept apart on purpose: a rating and a focus ring share the gold, not a meaning."
+    },
+    "rating-track": {
+      "$value": "{core.color.slate.7}",
+      "$description": "The unearned part of a star rating (the concept's #3A4853). On panel: 1.92:1 (non-text 3:1 not met; the filled stars and the printed value carry the meaning)."
+    },
+    "meter-track": {
+      "$value": "{core.color.white}",
+      "$extensions": {
+        "studio.tokens": {
+          "modify": {
+            "type": "alpha",
+            "value": "{core.opacity.8}",
+            "space": "srgb"
+          }
+        }
+      },
+      "$description": "The empty part of a bar. White at 8%, the first step of the opacity scale (it was 7%)."
+    },
+    "gauge-cell": {
+      "$value": "{color.meter-track}",
+      "$description": "An empty cell of a SegmentGauge or an ApproachStepper. An alias of meter-track: an empty gauge cell and an empty meter are one kind of empty (review A1; the cell was white at 8%, the track at 7%, too close to tell apart)."
+    },
+    "certainty-band": {
+      "$value": "{color.accent-selected-fill}",
+      "$description": "The band behind a range: the accent at 24%. An alias of accent-selected-fill: the band of what a scout is sure of is the chosen strength of the accent (review A1; it was 22%, against 24%)."
+    },
+    "scrim": {
+      "$value": "{core.color.black}",
+      "$extensions": {
+        "studio.tokens": {
+          "modify": {
+            "type": "alpha",
+            "value": "{core.opacity.75}",
+            "space": "srgb"
+          }
+        }
+      },
+      "$description": "The dimming scrim. Black at 75% (it was 72%; the opacity scale has no step between 50 and 75)."
+    },
+    "outfield": {
+      "$value": "{core.color.mint.3}",
+      "$description": "Painted fill of the ground and the wagon wheel."
+    },
+    "outfield-border": {
+      "$value": "{core.color.mint.6}",
+      "$description": "Edge of the drawn outfield."
+    },
+    "pitch-surface": {
+      "$value": "{core.color.sand.9}",
+      "$description": "The drawn pitch (the concept's #B9A77A)."
+    },
+    "pitch-strip": {
+      "$value": "{core.color.sand.10}",
+      "$description": "The strip down the middle of the wagon wheel."
+    },
+    "fielding-circle": {
+      "$value": "{core.color.white}",
+      "$extensions": {
+        "studio.tokens": {
+          "modify": {
+            "type": "alpha",
+            "value": "{core.opacity.30}",
+            "space": "srgb"
+          }
+        }
+      },
+      "$description": "The boundary and fielding circle lines on the ground (white at 30%; the dashed 30-yard ring is 22%, drawn in the kit). Equal to length-full (white at 30%) and kept apart on purpose: the circle and a length band are different drawings on one ground."
+    },
+    "pip-run": {
+      "$value": "{core.color.slate.6}",
+      "$description": "A delivery that scored runs, or a ball pip that was played: the concept's #2A3945. Text on it is text-primary: 10.3:1. Equal to border-strong (slate 6) and kept apart on purpose: an unscored pip is a fill, a strong border is a line; they share the step, not the job."
+    },
+    "attr-key-fill": {
+      "$value": "{core.color.mint.9}",
+      "$extensions": {
+        "studio.tokens": {
+          "modify": {
+            "type": "alpha",
+            "value": "{core.opacity.8}",
+            "space": "srgb"
+          }
+        }
+      },
+      "$description": "The tint behind a key attribute for the selected role, with a 3px accent edge. The accent at 8%, the first step of the opacity scale (it was 9%)."
+    },
+    "team-color": {
+      "$value": "{color.accent}",
+      "$description": "The side the manager runs. Set --team-color on the shell element; it defaults to the accent. It tints the header band, the profile header, the score band and the player-card heads, as gradients (see the team tint card), and nothing else."
+    },
+    "team-pak": {
+      "$value": "{core.color.team.pak}",
+      "$description": "Pakistan's roundel fill. White code on it: 5.4:1."
+    },
+    "team-eng": {
+      "$value": "{core.color.team.eng}",
+      "$description": "England's roundel fill. White code on it: 9.9:1. Near team-sl to the eye; see the team set."
+    },
+    "team-aus": {
+      "$value": "{core.color.team.aus}",
+      "$description": "Australia's roundel fill. Dark code (#1A1300) on it: 9.3:1."
+    },
+    "team-ind": {
+      "$value": "{core.color.team.ind}",
+      "$description": "India's roundel fill. White code on it: 5.8:1."
+    },
+    "team-sa": {
+      "$value": "{core.color.team.sa}",
+      "$description": "South Africa's roundel fill, with a gold ring. White code on it: 6.5:1. Near team-ban to the eye; see the team set."
+    },
+    "team-nz": {
+      "$value": "{core.color.team.nz}",
+      "$description": "New Zealand's roundel fill, with a light ring. White code on it: 18.9:1."
+    },
+    "team-sl": {
+      "$value": "{core.color.team.sl}",
+      "$description": "Sri Lanka's roundel fill, with a gold ring. White code on it: 9.6:1. Near team-eng to the eye; see the team set."
+    },
+    "team-wi": {
+      "$value": "{core.color.team.wi}",
+      "$description": "West Indies' roundel fill. White code on it: 10.1:1."
+    },
+    "team-ban": {
+      "$value": "{core.color.team.ban}",
+      "$description": "Bangladesh's roundel fill, with a red ring. White code on it: 6.6:1. Near team-sa to the eye; see the team set."
+    },
+    "team-ire": {
+      "$value": "{core.color.team.ire}",
+      "$description": "Ireland's roundel fill, with an orange ring (#ff883e). White code on it: 5.8:1. Added for career setup's side list (U1, 2026-11-03)."
+    },
+    "team-zim": {
+      "$value": "{core.color.team.zim}",
+      "$description": "Zimbabwe's roundel fill, with a gold ring (#f2c200). White code on it: 7.5:1. Added for career setup's side list (U1, 2026-11-03)."
+    },
+    "team-afg": {
+      "$value": "{core.color.team.afg}",
+      "$description": "Afghanistan's roundel fill, with a red ring (#d1262e). White code on it: 8.3:1. Added for career setup's side list (U1, 2026-11-03)."
+    },
+    "cta-alert": {
+      "$value": "{color.warning}",
+      "$description": "Fill of Continue when a decision is waiting. Warning rather than negative, because negative is a hard block. The label changes with it: colour is never alone."
+    },
+    "cta-alert-text": {
+      "$value": "{color.text-on-warning}",
+      "$description": "Text on the alerting Continue button."
+    },
+    "accent-selected-fill": {
+      "$value": "{core.color.mint.9}",
+      "$extensions": {
+        "studio.tokens": {
+          "modify": {
+            "type": "alpha",
+            "value": "{core.opacity.24}",
+            "space": "srgb"
+          }
+        }
+      },
+      "$description": "A selected spell, a selected field-lane span, a chosen picture card. The accent at 24%, stronger than accent-subtle because the thing is chosen, not hovered."
+    },
+    "lane-pace-fill": {
+      "$value": "{core.color.mint.9}",
+      "$extensions": {
+        "studio.tokens": {
+          "modify": {
+            "type": "alpha",
+            "value": "{core.opacity.16}",
+            "space": "srgb"
+          }
+        }
+      },
+      "$description": "A pace bowler’s span on the over timeline. The accent at 16%. Equal to striker-row-fill, kept apart: see that token."
+    },
+    "lane-pace-border": {
+      "$value": "{core.color.mint.9}",
+      "$extensions": {
+        "studio.tokens": {
+          "modify": {
+            "type": "alpha",
+            "value": "{core.opacity.40}",
+            "space": "srgb"
+          }
+        }
+      },
+      "$description": "The edge of a pace span. The accent at 40%, the same strength as the spin edge."
+    },
+    "lane-spin-fill": {
+      "$value": "{core.color.blue.9}",
+      "$extensions": {
+        "studio.tokens": {
+          "modify": {
+            "type": "alpha",
+            "value": "{core.opacity.16}",
+            "space": "srgb"
+          }
+        }
+      },
+      "$description": "A spinner’s span on the over timeline. Info at 16%, so pace and spin differ in lightness as well as hue. Near info-subtle (14%), kept a step stronger on purpose, the same strength as the pace lane, so the two lanes read as a pair."
+    },
+    "lane-spin-border": {
+      "$value": "{core.color.blue.9}",
+      "$extensions": {
+        "studio.tokens": {
+          "modify": {
+            "type": "alpha",
+            "value": "{core.opacity.40}",
+            "space": "srgb"
+          }
+        }
+      },
+      "$description": "The edge of a spin span. Info at 40%."
+    },
+    "striker-row-fill": {
+      "$value": "{core.color.mint.9}",
+      "$extensions": {
+        "studio.tokens": {
+          "modify": {
+            "type": "alpha",
+            "value": "{core.opacity.16}",
+            "space": "srgb"
+          }
+        }
+      },
+      "$description": "The start of the striker’s row gradient in At the crease, fading to clear by two-thirds of the row. No edge bar: the gradient alone marks the striker (2026-10-26). Equal to lane-pace-fill (the accent at 16%) and kept apart on purpose: a striker's row and a pace lane are different drawings that happen to share a strength."
+    },
+    "warning-row-fill": {
+      "$value": "{core.color.orange.9}",
+      "$extensions": {
+        "studio.tokens": {
+          "modify": {
+            "type": "alpha",
+            "value": "{core.opacity.8}",
+            "space": "srgb"
+          }
+        }
+      },
+      "$description": "A check or a row that needs fixing. Warning at 8%, behind a warning glyph; never the only signal. Near negative-row-fill to the eye, kept apart on purpose: the hue is the point, and the glyph and the edge carry the meaning."
+    },
+    "negative-row-fill": {
+      "$value": "{core.color.red.9}",
+      "$extensions": {
+        "studio.tokens": {
+          "modify": {
+            "type": "alpha",
+            "value": "{core.opacity.10}",
+            "space": "srgb"
+          }
+        }
+      },
+      "$description": "A row that breaks a Law, such as a third fielder behind square. Negative at 10%, with the edge and a glyph. Near warning-row-fill to the eye, kept apart: see that token. Drawn at 10% against the warning's 8% because the red reads weaker on the dark ground."
+    },
+    "chart-area-info": {
+      "$value": "{color.info-subtle}",
+      "$description": "The area under the opposition’s line on an innings chart. Info at 14%. An alias of info-subtle (review A1; it was info at 12%, against 14%). Read by nothing."
+    },
+    "transparent": {
+      "$value": "{core.color.transparent}",
+      "$description": "No fill: the ground of a component whose look is its outline alone (a bordered button, a pending pip), until it is hovered. Read by the component tier, which may not name a primitive. Over surface-panel it composites to the panel itself, which is why a check of colour distance puts the two together: they are the same to the eye and opposite in meaning (a fill, and no fill)."
+    },
+    "glass": {
+      "$value": "{core.color.slate.3}",
+      "$extensions": {
+        "studio.tokens": {
+          "modify": {
+            "type": "alpha",
+            "value": "{core.opacity.82}",
+            "space": "srgb"
+          }
+        }
+      },
+      "$description": "The glass surface: a card over the ground in the rail (Surface variant glass; the motion ideation's kit batch, board Aerial25D). Surface-raised at 82%, raised from 75% on 2026-11-25 (the user's ruling on the Sit back review's R2): at 75% secondary ink on the glass over pure white measured 3.54:1; 82% is the lowest step at which it passes 4.5:1 (4.53:1; primary ink 8.07:1), and the board's 72% and the spec's 78% (3.94:1) do not. Behind it the ground blurs (blur-glass). Under prefers-reduced-transparency it is drawn as surface-raised, opaque."
+    },
+    "glass-edge": {
+      "$value": "{core.color.slate.6}",
+      "$extensions": {
+        "studio.tokens": {
+          "modify": {
+            "type": "alpha",
+            "value": "{core.opacity.90}",
+            "space": "srgb"
+          }
+        }
+      },
+      "$description": "A glass card's line: border-strong at 90%, the board's 85%."
+    },
+    "glass-shadow": {
+      "$value": "{core.color.black}",
+      "$extensions": {
+        "studio.tokens": {
+          "modify": {
+            "type": "alpha",
+            "value": "{core.opacity.30}",
+            "space": "srgb"
+          }
+        }
+      },
+      "$description": "The shadow under a glass card and the Stage header's portrait: black at 30%, the board's 28% and 35%. Shadows are drawn only on glass (the user's ruling of 2026-11-24, which lifted the no-shadow rule for glass and the Sit back match view). Within ΔE 2 of length-short and segment-pill-track over the panel, and kept apart: a shadow, a band on the pitch and a control's track are different things that happen to be dark and faint."
+    },
+    "segment-pill-track": {
+      "$value": "{core.color.slate.1}",
+      "$extensions": {
+        "studio.tokens": {
+          "modify": {
+            "type": "alpha",
+            "value": "{core.opacity.50}",
+            "space": "srgb"
+          }
+        }
+      },
+      "$description": "The track behind a pill Segmented (variant pill): the canvas at 50%, the board's 55%. Within ΔE 2 of length-short and glass-shadow, kept apart (see glass-shadow)."
+    },
+    "scene-ball-red": {
+      "$value": "{core.color.scene.ball}",
+      "$description": "The red ball in the aerial ground (AerialGround). Drawn inside a light edge (text-primary), because red on the grass is 1.6:1 and the edge is what makes it read (the design review's R4): the edge against the grass is the pair the contrast guard holds."
+    },
+    "scene-evening": {
+      "$value": "{color.warning}",
+      "$description": "The evening's light over the aerial ground: the warning orange, which is the low sun's colour, laid over the whole picture in soft light at 40%. An alias of warning; never text, never a fill of its own."
+    },
+    "scene-night": {
+      "$value": "{core.color.scene.night}",
+      "$description": "The night over the aerial ground: the picture is multiplied by it (72%, or 42% under the floodlights), and a wet outfield is darkened with it. Never text, never a fill of its own."
+    },
+    "scene-rain": {
+      "$value": "{core.color.scene.rain}",
+      "$description": "Rain over the aerial ground: the grey the picture is multiplied by while play is stopped for it, and the streaks."
+    }
+  }
+}

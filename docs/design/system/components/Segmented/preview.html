@@ -1,0 +1,19 @@
+<!-- @dsCard group="Molecules" height=150 -->
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Segmented</title>
+<style>body{margin:0;padding:16px}.g{display:grid;gap:12px}.r{display:flex;align-items:center;gap:10px;flex-wrap:wrap}</style>
+</head><body><div id="root"></div>
+<script>
+var C=window.CricketManagerDesignSystem_9ca33b,h=React.createElement;
+function row(){return h.apply(null,["div",{className:"r"}].concat([].slice.call(arguments)))}
+function mount(el){ReactDOM.createRoot(document.getElementById("root")).render(el)}
+function Demo(){var a=React.useState("My plan"),b=React.useState("Over");
+ return h("div",{className:"g"},
+  h(C.Segmented,{label:"Who names the bowler",options:["Ask me","My plan","Captain"],value:a[0],onChange:a[1]}),
+  h(C.Segmented,{label:"Speed",options:["Ball","Over",{value:"Session",label:"Session",disabled:true}],value:b[0],onChange:b[1]}),
+  h(C.Segmented,{label:"Period",options:["All","Since 2026","This season",{value:"Last season",label:"Last season",reason:"No season before 2026 in this career."},{value:"Season before",label:"Season before",reason:"No season before 2026 in this career."}],value:"This season"}),
+  h("div",{style:{width:320}},h(C.Segmented,{label:"View",fill:true,options:["Detailed","Compact"],value:"Detailed"})));}
+mount(h(Demo));
+</script><div id="batch" style="padding:16px"></div>
+<script>(function(){var C=window.CricketManagerDesignSystem_9ca33b,h=React.createElement;ReactDOM.createRoot(document.getElementById("batch")).render(h(C.Segmented,{variant:"pill",label:"Speed",options:["Ball","Over","Session"],value:"Over",onChange:function(){}}));})();</script>
+</body></html>

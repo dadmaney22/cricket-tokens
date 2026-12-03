@@ -1,0 +1,48 @@
+<!-- @dsCard group="Organisms" height=1640 subtitle="The ground from above in 2.5D: to scale, turning, one ball drawn on it" -->
+<!doctype html>
+<html><head><meta charset="utf-8"><title>AerialGround</title>
+<style>body{margin:0;padding:16px}.g{display:grid;gap:12px}.four{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.two{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.box{height:300px}.big{height:460px}.cap{font:var(--weight-regular) var(--font-micro) var(--font-sans);color:var(--text-muted);margin:6px 0 0}</style>
+</head><body><div id="root"></div>
+<script>
+var C=window.CricketManagerDesignSystem_9ca33b,h=React.createElement;
+/* A field in metres, in the ground's frame: the striker at -z, the bowler running in from +z (end 0). */
+var FIELD=[
+ {id:"wk",x:.2,z:-19,role:"keeper",label:"Keeper",name:"Carey"},
+ {id:"1sl",x:-3.2,z:-18.6,label:"First slip",name:"Smith"},
+ {id:"2sl",x:-5.6,z:-17.8,label:"Second slip",name:"Khawaja"},
+ {id:"gly",x:-9.4,z:-15.2,label:"Gully",name:"Green"},
+ {id:"pt",x:-27,z:-9,label:"Point",name:"Head"},
+ {id:"cov",x:-25,z:8,label:"Cover",name:"Labuschagne"},
+ {id:"mo",x:-11,z:30,label:"Mid-off",name:"Marsh"},
+ {id:"mon",x:12,z:31,label:"Mid-on",name:"Starc"},
+ {id:"sq",x:30,z:-8,label:"Square leg",name:"Lyon"},
+ {id:"fl",x:22,z:-55,label:"Fine leg",name:"Hazlewood"},
+ {id:"bowl",x:.6,z:28,role:"bowler",label:"Bowler",name:"Cummins"}];
+var CREASE=[{id:"s",x:-.4,z:-9.4,striker:true,name:"Root"},{id:"n",x:1.2,z:9.3,striker:false,name:"Brook"}];
+/* One ball, written by hand: released, pitched, driven through cover for four. */
+var PATH=[{x:.55,y:2.2,z:8.6,at:"release"},{x:.2,y:.02,z:-3.2,at:"pitch"},{x:.1,y:.75,z:-9.1,at:"bat"},{x:-16,y:.4,z:8},{x:-38,y:.15,z:30},{x:-55,y:.1,z:38}];
+var MID={phase:"Stroke",ball:{x:-16,y:.4,z:8},bowler:{x:.6,z:9.4},batters:[{x:-.4,z:-9.4,striker:true},{x:1.2,z:9.3,striker:false}],pitched:true,runs:0,trail:4};
+var END={phase:"Done",ball:{x:-55,y:.1,z:38},bowler:{x:.6,z:9.4},fielder:{id:"cov",x:-44,z:26},batters:[{x:-.4,z:-9.4,striker:true},{x:1.2,z:9.3,striker:false}],pitched:true,runs:0,trail:6};
+var BOWLED=[{x:.55,y:2.2,z:8.6,at:"release"},{x:.05,y:.02,z:-4.6,at:"pitch"},{x:0,y:.4,z:-10.06}];
+var OUT={phase:"Done",ball:{x:0,y:.4,z:-10.06},bowler:{x:.6,z:9.4},batters:[{x:-.4,z:-9.4,striker:true,out:true},{x:1.2,z:9.3,striker:false}],pitched:true,runs:0,trail:3};
+var TEAMS={batting:"ENG",fielding:"AUS"};
+function scene(p){return h(C.AerialGround,Object.assign({field:FIELD,crease:CREASE,teams:TEAMS,paused:true,label:"The ground from above. England batting; Cummins bowling to Root from the far end.",describe:"Keeper. First slip, second slip, gully, point, cover, mid-off, mid-on, square leg, fine leg. Root on strike, Brook at the other end."},p))}
+function tile(text,p,cls){return h("div",null,h("div",{className:cls||"box"},scene(p)),h("p",{className:"cap"},text))}
+function Turning(){var s=React.useState(20);return h("div",null,h("div",{className:"big"},scene({rotation:s[0],onRotate:s[1],paused:false,frame:MID,path:PATH,outcome:{boundary:4}})),
+ h("p",{className:"cap"},"Drag sideways to turn it, or Tab to it and use Left and Right; Home puts it back. Up and Down move a ring through the people and name each one. A ball in flight, driven through cover."))}
+ReactDOM.createRoot(document.getElementById("root")).render(h("div",{className:"g"},
+ h(Turning),
+ h("div",{className:"four"},
+  tile("At rest, turned 0 degrees",{rotation:0}),
+  tile("90 degrees",{rotation:90}),
+  tile("180 degrees",{rotation:180}),
+  tile("270 degrees",{rotation:270})),
+ h("div",{className:"two"},
+  tile("The still form (reduced motion): the whole ball at once. The path to the bounce and the bat, the stroke in the outcome's colour, the rope marked where the four crossed, the chasing fielder where he reached",{rotation:20,still:true,frame:END,path:PATH,outcome:{boundary:4}}),
+  tile("The still form of a wicket: bowled. The stumps broken, the batter dashed",{rotation:20,still:true,frame:OUT,path:BOWLED,outcome:{wicket:"bowled",stumps:true}})),
+ h("div",{className:"four"},
+  tile("Evening",{rotation:20,ambience:{light:"evening",lights:false,rain:false,covers:false,playersOff:false}}),
+  tile("Night, under lights",{rotation:20,ambience:{light:"night",lights:true,rain:false,covers:false,playersOff:false}}),
+  tile("Rain stopped play: the covers on, nobody on the field",{rotation:20,still:true,ambience:{light:"day",lights:false,rain:true,covers:true,playersOff:true}}),
+  tile("A wider ground (72 by 80) and the white ball",{rotation:20,dimensions:{square:72,straight:80},ball:"white",frame:MID,path:PATH}))));
+</script></body></html>

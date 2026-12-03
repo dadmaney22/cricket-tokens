@@ -1,0 +1,21 @@
+<!-- @dsCard group="Molecules" height=470 -->
+<!doctype html>
+<html><head><meta charset="utf-8"><title>FeedRow</title>
+<style>body{margin:0;padding:16px}</style>
+</head><body><div id="root"></div>
+<script>
+var C=window.CricketManagerDesignSystem_9ca33b,h=React.createElement;
+function mount(el){ReactDOM.createRoot(document.getElementById("root")).render(el)}
+mount(h("div",{style:{display:"grid",gap:16,maxWidth:460}},
+ h("div",{role:"listbox","aria-label":"Inbox",className:"cm-surface card"},
+  h(C.FeedRow,{option:true,selected:true,icon:"ball",sender:"Match day",title:"Name the XI for the 1st Test",when:"Now",state:"blocks"}),
+  h(C.FeedRow,{option:true,icon:"users",sender:"Selectors",title:"Name the squad for the 2nd Test by Tue 16 Jun",when:"Mon",state:"decision"}),
+  h(C.FeedRow,{option:true,icon:"medic",sender:"Medical",title:"Naseem Shah is out until Mon 22 Jun",when:"Sat",state:"unread"}),
+  h(C.Divider,{variant:"marker",label:"You last looked here","aria-label":"You last looked here, 3 new"}),
+  h(C.FeedRow,{option:true,icon:"trophy",sender:"Results",title:"Pakistan won the 2nd ODI v Ireland by 61 runs",when:"17 May",state:"read"}),
+  h(C.FeedRow,{option:true,icon:"users",sender:"Selectors",title:"Name the squad for the 1st Test",when:"2 Jun",state:"done",line:"Named on Tue 2 Jun."}),
+  h(C.FeedRow,{option:true,icon:"contract",sender:"Contracts",title:"Haris Rauf asks for an NOC for The Hundred",when:"28 Aug",state:"closed",line:"Closed: Haris Rauf retired on Wed 2 Sep."})),
+ h("div",{className:"cm-surface card"},
+  h(C.FeedRow,{compact:true,icon:"trophy",sender:"Result",title:"England drew with Pakistan at Lord's",when:"Sun 7 Jun",state:"unread"}),
+  h(C.FeedRow,{compact:true,icon:"bat",sender:"Hundred",title:"Joe Root 141 against Pakistan at Lord's",when:"Sun 7 Jun",state:"read"}))));
+</script></body></html>

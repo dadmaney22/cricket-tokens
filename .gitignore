@@ -1,3 +1,5 @@
 node_modules/
 storybook-static/
 *.log
+apps/storybook/stories/kit/
+tokens/build/imported/

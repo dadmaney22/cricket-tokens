@@ -1,0 +1,175 @@
+{
+  "typography": {
+    "$type": "typography",
+    "$description": "The type roles, each a composite of the tokens above and nothing else. The flat file's type groups and the Text atom's roles are generated from these.",
+    "data": {
+      "$description": "Data (Inter)",
+      "title": {
+        "$value": {
+          "fontFamily": "{fontFamily.font-sans}",
+          "fontSize": "{fontSize.font-title}",
+          "fontWeight": "{fontWeight.weight-semibold}",
+          "lineHeight": "{lineHeight.line-title}"
+        },
+        "$description": "Top of the data scale."
+      },
+      "heading": {
+        "$value": {
+          "fontFamily": "{fontFamily.font-sans}",
+          "fontSize": "{fontSize.font-heading}",
+          "fontWeight": "{fontWeight.weight-semibold}",
+          "lineHeight": "{lineHeight.line-heading}"
+        },
+        "$description": "Heading in Inter."
+      },
+      "body": {
+        "$value": {
+          "fontFamily": "{fontFamily.font-sans}",
+          "fontSize": "{fontSize.font-body}",
+          "fontWeight": "{fontWeight.weight-regular}",
+          "lineHeight": "{lineHeight.line-body}"
+        },
+        "$description": "Default text (the concept: 14px / 1.43)."
+      },
+      "small": {
+        "$value": {
+          "fontFamily": "{fontFamily.font-sans}",
+          "fontSize": "{fontSize.font-small}",
+          "fontWeight": "{fontWeight.weight-regular}",
+          "lineHeight": "{lineHeight.line-body}"
+        },
+        "$description": "Profile and card text. Its line is body's, 20px: what the Text atom renders and the boards were drawn with."
+      },
+      "table": {
+        "$value": {
+          "fontFamily": "{fontFamily.font-sans}",
+          "fontSize": "{fontSize.font-table}",
+          "fontWeight": "{fontWeight.weight-regular}",
+          "lineHeight": "{lineHeight.line-table}"
+        },
+        "$description": "Table cells and buttons (the concept: 12.5px). Fractional sizes are used where the concept uses them."
+      },
+      "caption": {
+        "$value": {
+          "fontFamily": "{fontFamily.font-sans}",
+          "fontSize": "{fontSize.font-caption}",
+          "fontWeight": "{fontWeight.weight-regular}",
+          "lineHeight": "{lineHeight.line-caption}"
+        },
+        "$description": "Secondary lines and segmented controls."
+      },
+      "note": {
+        "$value": {
+          "fontFamily": "{fontFamily.font-sans}",
+          "fontSize": "{fontSize.font-note}",
+          "fontWeight": "{fontWeight.weight-regular}",
+          "lineHeight": "{lineHeight.line-caption}"
+        },
+        "$description": "Sub-lines under a figure."
+      },
+      "micro": {
+        "$value": {
+          "fontFamily": "{fontFamily.font-sans}",
+          "fontSize": "{fontSize.font-micro}",
+          "fontWeight": "{fontWeight.weight-regular}",
+          "lineHeight": "{lineHeight.line-micro}"
+        },
+        "$description": "Smallest running text: legends and captions."
+      },
+      "label": {
+        "$value": {
+          "fontFamily": "{fontFamily.font-sans}",
+          "fontSize": "{fontSize.font-label}",
+          "fontWeight": "{fontWeight.weight-semibold}",
+          "lineHeight": "{lineHeight.line-micro}",
+          "letterSpacing": "{letterSpacing.tracking-label}"
+        },
+        "$description": "The micro label: uppercase, muted, tracked 0.6 to 0.8px (the concept: 0.7px). Column heads, fact labels."
+      }
+    },
+    "display": {
+      "$description": "Display (Barlow Condensed 700)",
+      "headline": {
+        "$value": {
+          "fontFamily": "{fontFamily.font-display}",
+          "fontSize": "{fontSize.font-headline}",
+          "fontWeight": "{fontWeight.weight-bold}",
+          "lineHeight": "{lineHeight.line-display}"
+        },
+        "$description": "A news headline on the hub. Mixed case, never tracked."
+      },
+      "screen-title": {
+        "$value": {
+          "fontFamily": "{fontFamily.font-display}",
+          "fontSize": "{fontSize.font-screen-title}",
+          "fontWeight": "{fontWeight.weight-bold}",
+          "lineHeight": "{lineHeight.line-display}"
+        },
+        "$description": "A player's name in the profile header. One per screen."
+      },
+      "score": {
+        "$value": {
+          "fontFamily": "{fontFamily.font-display}",
+          "fontSize": "{fontSize.font-score}",
+          "fontWeight": "{fontWeight.weight-bold}",
+          "lineHeight": "{lineHeight.line-display}"
+        },
+        "$description": "The live score in the score band. Tabular numerals."
+      },
+      "figure": {
+        "$value": {
+          "fontFamily": "{fontFamily.font-display}",
+          "fontSize": "{fontSize.font-figure}",
+          "fontWeight": "{fontWeight.weight-bold}",
+          "lineHeight": "{lineHeight.line-display}"
+        },
+        "$description": "The big figure on a player card (3-70, 71*)."
+      },
+      "score-small": {
+        "$value": {
+          "fontFamily": "{fontFamily.font-display}",
+          "fontSize": "{fontSize.font-score-small}",
+          "fontWeight": "{fontWeight.weight-bold}",
+          "lineHeight": "{lineHeight.line-display}"
+        },
+        "$description": "A score in a small card."
+      },
+      "nav": {
+        "$value": {
+          "fontFamily": "{fontFamily.font-display}",
+          "fontSize": "{fontSize.font-nav}",
+          "fontWeight": "{fontWeight.weight-bold}",
+          "lineHeight": "{lineHeight.line-display}"
+        },
+        "$description": "Primary navigation in the top bar."
+      },
+      "name": {
+        "$value": {
+          "fontFamily": "{fontFamily.font-display}",
+          "fontSize": "{fontSize.font-name}",
+          "fontWeight": "{fontWeight.weight-bold}",
+          "lineHeight": "{lineHeight.line-display}"
+        },
+        "$description": "A player's name on a match-day card."
+      },
+      "panel-title": {
+        "$value": {
+          "fontFamily": "{fontFamily.font-display}",
+          "fontSize": "{fontSize.font-panel-title}",
+          "fontWeight": "{fontWeight.weight-bold}",
+          "lineHeight": "{lineHeight.line-display}"
+        },
+        "$description": "A panel or card header. Nothing in the concept sets display type below 17px."
+      },
+      "mini-title": {
+        "$value": {
+          "fontFamily": "{fontFamily.font-display}",
+          "fontSize": "{fontSize.font-mini-title}",
+          "fontWeight": "{fontWeight.weight-bold}",
+          "lineHeight": "{lineHeight.line-display}"
+        },
+        "$description": "The title of a small card, in the accent colour."
+      }
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "icon-button": {
+    "$description": "The IconButton atom: a square button holding one line icon, quiet or bordered, regular or small.",
+    "radius": {
+      "$type": "dimension",
+      "$value": "{radius.radius-small}"
+    },
+    "square": {
+      "regular": {
+        "$type": "dimension",
+        "$value": "{size.icon-button-size}"
+      },
+      "small": {
+        "$type": "dimension",
+        "$value": "{size.icon-button-size-small}"
+      }
+    },
+    "text": {
+      "$type": "color",
+      "$value": "{color.text-muted}"
+    },
+    "background-hover": {
+      "$type": "color",
+      "$value": "{color.surface-overlay}"
+    },
+    "text-hover": {
+      "$type": "color",
+      "$value": "{color.text-primary}"
+    },
+    "bordered": {
+      "text": {
+        "$type": "color",
+        "$value": "{color.text-secondary}"
+      },
+      "border": {
+        "$type": "color",
+        "$value": "{color.border-strong}"
+      }
+    }
+  }
+}

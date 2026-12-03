@@ -1,0 +1,12 @@
+<!-- @dsCard group="Organisms" height=260 -->
+<!doctype html>
+<html><head><meta charset="utf-8"><title>RoleSuitability</title>
+<style>body{margin:0;padding:16px}.g{display:grid;gap:12px}.r{display:flex;align-items:center;gap:10px;flex-wrap:wrap}</style>
+</head><body><div id="root"></div>
+<script>
+var C=window.CricketManagerDesignSystem_9ca33b,h=React.createElement;
+function row(){return h.apply(null,["div",{className:"r"}].concat([].slice.call(arguments)))}
+function mount(el){ReactDOM.createRoot(document.getElementById("root")).render(el)}
+function Demo(){var a=React.useState("Middle-order anchor");return h("div",{style:{maxWidth:300}},h(C.RoleSuitability,{value:a[0],onChange:a[1],roles:[{name:"Middle-order anchor",suits:4},{name:"Counter-attacker",suits:3},{name:"Number 3",suits:3.5},{name:"Spin specialist",suits:4.5},{name:"Part-time spinner",suits:2}]}));}
+mount(h(Demo));
+</script></body></html>

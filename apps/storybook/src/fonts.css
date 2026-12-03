@@ -1,0 +1,15 @@
+/* Bundled fonts: nothing is fetched at run time. Barlow Condensed ships one file, the Bold the
+   desktop app already carries (licence beside it); the kit asks for 600 and 700, so the one
+   file serves both. Inter comes from @fontsource (SIL OFL), latin subset. */
+@import url("@fontsource/inter/latin-400.css");
+@import url("@fontsource/inter/latin-500.css");
+@import url("@fontsource/inter/latin-600.css");
+@import url("@fontsource/inter/latin-700.css");
+
+@font-face {
+  font-family: "Barlow Condensed";
+  font-style: normal;
+  font-weight: 600 700;
+  font-display: block;
+  src: url("./fonts/BarlowCondensed-Bold.ttf") format("truetype");
+}

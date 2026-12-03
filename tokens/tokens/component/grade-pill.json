@@ -1,0 +1,53 @@
+{
+  "grade-pill": {
+    "$description": "The graded pill of GradeMark: a figure on a fill from the four-step grade ramp.",
+    "radius": {
+      "$type": "dimension",
+      "$value": "{radius.radius-small}"
+    },
+    "font-size": {
+      "$type": "dimension",
+      "$value": "{fontSize.font-caption}"
+    },
+    "high": {
+      "background": {
+        "$type": "color",
+        "$value": "{color.grade-high}"
+      },
+      "text": {
+        "$type": "color",
+        "$value": "{color.grade-high-text}"
+      }
+    },
+    "mid": {
+      "background": {
+        "$type": "color",
+        "$value": "{color.grade-mid}"
+      },
+      "text": {
+        "$type": "color",
+        "$value": "{color.grade-mid-text}"
+      }
+    },
+    "low": {
+      "background": {
+        "$type": "color",
+        "$value": "{color.grade-low}"
+      },
+      "text": {
+        "$type": "color",
+        "$value": "{color.grade-low-text}"
+      }
+    },
+    "poor": {
+      "background": {
+        "$type": "color",
+        "$value": "{color.grade-poor}"
+      },
+      "text": {
+        "$type": "color",
+        "$value": "{color.grade-poor-text}"
+      }
+    }
+  }
+}

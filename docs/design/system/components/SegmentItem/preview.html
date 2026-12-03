@@ -1,0 +1,19 @@
+<!-- @dsCard group="Atoms" height=200 -->
+<!doctype html>
+<html><head><meta charset="utf-8"><title>SegmentItem</title>
+<style>body{margin:0;padding:16px}.g{display:grid;gap:12px}.r{display:flex;align-items:center;gap:10px;flex-wrap:wrap}</style>
+</head><body><div id="root"></div>
+<script>
+var C=window.CricketManagerDesignSystem_9ca33b,h=React.createElement;
+function row(){return h.apply(null,["div",{className:"r"}].concat([].slice.call(arguments)))}
+function lab(k){var a=[].slice.call(arguments,1);return h.apply(null,["div",{className:"r"},h(C.Text,{role:"label",style:{minWidth:76}},k)].concat(a))}
+function mount(el){ReactDOM.createRoot(document.getElementById("root")).render(el)}
+function track(){return h.apply(null,["div",{className:"cm-seg",role:"radiogroup"}].concat([].slice.call(arguments)))}
+function itrack(){return h.apply(null,["div",{className:"cm-seg icons",role:"radiogroup"}].concat([].slice.call(arguments)))}
+function tabs(){return h.apply(null,["nav",{style:{display:"flex",gap:20,borderBottom:"1px solid var(--border)"}}].concat([].slice.call(arguments)))}
+mount(h("div",{className:"g"},
+ lab("text",track(h(C.SegmentItem,{label:"Plans",selected:true}),h(C.SegmentItem,{label:"Matchups"}),h(C.SegmentItem,{label:"Disabled",disabled:true}),h(C.SegmentItem,{label:"Last season",reason:"No season before 2026 in this career."}))),
+ lab("icon",itrack(h(C.SegmentItem,{label:"Plans",icon:"list",selected:true}),h(C.SegmentItem,{label:"Matchups",icon:"grid"}))),
+ lab("tab",tabs(h(C.SegmentItem,{kind:"tab",label:"Team sheet",selected:true}),h(C.SegmentItem,{kind:"tab",label:"Tactics"}),h(C.SegmentItem,{kind:"tab",label:"Opposition"}))),
+ lab("page",tabs(h(C.SegmentItem,{kind:"page",label:"Match",selected:true}),h(C.SegmentItem,{kind:"page"},h(C.Roundel,{code:"PAK",size:"small"}),"PAK 1st"),h(C.SegmentItem,{kind:"page"},h(C.Roundel,{code:"ENG",size:"small"}),"ENG 1st")))));
+</script></body></html>

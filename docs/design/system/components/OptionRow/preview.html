@@ -1,0 +1,14 @@
+<!-- @dsCard group="Molecules" height=400 -->
+<!doctype html>
+<html><head><meta charset="utf-8"><title>OptionRow</title>
+<style>body{margin:0;padding:16px}.g{display:grid;gap:10px}</style>
+</head><body><div id="root"></div>
+<script>
+var C=window.CricketManagerDesignSystem_9ca33b,h=React.createElement;
+function mount(el){ReactDOM.createRoot(document.getElementById("root")).render(el)}
+function Demo(){var s=React.useState("aj");function R(id,n,sub,f,a,d){return h(C.OptionRow,{key:id,title:h(C.PlayerName,{name:n,role:"role-seam-bowler"}),sub:sub,figure:f,aside:a,disabled:d,selected:s[0]===id,onClick:function(){s[1](id)}})}
+return h("div",{className:"g",style:{width:520}},R("aj","Aamer Jamal","Fresh, next in the order","2-0-9-0",h(C.StatusLine,{tone:"ok"},"Planned")),R("no","Noman Ali","Turning a little","12-3-31-2",null),R("sh","Shaheen Shah Afridi","Bowled the last over","7-1-22-1",h(C.StatusLine,{tone:"warn"},"Just bowled"),true))}
+function Answers(){var s=React.useState("part");function A(id,t,sub){return h(C.OptionRow,{key:id,radio:true,title:t,sub:sub,selected:s[0]===id,onClick:function(){s[1](id)}})}
+return h("div",{role:"radiogroup","aria-label":"Answer",style:{width:520,display:"grid",gap:2}},A("full","Grant","Unavailable 21 Jul – 16 Aug: misses the 3 ODIs v Zimbabwe. Against the board's policy."),A("part","Grant until 31 Jul","Back for the Zimbabwe ODIs; misses the last two weeks of the league."),A("no","Refuse","Available for every match. Within the board's policy."))}
+mount(h("div",{className:"g"},h(Demo),h(Answers)));
+</script></body></html>

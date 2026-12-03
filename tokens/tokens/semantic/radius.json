@@ -1,0 +1,48 @@
+{
+  "radius": {
+    "radius-tiny": {
+      "$type": "dimension",
+      "$value": "{core.radius.2}",
+      "$description": "A gauge cell, a stepper cell."
+    },
+    "radius-small": {
+      "$type": "dimension",
+      "$value": "{core.radius.4}",
+      "$description": "Tags, pills, grade boxes, ladder cells (the concept: 4)."
+    },
+    "radius-box": {
+      "$type": "dimension",
+      "$value": "{radius.radius-small}",
+      "$description": "A letter box (C, VC, Wkld), a rule's name label, an order badge, a pressed icon. An alias of radius-small since K6: the 1px between a letter box and a tag was a step nobody could see (review A1; it was 5px)."
+    },
+    "radius-medium": {
+      "$type": "dimension",
+      "$value": "{core.radius.7}",
+      "$description": "Buttons, inputs, segmented groups and the tools group (the concept: 5 to 7; 7 is used throughout)."
+    },
+    "radius-large": {
+      "$type": "dimension",
+      "$value": "{core.radius.10}",
+      "$description": "Cards and panels."
+    },
+    "radius-pill": {
+      "$type": "dimension",
+      "$value": "{core.radius.pill}",
+      "$description": "A switch track. Tags and pills are no longer fully rounded."
+    },
+    "radius-round": {
+      "$value": "{core.radius.round}",
+      "$description": "Avatars, roundels and ball pips."
+    },
+    "radius-search-field": {
+      "$type": "dimension",
+      "$value": "{radius.radius-medium}",
+      "$description": "The open search field's frame (`.cm-search`), which carries the focus ring for its input: HeaderBand (X-33). An alias of radius-medium since K6: the search field is an input and rounds like one (review A1; it was 8px)."
+    },
+    "radius-glass": {
+      "$type": "dimension",
+      "$value": "{core.radius.14}",
+      "$description": "A glass card's corners: the larger curve of the glass rail's cards (board Aerial25D)."
+    }
+  }
+}

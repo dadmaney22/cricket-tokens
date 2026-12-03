@@ -1,0 +1,15 @@
+<!-- @dsCard group="Molecules" height=170 -->
+<!doctype html>
+<html><head><meta charset="utf-8"><title>TabPanel</title>
+<style>body{margin:0;padding:16px}.g{display:grid;gap:12px}</style>
+</head><body><div id="root"></div>
+<script>
+var C=window.CricketManagerDesignSystem_9ca33b,h=React.createElement;
+function Demo(){
+ var s=React.useState("Live"),tab=s[0],set=s[1];
+ return h("div",{className:"g"},
+  h(C.TabBar,{size:"page",tabs:["Live","Scorecard","Stats"],value:tab,onChange:set}),
+  h(C.TabPanel,{view:tab},h(C.Text,{role:"body"},tab+": the chosen tab's content fades and rises in; the rule glides above it.")));
+}
+ReactDOM.createRoot(document.getElementById("root")).render(h(Demo));
+</script></body></html>

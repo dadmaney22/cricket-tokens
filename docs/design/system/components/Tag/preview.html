@@ -1,0 +1,18 @@
+<!-- @dsCard group="Atoms" height=290 -->
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Tag</title>
+<style>body{margin:0;padding:16px}.g{display:grid;gap:12px}.r{display:flex;align-items:center;gap:10px;flex-wrap:wrap}</style>
+</head><body><div id="root"></div>
+<script>
+var C=window.CricketManagerDesignSystem_9ca33b,h=React.createElement;
+function row(){return h.apply(null,["div",{className:"r"}].concat([].slice.call(arguments)))}
+function lab(k){var a=[].slice.call(arguments,1);return h.apply(null,["div",{className:"r"},h(C.Text,{role:"label",style:{minWidth:76}},k)].concat(a))}
+function mount(el){ReactDOM.createRoot(document.getElementById("root")).render(el)}
+mount(h("div",{className:"g"},
+ lab("tone",h(C.Tag,{tone:"accent"},"Fit"),h(C.Tag,{tone:"warning"},"Tiring"),h(C.Tag,{tone:"negative"},"Injured"),h(C.Tag,{tone:"info"},"New"),h(C.Tag,{tone:"positive"},"Won"),h(C.Tag,null,"Off-spin")),
+ lab("state",h(C.Tag,{tone:"negative",icon:"medic"},"Injured"),h(C.Tag,{tone:"warning",icon:"alert"},"Doubt"),h(C.Tag,{tone:"info",icon:"plane"},"On duty"),h(C.Tag,{tone:"accent",icon:"trend"},"In form"),h(C.Tag,{icon:"clock"},"Planned")),
+ lab("reputation",h(C.Tag,{kind:"reputation",tone:"accent"},"Respected"),h(C.Tag,{kind:"reputation",tone:"info"},"Unproven"),h(C.Tag,{kind:"reputation"},"Unknown")),
+ lab("fact",h(C.Tag,{kind:"fact"},"TEST"),h(C.Tag,{kind:"fact"},"ODI"),h(C.Tag,{kind:"fact"},"T20")),
+ lab("pill",h(C.Tag,{shape:"pill",tone:"accent"},"4"),h(C.Tag,{shape:"pill"},"ENG"),h(C.Tag,{shape:"pill",tone:"warning"},"Deadline"),h(C.Tag,{shape:"pill",tone:"negative"},"3"),h(C.Tag,{shape:"pill",tone:"info"},"Rain")),
+ lab("action",h(C.Tag,{onClick:function(){}},"+ 2 wickets in 5 overs"),h(C.Tag,{onClick:function(){},pressed:true},"Selected"))));
+</script></body></html>

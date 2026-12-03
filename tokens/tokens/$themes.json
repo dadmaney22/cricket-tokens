@@ -1,0 +1,39 @@
+[
+  {
+    "id": "dark",
+    "name": "Dark",
+    "selectedTokenSets": {
+      "primitive/color": "source",
+      "primitive/opacity": "source",
+      "primitive/space": "source",
+      "primitive/radius": "source",
+      "primitive/size": "source",
+      "primitive/font": "source",
+      "primitive/duration": "source",
+      "semantic/color": "enabled",
+      "semantic/spacing": "enabled",
+      "semantic/radius": "enabled",
+      "semantic/padding": "enabled",
+      "semantic/margin": "enabled",
+      "semantic/size": "enabled",
+      "semantic/layout": "enabled",
+      "semantic/opacity": "enabled",
+      "semantic/font-family": "enabled",
+      "semantic/font-size": "enabled",
+      "semantic/line-height": "enabled",
+      "semantic/font-weight": "enabled",
+      "semantic/letter-spacing": "enabled",
+      "semantic/duration": "enabled",
+      "semantic/typography": "enabled",
+      "component/button": "enabled",
+      "component/divider": "enabled",
+      "component/grade-pill": "enabled",
+      "component/icon-button": "enabled",
+      "component/link": "enabled",
+      "component/pip": "enabled",
+      "component/segment-item": "enabled",
+      "component/surface": "enabled",
+      "component/tag": "enabled"
+    }
+  }
+]

@@ -1,0 +1,17 @@
+<!-- @dsCard group="Organisms" height=480 subtitle="The team sheet's card on match day, and Opposition's strip days before" -->
+<!doctype html>
+<html><head><meta charset="utf-8"><title>PitchReport</title>
+<style>body{margin:0;padding:16px}.g{display:grid;grid-template-columns:340px 420px;gap:18px;align-items:start}</style>
+</head><body><div id="root"></div>
+<script>
+var C=window.CricketManagerDesignSystem_9ca33b,h=React.createElement;
+function mount(el){ReactDOM.createRoot(document.getElementById("root")).render(el)}
+mount(h("div",{className:"g"},
+ h(C.PitchReport,{basis:"Estimate",headline:"Firm, with a tinge of green",
+  traits:[{icon:"seam",label:"Seam",text:"Should seam early"},{icon:"turn",label:"Turn",text:"Turn will grow from day three"},{icon:"bounce",label:"Bounce",text:"True bounce"},{icon:"cracks",label:"Wear",text:"May crack by day four"}],
+  forecast:[{icon:"cloud",label:"Day 1",text:"Cloudy, humid, 27°"},{icon:"sun",label:"Days 2–3",text:"Dry"},{icon:"rain",label:"Day 4",text:"40% chance of rain after lunch"},{icon:"sun",label:"Day 5",text:"Dry"}],
+  note:"National Stadium, Karachi, square 64 m, straight 72 m"}),
+ h(C.PitchReport,{title:"This strip",basis:"Expected",headline:"Firm, with little grass",
+  traits:[{icon:"seam",label:"Seam",text:"Should seam a little on the first morning"},{icon:"turn",label:"Turn",text:"Turn should grow from day three"},{icon:"bounce",label:"Bounce",text:"True bounce"},{icon:"cracks",label:"Wear",text:"May crack by day four"}],
+  note:"What Pakistan's groundsmen usually give a Test, read before it is prepared."})));
+</script></body></html>

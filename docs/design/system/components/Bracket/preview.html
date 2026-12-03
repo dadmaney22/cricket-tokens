@@ -1,0 +1,15 @@
+<!-- @dsCard group="Organisms" height=330 subtitle="Semi-finals and the final: one tie played, the rest named by the rule that fills them" -->
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Bracket</title>
+<style>body{margin:0;padding:16px}</style>
+</head><body><div id="root"></div>
+<script>
+var C=window.CricketManagerDesignSystem_9ca33b,h=React.createElement;
+function mount(el){ReactDOM.createRoot(document.getElementById("root")).render(el)}
+mount(h(C.Bracket,{label:"T20 World Cup 2026, knockout",rounds:[
+ {name:"Semi-finals",note:"Wed 4 – Thu 5 Mar",ties:[
+  {name:"Semi-final 1",date:"Wed 4 Mar",sides:[{rule:"Winner of Group A"},{rule:"Runner-up in Group B"}]},
+  {name:"Semi-final 2",date:"Thu 5 Mar",played:true,selected:true,result:"Tied; South Africa won the super over",sides:[{code:"SA",name:"South Africa",won:true},{code:"PAK",name:"Pakistan",you:true,lost:true}]}]},
+ {name:"Final",note:"Sun 8 Mar",ties:[
+  {name:"Final",date:"Sun 8 Mar",sides:[{rule:"Winner of Semi-final 1"},{code:"SA",name:"South Africa"}]}]}]}));
+</script></body></html>

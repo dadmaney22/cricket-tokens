@@ -1,0 +1,15 @@
+<!-- @dsCard group="Atoms" height=110 -->
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Dot</title>
+<style>body{margin:0;padding:16px}.g{display:grid;gap:12px}.r{display:flex;align-items:center;gap:10px;flex-wrap:wrap}</style>
+</head><body><div id="root"></div>
+<script>
+var C=window.CricketManagerDesignSystem_9ca33b,h=React.createElement;
+function row(){return h.apply(null,["div",{className:"r"}].concat([].slice.call(arguments)))}
+function lab(k){var a=[].slice.call(arguments,1);return h.apply(null,["div",{className:"r"},h(C.Text,{role:"label",style:{minWidth:76}},k)].concat(a))}
+function mount(el){ReactDOM.createRoot(document.getElementById("root")).render(el)}
+mount(h("div",{className:"g"},
+ lab("on-strike",h(C.Dot,{kind:"on-strike"}),h(C.Text,{role:"small"},"Babar Azam 71*")),
+ lab("unread",h(C.Dot,{kind:"unread"}),h(C.Text,{role:"small"},"Selectors: name the squad")),
+ lab("read",h(C.Dot,{kind:"unread",read:true}),h(C.Text,{role:"small",tone:"secondary"},"PCB medical"))));
+</script></body></html>

@@ -1,0 +1,24 @@
+<!-- @dsCard group="Organisms" height=1500 subtitle="Keeper's end at the top: the field, and where the runs went by sector" -->
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Ground</title>
+<style>body{margin:0;padding:16px}.g{display:grid;gap:12px}.r{display:flex;align-items:center;gap:10px;flex-wrap:wrap}</style>
+</head><body><div id="root"></div><div id="sectors" style="margin-top:16px"></div><div id="drag" style="margin-top:16px;width:380px"></div><div id="frames" style="margin-top:16px;display:flex;gap:12px;width:760px"></div>
+<script>
+var C=window.CricketManagerDesignSystem_9ca33b,h=React.createElement;
+function mount(el){ReactDOM.createRoot(document.getElementById("root")).render(el)}
+mount(h("div",{style:{width:380}},h(C.Ground,{sides:true,label:"Field: New ball, 3 slips",
+ fielders:[{x:.5,y:.263,label:"WK",keeper:true},{x:.438,y:.257,label:"1sl"},{x:.382,y:.28,label:"2sl"},{x:.329,y:.313,label:"3sl",below:true},{x:.27,y:.375,label:"gly",below:true},{x:.217,y:.5,label:"pt"},{x:.289,y:.678,label:"cov"},{x:.414,y:.783,label:"mid-off",below:true},{x:.592,y:.783,label:"mid-on",below:true},{x:.737,y:.105,label:"fine leg"}],
+ shots:[{angle:40,runs:4},{angle:150,runs:1},{angle:-60,runs:6},{angle:100,runs:2}]})));
+var N=["Mid-off","Cover","Point","Third man","Fine leg","Square leg","Midwicket","Mid-on"],R=[22,31,14,6,3,9,17,28],M=Math.max.apply(null,R);
+ReactDOM.createRoot(document.getElementById("sectors")).render(h("div",{style:{width:380}},h(C.Ground,{label:"Runs by sector: 130, the most through cover",
+ sectors:N.map(function(n,i){return{label:n,value:R[i],weight:R[i]/M,peak:R[i]===M}}),
+ shots:[{angle:20,runs:4},{angle:70,runs:4},{angle:60,runs:1},{angle:250,runs:2},{angle:300,runs:1},{angle:330,runs:6},{angle:130,runs:1}]})));
+var F=[{label:"Run-up: the bowler a negative dot",frame:{phase:"RunUp",bowler:{x:.5,y:.93}}},
+ {label:"In the air: the ball larger the higher it is, the bounce ringed",frame:{phase:"Stroke",ball:{x:.3,y:.16},height:6,pitched:true,trail:[{x:.5,y:.62},{x:.5,y:.42},{x:.36,y:.3},{x:.3,y:.16}]}},
+ {label:"Chase: a fielder closing on the ball",frame:{phase:"Chase",ball:{x:.17,y:.78},height:0,pitched:true,trail:[{x:.5,y:.62},{x:.5,y:.42},{x:.3,y:.6},{x:.17,y:.78}],fielder:{x:.3,y:.72}}}];
+ReactDOM.createRoot(document.getElementById("frames")).render(h(React.Fragment,null,F.map(function(f,i){return h("div",{key:i,style:{flex:1,minWidth:0}},h(C.Ground,{label:f.label,frame:f.frame,fielders:[{x:.5,y:.263,label:"WK",keeper:true},{x:.217,y:.5,label:"pt"},{x:.414,y:.783,label:"mid-off",below:true}]}))})));
+function Movable(){var s=React.useState([{x:.5,y:.263,label:"WK",keeper:true,fixed:true},{x:.438,y:.257,label:"1sl"},{x:.329,y:.313,label:"3sl",below:true},{x:.217,y:.5,label:"pt"},{x:.289,y:.678,label:"cov"},{x:.414,y:.783,label:"mid-off",below:true},{x:.592,y:.783,label:"mid-on",below:true}]);
+ return h(React.Fragment,null,h(C.Ground,{label:"Field you can rearrange: drag a fielder, or Tab to one, Enter, the arrows, Enter",fielders:s[0],onMove:function(i,at){s[1](function(f){return f.map(function(m,k){return k===i?Object.assign({},m,at):m})})}}),
+  h("p",{style:{font:"var(--weight-regular) var(--font-micro) var(--font-sans)",color:"var(--text-muted)",margin:"8px 0 0"}},"Drag a fielder, or Tab to the men, choose one with the arrows, Enter to pick up, the arrows to move, Enter to put down, Escape to put back. The keeper is fixed."))}
+ReactDOM.createRoot(document.getElementById("drag")).render(h(Movable));
+</script></body></html>

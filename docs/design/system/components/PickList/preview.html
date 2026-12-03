@@ -1,0 +1,12 @@
+<!-- @dsCard group="Molecules" height=300 subtitle="Bowling plans, the sub on the right; the fields library, stacked" -->
+<!doctype html>
+<html><head><meta charset="utf-8"><title>PickList</title>
+<style>body{margin:0;padding:16px}.g{display:grid;gap:12px}.r{display:flex;align-items:flex-start;gap:24px;flex-wrap:wrap}</style>
+</head><body><div id="root"></div>
+<script>
+var C=window.CricketManagerDesignSystem_9ca33b,h=React.createElement;
+function mount(el){ReactDOM.createRoot(document.getElementById("root")).render(el)}
+function Plans(){var v=React.useState("sh");return h("div",{style:{width:260}},h(C.PickList,{label:"Bowling plans",value:v[0],onChange:v[1],items:[{value:"tp",label:"Team plan",icon:"users",sub:"Every bowler"},{value:"sh",label:"Shaheen Shah Afridi",icon:"role-swing-bowler",sub:"Custom"},{value:"aj",label:"Aamer Jamal",icon:"role-pace-allrounder",sub:"Team plan"},{value:"na",label:"Naseem Shah",icon:"role-fast-bowler",sub:"Out of this match",out:true}]}));}
+function Fields(){var v=React.useState("nb");return h("div",{style:{width:240}},h(C.PickList,{label:"Fields",stacked:true,value:v[0],onChange:v[1],createLabel:"Create new field",items:[{value:"nb",label:"New ball, 3 slips",sub:"Custom, overs 1–15, 81–90"},{value:"ts",label:"Test standard",sub:"Preset, overs 16–40"},{value:"sa",label:"Spin attack",sub:"Custom, spin, overs 1–40"}]}));}
+mount(h("div",{className:"r"},h(Plans),h(Fields)));
+</script></body></html>

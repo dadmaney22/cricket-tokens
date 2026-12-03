@@ -1,130 +1,133 @@
 # Cricket tokens
 
-The design-token pipeline for **Total Cricket**, a cricket management game with a desktop client
-in C# / Avalonia and a design system prototyped for the web.
+The design-token pipeline of **Total Cricket**, a cricket management game, and the game's whole
+component kit running on it in Storybook.
 
-One **W3C DTCG** source in **three tiers**, built by **Style Dictionary 5** into CSS for the web
-and XAML for the desktop app, loadable in **Tokens Studio**, and documented in **Storybook 10**.
+One **W3C DTCG** source in **three tiers**, built by **Style Dictionary 5** into the CSS the game's
+interface loads, valid as a **Tokens Studio** project, and shown in **Storybook 10** with a control
+for every prop and an interaction test for every interactive part.
 
 ```bash
-npm install
-npm run storybook        # build the tokens, then open the docs at localhost:6006
+npm run setup        # installs tokens/ and apps/storybook/
+npm run storybook    # localhost:6006
 ```
+
+This is a public copy of the pipeline as it ships in the game, synced from the game's repository
+(`SOURCE.md` names the commit) and checked against it. The game's own screens stay in the game.
 
 ## The problem
 
-The game has two consumers of one design system that share no code: a web kit, where the design is
-drawn, and an Avalonia desktop app, where it ships. The design system exported a flat file of 92
-colours and 150 sizes, named by role but holding raw values: the brand mint appeared as a hex in
-four tokens and as an `rgba()` in six more, with nothing recording that they were one colour. The
-app's 2,100-line `Tokens.axaml` was kept in step with it by hand.
+The game has one design system and, until November 2026, had two consumers that shared no code: a
+React kit, where the design is drawn, and an Avalonia desktop app, where it shipped. The design
+system exported a flat file of colours and sizes named by role but holding raw values, and the app's
+2,100-line XAML token file was kept in step with it by hand.
 
-## What this does
+The first version of this repository (tag `v1`) recovered three tiers from that flat file, generated
+both CSS and XAML from them, and reported where the hand-kept XAML had drifted. The game then moved
+its interface to React on the generated CSS, the tiers became the hand-authored source, and the flat
+file became an export of them. This version is that pipeline.
+
+## How it builds
 
 ```
-source/tokens.json               the design system's flat export
-   │  scripts/import-source.mjs  recover the primitive tier, nest names, keep alpha as a modifier
+tokens/tokens/                W3C DTCG: primitive, semantic, component; $themes.json, $metadata.json
+   │  tokens/scripts/build.mjs        Style Dictionary 5
    ▼
-tokens/                          DTCG: primitive, semantic (×2 themes), component; $themes.json
-   │  scripts/build.mjs          Style Dictionary, five custom transforms, an XAML format
-   ▼
-build/css/      build/avalonia/      build/js/
-   │  scripts/compare-avalonia.mjs
-   ▼
-build/avalonia/drift-report.md   generated XAML against the app's hand-kept file
+tokens/build/css/             primitives.css, tokens.css: what the game's page and this Storybook load
+tokens/build/flat/            the design-system artifact's own tokens.json and tokens.css
+tokens/build/js/              a flat map, and a type that makes a misspelt token name a compile error
+   │
+   ├─ npm run check           the build is current, the published kit is its export, the tiers hold
+   ├─ npm run coverage        every variable the kit reads, and what defines it
+   └─ npm run check:game      this copy, built afresh, against the CSS the game ships
 ```
 
 ### Token architecture
 
 | Tier | Holds | Count | Read by |
 |---|---|---|---|
-| **Primitive** | What values exist: `palette.mint.200`, `dimension.12`, `font-weight.semibold` | 148 | The semantic tier only |
-| **Semantic** | What a value is for: `color.accent`, `space.4`, `typography.title` | 253 (92 of them colours, defined once per theme) | Pages and layout |
-| **Component** | Which role a part plays: `button.danger.border` → `color.negative` | 148, for 13 atoms and the focus ring | Components, exclusively |
+| **Primitive** | What values exist: `core.color.mint.9`, `core.space.12`, `core.opacity.14` | 214 | The semantic tier only |
+| **Semantic** | What a value is for: `color.accent`, `spacing.space-4`, `typography.title` | 329 | Pages, the kit, the component tier |
+| **Component** | Which role a part plays: `button.danger.border` → `color.negative` | 139, for 9 atoms | The kit's variant rules, exclusively |
 
-Themes are files, not modes: `color.dark.json` and `color.light.json` have identical paths, and
-the build runs once per theme. Switching theme swaps the semantic tier; nothing above it changes.
+682 custom properties in all. Dark is the only theme; `$themes.json` makes the folder a Tokens
+Studio project with one.
 
 ### Decisions worth reading
 
-- **Recovering primitives** (`import-source.mjs`). Each distinct colour becomes one palette entry.
-  Families come from OKLCH hue, with band edges placed in the gaps between this palette's clusters.
-  Steps come from OKLab lightness, so `200` means the same lightness in every family. A colour is
-  neutral only when its chroma is low both absolutely and relative to its lightness, which keeps
-  near-black tints (`#1a0b02`, the text on a warning fill) in their own hue.
-- **Transparency is a modifier, not a colour.** `accent-subtle` is `{palette.mint.200}` plus
-  Tokens Studio's `alpha: 0.13` modifier, so the relationship to the accent survives. A transitive
-  transform applies it after resolution and writes `rgba()` for CSS and `#AARRGGBB` for XAML.
-- **Names match both consumers exactly.** A name transform drops the `color` namespace and a
-  trailing `default`, so tokens come out as `--surface-panel` and `SurfacePanel`, the names the kit
-  and the app already use. The XAML format fails the build if two tokens generate one key.
-- **XAML is a first-class output.** Padding becomes a `Thickness` in Avalonia's left-top-right-bottom
-  order, the reverse of CSS. Radii become `CornerRadius`, weights `FontWeight`, sizes unitless
-  doubles. Each theme becomes its own `ResourceDictionary` under `ThemeDictionaries`.
-- **Warnings fail the build.** That caught the one real gap: CSS's `font` shorthand cannot carry
-  letter-spacing, so tracking became a token of its own instead of being silently dropped.
-- **CSS keeps its references.** `--button-primary-background: var(--accent)` and
-  `--accent: var(--palette-mint-200)`: the tiers are visible in the browser inspector.
+`tokens/README.md` has the full reasoning; the short version:
 
-### The drift report
+- **A semantic token holds references only.** A new value is a primitive step first. A colour at a
+  strength is a palette step plus Tokens Studio's alpha modifier, and the alpha is itself a reference
+  into `core.opacity`, so "13% accent" is two named decisions, not a hex.
+- **Two semantic tokens with the same value must say why.** One is an alias of the other, or its
+  `$description` states why they are kept apart. `npm run check` fails otherwise: 88 such pairs
+  today, 31 aliases and 57 stated exceptions.
+- **The component tier exists only where a part has variants.** A variant is a prop that picks
+  between named looks (a Button's `variant`, a Tag's `tone`). Checkbox, Switch, Dot and the focus
+  ring have one look and read semantic tokens directly. Applying that rule took the tier from 148
+  tokens to 139: 31 dropped, 9 merged, 30 added for variants the old tier never named.
+- **The kit cannot bypass the tier.** `npm run coverage` fails when a variant rule in the kit's
+  stylesheet reads a semantic colour directly, when a component token is read by nothing, or when the
+  kit reads a variable nothing defines. Today: 406 variables read, 394 generated, 0 undefined; 139
+  of 139 component tokens read.
+- **The tier ships inside the kit's stylesheet.** The design-system artifact compiles its variables
+  from its flat `tokens.json`, which has no place for a component tier, so the export writes the tier
+  as a block at the head of `bundle.css`, between markers. The check fails if the block and the
+  export differ. (Until it did, every Button, Tag and Pip on the artifact's own page drew unstyled.)
 
-`npm run check` compares the generated XAML with the app's hand-maintained file, after folding an
-`Opacity` attribute into the colour and normalising `Thickness` notation:
+### Against the game
 
-| | |
-|---|---|
-| Match | 227 |
-| Match under a different name (`TeamPak` → `TeamColorPAK`) | 57 |
-| Same value, different shape (a margin applied to one side) | 5 |
-| **Differ** | **2** (`CrestSize` 62 vs 48; `PadCellGutter`) |
-| Generated, not yet in the app | 32 |
+`npm run check:game` builds `tokens/` here into a scratch folder and compares it, byte for byte,
+with the game's committed `tokens/build/css`, then compares the DTCG source and the kit mirror file
+by file. A different build fails it; a game that has moved on since the last sync is reported with
+the files that changed. Without the game beside this repository it says so and passes, so a clone
+of this repository alone still builds. The report is `reports/game-drift.md`, and Storybook shows it
+under *Pipeline / Against the game*.
 
-So 284 of 323 semantic tokens could be taken over by the pipeline today. The two that differ are
-decisions for the design owner, which is the point of finding them.
+It replaces v1's drift report against the Avalonia XAML, which was deleted with that interface.
 
-### The whole kit, on generated tokens
+## The kit in Storybook
 
-The game's component kit (116 React components and their stylesheet) is copied in unmodified by
-`npm run sync-kit` and runs in Storybook on `build/css/` alone; its own `tokens.css` is never
-loaded. Each component's preview page becomes a story without being edited: the preview script runs
-inside a render function with a stand-in `createRoot`. All 128 stories render without error, in both
-themes.
+130 React components (21 atoms, 51 molecules, 52 organisms, 6 templates) run unedited on the
+generated CSS, from `docs/design/system`. Stories are generated, not written:
 
-`npm run coverage` is the web side's equivalent of the drift report:
+- **Playground:** the part drawn from `args`, with every prop a control. Control types come from the
+  part's `.d.ts`, parsed with the TypeScript compiler; starting values from its own preview page.
+- **Preview:** the part's preview page, run inside a render function with a stand-in
+  `ReactDOM.createRoot`, so the page needs no editing.
+- **Interaction:** for 20 interactive parts, a play function that walks it by pointer and keyboard.
+  `npm run test:stories` runs all 20 in headless Chromium: 150 assertions.
 
-- **Every variable the kit reads is defined.** 198 in all: 178 generated, 19 declared by the kit's
-  own stylesheet (motion, and weights under earlier names: the next candidates for the source),
-  1 set inline. Names built at runtime (`"--ball-" + n`) are checked as a family.
-- **Every component token agrees with the kit's CSS.** Each one written for a kit atom records the
-  rule it stands for; the check reads that rule from `bundle.css` and confirms it uses the variable
-  the token points at. 82 of 82 agree, and a deliberately broken token is caught by name.
-
-### Where the component tier stops
-
-13 of the 21 atoms have component tokens; the rest, and every molecule and organism, read semantic
-tokens directly. A component tier earns its place where a part has variants or states to map onto
-roles. Above the atoms it is token bloat: the kit reads custom properties about 1,500 times, and a
-token for each would restate the CSS in JSON without recording a single decision.
-
-## Tooling
-
-| Tool | Role here |
-|---|---|
-| **W3C DTCG** | The source format: `$value`, `$type`, `$description`, references, `typography` composites |
-| **Style Dictionary 5** | Reference resolution and the build; extended with name, colour, size and typography transforms and an Avalonia format |
-| **Tokens Studio** | `tokens/$themes.json` and `$metadata.json` make the folder a Tokens Studio project: sync it from GitHub in the Figma plugin and the same tiers and themes appear. The alpha modifier is Tokens Studio's own. Padding uses its `spacing` type, because DTCG has no multi-side dimension |
-| **Storybook 10** | Docs pages read the token source directly to show each value's chain of references in both themes. Three components rebuilt on the component tier, and the full 116-component kit running on the generated CSS |
+277 stories in all, each rendering without error. The toolbar's *Motion* switch sets the game's
+reduced-motion setting, so each part's still form can be checked.
 
 ## Scripts
 
+From the repository root:
+
 | Command | Does |
 |---|---|
-| `npm run import [-- path]` | Re-import `source/tokens.json` (or copy a new export in first) |
-| `npm run build:tokens` | Build every platform for both themes |
-| `npm run sync-kit [-- path]` | Copy the component kit in and regenerate its stories (needs the game's repository) |
-| `npm run check` | Write the drift report (needs the game's repository beside this one) |
-| `npm run coverage` | Write the kit coverage report and check component tokens against the kit's CSS |
-| `npm run storybook` | Build tokens and serve the docs |
-| `npm run build` | Tokens, both reports and a static Storybook in `storybook-static/` |
+| `npm run setup` | Install both packages |
+| `npm run storybook` | Generate the kit stories and serve Storybook |
+| `npm run build:tokens` | Rebuild `tokens/build` after editing a token |
+| `npm run check` | Build currency, the kit mirror, the tier rules, equal pairs, Tokens Studio validity |
+| `npm run coverage` | `tokens/build/kit-coverage.md`; fails if the kit bypasses the component tier |
+| `npm run check:game [-- path]` | `reports/game-drift.md`: this copy against the game's repository |
+| `npm run test:stories` | Build Storybook and run every interaction walk |
+| `npm run build` | All the checks, then a static Storybook in `apps/storybook/storybook-static` |
+| `npm run sync [-- path]` | Copy the pipeline, the kit and the Storybook across from the game |
 
-`build/` is committed so the generated files can be read without installing anything.
+`tokens/build` and `reports/` are committed, so the outputs can be read without installing anything.
+
+## Layout
+
+| Folder | What | From the game's |
+|---|---|---|
+| `tokens/` | The DTCG source, the Style Dictionary build and the checks | `tokens/` |
+| `docs/design/system/` | The published kit: components, `bundle.css`, the flat tokens | `docs/design/system/` |
+| `apps/storybook/` | Storybook and its story generators | `src/Cricket.Web/`, less the screens |
+| `scripts/` | The sync and the check against the game | this repository's own |
+
+The layout repeats the game's at the same depths, so every copied script runs with its paths
+unchanged.

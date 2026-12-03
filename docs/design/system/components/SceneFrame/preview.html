@@ -1,0 +1,23 @@
+<!-- @dsCard group="Templates" height=760 subtitle="The scene, the dock, a rail, the band and the line, laid out" -->
+<!doctype html>
+<html><head><meta charset="utf-8"><title>SceneFrame</title>
+<style>body{margin:0;padding:16px}.stage{position:relative;height:640px;background:var(--outfield);overflow:hidden}.cap{font:var(--weight-regular) var(--font-micro) var(--font-sans);color:var(--text-muted);margin:6px 0 0}</style>
+</head><body><div id="root"></div>
+<script>
+var C=window.CricketManagerDesignSystem_9ca33b,h=React.createElement;
+var ITEMS=[{id:"players",label:"Players",icon:"users"},{id:"scorecard",label:"Scorecard",icon:"list"},{id:"commentary",label:"Commentary",icon:"chat"},{id:"tactics",label:"Tactics",icon:"plan"},{id:"stats",label:"Stats",icon:"trend"},{id:"conditions",label:"Conditions",icon:"conditions"}];
+var FIELD=[{id:"wk",x:.2,z:-19,role:"keeper",label:"Keeper",name:"Carey"},{id:"1sl",x:-3.2,z:-18.6,label:"First slip",name:"Smith"},{id:"cov",x:-25,z:8,label:"Cover",name:"Labuschagne"},{id:"mo",x:-11,z:30,label:"Mid-off",name:"Marsh"},{id:"bowl",x:.6,z:28,role:"bowler",label:"Bowler",name:"Cummins"}];
+var CREASE=[{id:"s",x:-.4,z:-9.4,striker:true,name:"Root"},{id:"n",x:1.2,z:9.3,striker:false,name:"Brook"}];
+function Demo(){var s=React.useState("scorecard"),m=React.useState(false),r=React.useState(20);
+ return h("div",null,h("div",{style:{height:640,position:"relative"}},h(C.SceneFrame,{label:"Sit back",maximised:m[0]&&!!s[0],
+  scene:h(C.AerialGround,{field:FIELD,crease:CREASE,teams:{batting:"ENG",fielding:"AUS"},rotation:r[0],onRotate:r[1],label:"The ground from above",paused:true}),
+  title:h(C.Surface,{variant:"glass",padded:true},h(C.Text,{role:"small"},"England v Australia, 1st Test. Day 2, afternoon session. Your plan is running.")),
+  controls:h(C.Segmented,{variant:"pill",label:"How fast play runs",options:["Pause","Watch","x4"].map(function(v){return{value:v,label:v}}),value:"Watch"}),
+  dock:h(C.Dock,{items:ITEMS,value:s[0],onChange:function(v){s[1](v);m[1](false)}}),
+  rail:s[0]?h(C.GlassRail,{title:ITEMS.filter(function(i){return i.id===s[0]})[0].label,width:s[0]==="scorecard"?"table":s[0]==="stats"?"wide":"default",maximised:m[0],onMaximise:function(){m[1](!m[0])},onClose:function(){s[1](null)}},h("div",{style:{padding:16}},h(C.Text,{role:"caption"},"The rail's content."))):null,
+  band:h(C.Surface,{variant:"glass",padded:true},h(C.Text,{role:"score"},"241/3")),
+  line:h(C.Text,{role:"caption"},"Root drives through cover, four."),
+  word:null})),
+ h("p",{className:"cap"},"The rail ends a fixed gap above the band; maximise it and it takes the width less the dock."))}
+ReactDOM.createRoot(document.getElementById("root")).render(h(Demo));
+</script></body></html>

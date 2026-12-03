@@ -1,0 +1,206 @@
+{
+  "core": {
+    "color": {
+      "$type": "color",
+      "$description": "The palette. Every colour family is laid on one twelve-step ladder, dark to light, so a step does the same job in every family: 1 the darkest (a background, or the ink printed on the family's solid), 2 to 4 surfaces one elevation apart, 5 to 7 lines and tracks, 8 a darker solid, 9 the solid itself (the colour the family is named for), 10 a lighter or hovered solid, 11 low-contrast text, 12 high-contrast text. A family holds only the steps the system draws: a missing step is room, not an omission. Two named sets sit outside the ladder, team and ball, and white, black and transparent are drawn only through an opacity step or by a component.",
+      "slate": {
+        "$description": "The neutral: a grey that leans blue (OKLCH hue 237 to 248, chroma 0.03 or less), the ground of the whole interface. 1 the canvas, 2 a panel, 3 raised, 4 the top surface, 5 a border, 6 a strong border, 7 a track, 9 muted text, 11 secondary text, 12 primary text. Steps 8 and 10 are not drawn.",
+        "1": {
+          "$value": "#080c10"
+        },
+        "2": {
+          "$value": "#10171d"
+        },
+        "3": {
+          "$value": "#162029"
+        },
+        "4": {
+          "$value": "#1c2832"
+        },
+        "5": {
+          "$value": "#1f2c36"
+        },
+        "6": {
+          "$value": "#2b3b47"
+        },
+        "7": {
+          "$value": "#3a4853"
+        },
+        "9": {
+          "$value": "#74838f"
+        },
+        "11": {
+          "$value": "#aab7c1"
+        },
+        "12": {
+          "$value": "#eaf0f4"
+        }
+      },
+      "mint": {
+        "$description": "The accent (OKLCH hue 160). 9 is the mint the concept drew, 10 its hover, 1 the ink printed on it; 3 and 6 are the outfield and its edge, the same hue at the darkness of the ground.",
+        "1": {
+          "$value": "#04140c"
+        },
+        "3": {
+          "$value": "#123b28"
+        },
+        "6": {
+          "$value": "#1e5a3d"
+        },
+        "9": {
+          "$value": "#3ddc97"
+        },
+        "10": {
+          "$value": "#6be8b2"
+        }
+      },
+      "gold": {
+        "$description": "OKLCH hue 85. 9: the focus ring and the fill of a rating.",
+        "9": {
+          "$value": "#e3b341"
+        }
+      },
+      "red": {
+        "$description": "OKLCH hue 18. 9: a negative signal; 1 the ink printed on it.",
+        "1": {
+          "$value": "#20050a"
+        },
+        "9": {
+          "$value": "#ff5d6c"
+        }
+      },
+      "orange": {
+        "$description": "OKLCH hue 51. 9: a warning; 1 the ink printed on it.",
+        "1": {
+          "$value": "#1a0b02"
+        },
+        "9": {
+          "$value": "#ff8a3d"
+        }
+      },
+      "blue": {
+        "$description": "OKLCH hue 253. 9: information; 1 the ink printed on it.",
+        "1": {
+          "$value": "#04111f"
+        },
+        "9": {
+          "$value": "#6ab0ff"
+        }
+      },
+      "lime": {
+        "$description": "OKLCH hue 119. 9: the second band of the grade ramp; 1 the ink printed on it.",
+        "1": {
+          "$value": "#141a04"
+        },
+        "9": {
+          "$value": "#c9e265"
+        }
+      },
+      "olive": {
+        "$description": "The lime with most of its colour taken out (OKLCH hue 120 to 124, chroma about 0.06): the third band of the grade ramp. 8 the grade box, 9 the form square, which the concept drew a step lighter, 12 the ink printed on them.",
+        "8": {
+          "$value": "#6e7b57"
+        },
+        "9": {
+          "$value": "#7f8a5e"
+        },
+        "12": {
+          "$value": "#f1f5e6"
+        }
+      },
+      "sand": {
+        "$description": "The drawn pitch: the gold with the colour taken out (OKLCH hue 89 to 92, chroma about 0.065). 9 the pitch, 10 the strip.",
+        "9": {
+          "$value": "#b9a77a"
+        },
+        "10": {
+          "$value": "#c8b98a"
+        }
+      },
+      "white": {
+        "$value": "#ffffff",
+        "$description": "Pure white, drawn only through an opacity step: the light overlays on the ground and the empty tracks."
+      },
+      "black": {
+        "$value": "#000000",
+        "$description": "Pure black, drawn only through an opacity step: the scrim and the short-length band."
+      },
+      "transparent": {
+        "$value": "#00000000",
+        "$description": "No fill, for a component whose look is its outline alone. Read only by the semantic color.transparent."
+      },
+      "team": {
+        "$description": "Each side's colour, as the side wears it. A named set, not a scale: a team colour is never used for anything but that side. Two pairs are nearly the same to the eye (South Africa and Bangladesh, England and Sri Lanka, under 2 in OKLab); they are told apart by the code and the ring, never by the colour alone.",
+        "pak": {
+          "$value": "#0e7a45"
+        },
+        "eng": {
+          "$value": "#1e3d8f"
+        },
+        "aus": {
+          "$value": "#e6b000"
+        },
+        "ind": {
+          "$value": "#1f62c6"
+        },
+        "sa": {
+          "$value": "#0b6b47"
+        },
+        "nz": {
+          "$value": "#111111"
+        },
+        "sl": {
+          "$value": "#1b3f96"
+        },
+        "wi": {
+          "$value": "#7a1e3a"
+        },
+        "ban": {
+          "$value": "#006a4e"
+        },
+        "ire": {
+          "$value": "#13744a"
+        },
+        "zim": {
+          "$value": "#a51d2a"
+        },
+        "afg": {
+          "$value": "#1a4a9e"
+        }
+      },
+      "ball": {
+        "$description": "The six balls of an over, in order: the Okabe-Ito colour-blind-safe set, with its bluish green and vermilion lightened for the dark ground. Categorical, so not ordered by lightness.",
+        "1": {
+          "$value": "#56b4e9"
+        },
+        "2": {
+          "$value": "#e69f00"
+        },
+        "3": {
+          "$value": "#2dbe96"
+        },
+        "4": {
+          "$value": "#f0e442"
+        },
+        "5": {
+          "$value": "#cc79a7"
+        },
+        "6": {
+          "$value": "#e8613c"
+        }
+      },
+      "scene": {
+        "$description": "The aerial ground's own colours (AerialGround, the Sit back scene; board Aerial25D). A named set, not a scale: each is a thing in the picture that nothing else in the system is. ball the red of a cricket ball; night the blue the picture is multiplied by after dark; rain the grey of a wet day and of the streaks.",
+        "ball": {
+          "$value": "#c42a2a"
+        },
+        "night": {
+          "$value": "#141c3c"
+        },
+        "rain": {
+          "$value": "#465a6e"
+        }
+      }
+    }
+  }
+}

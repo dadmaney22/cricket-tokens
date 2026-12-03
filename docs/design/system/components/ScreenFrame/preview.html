@@ -1,0 +1,11 @@
+<!-- @dsCard group="Templates" height=300 -->
+<!doctype html>
+<html><head><meta charset="utf-8"><title>ScreenFrame</title>
+<style>body{margin:0;padding:16px}.g{display:grid;gap:10px}</style>
+</head><body><div id="root"></div>
+<script>
+var C=window.CricketManagerDesignSystem_9ca33b,h=React.createElement;
+function mount(el){ReactDOM.createRoot(document.getElementById("root")).render(el)}
+function Box(t,c){return h("div",{style:{padding:"8px 12px",fontSize:12,color:"var(--text-secondary)",background:c||"var(--surface-panel)",borderBottom:"1px solid var(--border)"}},t)}
+mount(h("div",{style:{height:260}},h(C.ScreenFrame,{style:{minHeight:0,height:"100%"},header:Box("Header band","var(--surface-raised)"),band:Box("Score band"),tabs:Box("Tabs"),footer:Box("Footer bar","var(--surface-raised)")},h("div",{style:{padding:16,color:"var(--text-muted)",fontSize:12}},"Body: the only part that scrolls"))));
+</script></body></html>

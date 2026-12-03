@@ -1,0 +1,12 @@
+<!-- @dsCard group="Templates" height=260 -->
+<!doctype html>
+<html><head><meta charset="utf-8"><title>ListDetail</title>
+<style>body{margin:0;padding:16px}.g{display:grid;gap:10px}</style>
+</head><body><div id="root"></div>
+<script>
+var C=window.CricketManagerDesignSystem_9ca33b,h=React.createElement;
+function mount(el){ReactDOM.createRoot(document.getElementById("root")).render(el)}
+var s=React.useState||null;
+function Demo(){var v=React.useState("sh");return h("div",{className:"cm-surface card",style:{width:620}},h(C.ListDetail,{list:h(C.PickList,{label:"Bowlers",value:v[0],onChange:v[1],items:[{value:"tp",label:"Team plan",sub:"Every bowler"},{value:"sh",label:"Shaheen Shah Afridi",sub:"Custom"},{value:"na",label:"Naseem Shah",sub:"Team plan"}]}),sections:[h("div",{style:{fontSize:13}},h("b",null,"Shaheen’s plan"),h("div",{style:{color:"var(--text-secondary)",fontSize:12}},"Inswinger, two an over, New ball, 3 slips")),h("div",{style:{fontSize:13}},h("b",null,"Against England’s batters"),h("div",{style:{color:"var(--text-secondary)",fontSize:12}},"Root: fourth stump, good length"))]}))}
+mount(h(Demo));
+</script></body></html>

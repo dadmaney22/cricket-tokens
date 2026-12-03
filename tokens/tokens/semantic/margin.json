@@ -1,0 +1,53 @@
+{
+  "margin": {
+    "$type": "dimension",
+    "margin-heading": {
+      "$value": "{core.space.16}",
+      "$description": "Under a screen's heading block."
+    },
+    "margin-column-gap": {
+      "$value": "{core.space.14}",
+      "$description": "Gap between columns and cards (the concept: 14px)."
+    },
+    "margin-group-gap": {
+      "$value": "{core.space.8}",
+      "$description": "Gap between groups."
+    },
+    "margin-band": {
+      "$value": "{core.space.12}",
+      "$description": "A stacked band's gap from its neighbour."
+    },
+    "margin-row": {
+      "$value": "{core.space.3}",
+      "$description": "Vertical rhythm of a table."
+    },
+    "margin-modal-score": {
+      "$value": "{core.space.20}",
+      "$description": "The gap either side of the rule between a modal's title and its score (P2-08)."
+    },
+    "nav-dot-gap": {
+      "$value": "{core.space.6}",
+      "$description": "Between a sub-link's name and its decision dot (`.cm-nav2 a`): HeaderBand (X-33)."
+    },
+    "search-icon-gap": {
+      "$value": "{margin.nav-dot-gap}",
+      "$description": "Between the search icon and the input in the open search field (`.cm-search`): HeaderBand (X-33). An alias of nav-dot-gap: both are an icon beside its word in the header band, one gap on purpose (review A1 proposes naming it gap-icon)."
+    },
+    "margin-modal-inset": {
+      "$value": "{core.space.20}",
+      "$description": "The moment card's inset: the sides of its band, head, body and foot, and the gap between its columns and between its strip and its columns (board FrameB, fidelity to the boards for steps 1 to 3, 2026-11-24). Equal to pad-screen and margin-modal-score by value only."
+    },
+    "margin-band-icon": {
+      "$value": "{margin.nav-dot-gap}",
+      "$description": "Between the clock and the time in a moment card's band (board FrameB, fidelity to the boards for steps 1 to 3, 2026-11-24). An alias of nav-dot-gap: an icon beside its word."
+    },
+    "margin-label-control": {
+      "$value": "{core.space.6}",
+      "$description": "Between a field's label and its control, a Select's (board DropB, 2026-11-24). Equal to nav-dot-gap by value only."
+    },
+    "margin-option-mark": {
+      "$value": "{core.space.10}",
+      "$description": "Between an option's mark (a Roundel, an icon) and its words in a Select's list (board DropB, 2026-11-24)."
+    }
+  }
+}

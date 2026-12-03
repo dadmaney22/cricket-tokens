@@ -1,0 +1,35 @@
+{
+  "core": {
+    "radius": {
+      "$description": "Corner rounding. Each step is about half again the one below: 2 a cell, 4 a tag or a box, 7 a control, 10 a card or a panel, 14 a glass card (the glass surface's larger curve, board Aerial25D, 2026-11-23). pill and round are shapes, not sizes: a pill is rounded by more than any part is tall, round is a circle.",
+      "2": {
+        "$type": "dimension",
+        "$value": "2px"
+      },
+      "4": {
+        "$type": "dimension",
+        "$value": "4px"
+      },
+      "7": {
+        "$type": "dimension",
+        "$value": "7px"
+      },
+      "10": {
+        "$type": "dimension",
+        "$value": "10px"
+      },
+      "14": {
+        "$type": "dimension",
+        "$value": "14px"
+      },
+      "pill": {
+        "$type": "dimension",
+        "$value": "999px"
+      },
+      "round": {
+        "$value": "50%",
+        "$description": "Untyped: a percentage is not a DTCG dimension."
+      }
+    }
+  }
+}

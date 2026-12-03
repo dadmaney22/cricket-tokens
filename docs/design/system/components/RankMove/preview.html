@@ -1,0 +1,13 @@
+<!-- @dsCard group="Molecules" height=110 subtitle="A ranking's Move column, and the Season review's rank line" -->
+<!doctype html>
+<html><head><meta charset="utf-8"><title>RankMove</title>
+<style>body{margin:0;padding:16px}.g{display:grid;gap:14px}.r{display:flex;align-items:center;gap:24px;flex-wrap:wrap}</style>
+</head><body><div id="root"></div>
+<script>
+var C=window.CricketManagerDesignSystem_9ca33b,h=React.createElement;
+function lab(k){var a=[].slice.call(arguments,1);return h.apply(null,["div",{className:"r"},h(C.Text,{role:"label",style:{minWidth:76}},k)].concat(a))}
+function mount(el){ReactDOM.createRoot(document.getElementById("root")).render(el)}
+mount(h("div",{className:"g"},
+ lab("by",h(C.RankMove,{by:2}),h(C.RankMove,{by:-1}),h(C.RankMove,{by:0}),h(C.RankMove,{by:11}),h(C.RankMove,{fresh:true})),
+ lab("from, to",h(C.RankMove,{from:"4th",to:"3rd"}),h(C.RankMove,{from:"6th",to:"6th"}),h(C.RankMove,{from:"5th",to:"7th"}))));
+</script></body></html>

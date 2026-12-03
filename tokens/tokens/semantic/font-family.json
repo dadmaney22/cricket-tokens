@@ -1,0 +1,18 @@
+{
+  "fontFamily": {
+    "$type": "fontFamily",
+    "$description": "The faces by job: display for headlines, scores and names; sans for data and running text; mono for code.",
+    "font-display": {
+      "$value": "{core.font.family.barlow-condensed}",
+      "$description": "Barlow Condensed, always bold: headlines, scores, names, panel titles."
+    },
+    "font-sans": {
+      "$value": "{core.font.family.inter}",
+      "$description": "Inter: every figure and every line of running text."
+    },
+    "font-mono": {
+      "$value": "{core.font.family.cascadia-mono}",
+      "$description": "Cascadia Mono: code. Drawn by nothing in the kit yet."
+    }
+  }
+}

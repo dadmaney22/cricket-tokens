@@ -1,0 +1,11 @@
+<!-- @dsCard group="Organisms" height=140 -->
+<!doctype html>
+<html><head><meta charset="utf-8"><title>PlayFooter</title>
+<style>body{margin:0;padding:16px}.g{display:grid;gap:12px}.r{display:flex;align-items:center;gap:10px;flex-wrap:wrap}</style>
+</head><body><div id="root"></div>
+<script>
+var C=window.CricketManagerDesignSystem_9ca33b,h=React.createElement;
+function mount(el){ReactDOM.createRoot(document.getElementById("root")).render(el)}
+function Demo(){var s=React.useState("Ball");return h("div",{className:"g",style:{minWidth:900,zoom:.8}},h(C.PlayFooter,{state:"End of over 14. Play stopped.",next:"Over 15, Salman Agha from the second end",step:s[0],onStep:s[1],primary:"Bowl the over"}),h(C.PlayFooter,{done:true,state:"England won by four wickets. Play concluded.",next:"The match is over.",primary:"Continue to the match summary"}));}
+mount(h(Demo));
+</script></body></html>

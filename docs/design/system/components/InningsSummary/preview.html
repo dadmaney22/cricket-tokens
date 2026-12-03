@@ -1,0 +1,13 @@
+<!-- @dsCard group="Organisms" height=520 -->
+<!doctype html>
+<html><head><meta charset="utf-8"><title>InningsSummary</title>
+<style>body{margin:0;padding:16px}.g{display:grid;gap:20px;max-width:420px}</style>
+</head><body><div id="root"></div>
+<script>
+var C=window.CricketManagerDesignSystem_9ca33b,h=React.createElement;
+function mount(el){ReactDOM.createRoot(document.getElementById("root")).render(el)}
+mount(h("div",{className:"g"},
+ h(C.InningsSummary,{name:"Shafique",fours:6,sixes:0,strikeRate:"46.08",dots:0.61,control:0.79}),
+ h(C.InningsSummary,{variant:"session",heading:"The morning session",overs:"29",runs:"98",wickets:"2",runRate:"3.38",fours:"11",sixes:"1",dots:0.68}),
+ h(C.InningsSummary,{variant:"session",heading:"The day",overs:"83.2",runs:"289",wickets:"4",runRate:"3.47",sessions:[{name:"Morning",overs:"29",score:"98 for 2",runRate:"3.38"},{name:"Afternoon",overs:"30",score:"71 for 2",runRate:"2.37"},{name:"Evening",overs:"24.2",score:"120 for 0",runRate:"4.93"}]})));
+</script></body></html>

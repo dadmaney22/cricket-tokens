@@ -1,0 +1,14 @@
+{
+  "letterSpacing": {
+    "$type": "dimension",
+    "$description": "Tracking is used in one place: the uppercase label.",
+    "tracking-label": {
+      "$value": "{core.font.tracking.0p7}",
+      "$description": "A column header or a fact label: uppercase, muted, tracked."
+    },
+    "tracking-score": {
+      "$value": "{core.font.tracking.0}",
+      "$description": "The display face is never tracked; the score says so explicitly."
+    }
+  }
+}

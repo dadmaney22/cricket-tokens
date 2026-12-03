@@ -1,0 +1,59 @@
+<!-- @dsCard group="Organisms" height=700 subtitle="Board TableB: a scorecard read like a scorebook, both tables and both footers; a squad list; the reorder form" -->
+<!doctype html>
+<html><head><meta charset="utf-8"><title>DataTable</title>
+<style>body{margin:0;padding:16px}.g{display:grid;gap:18px;max-width:860px}</style>
+</head><body><div id="root"></div>
+<script>
+var C=window.CricketManagerDesignSystem_9ca33b,h=React.createElement;
+function mount(el){ReactDOM.createRoot(document.getElementById("root")).render(el)}
+var bat=[
+ {id:1,n:"Saim Ayub",r:"role-opener",how:"c Root b Woakes",R:7,B:19,F:1,S:0},
+ {id:2,n:"Abdullah Shafique",r:"role-opener",how:"lbw b Bashir",R:19,B:41,F:3,S:0},
+ {id:3,n:"Shan Masood",r:"role-batter",cap:true,how:"not out",R:71,B:128,F:9,S:1,state:"strike"},
+ {id:4,n:"Babar Azam",r:"role-batter",how:"b Carse",R:22,B:30,F:4,S:0},
+ {id:5,n:"Saud Shakeel",r:"role-batter",how:"not out",R:38,B:77,F:4,S:0},
+ {id:6,n:"Mohammad Rizwan",r:"role-keeper",wk:true,how:"",R:"",B:"",F:"",S:"",state:"yet"},
+ {id:"gap",collapsed:"Nos. 7\u201311 hidden"}];
+var tb=[
+ {id:1,n:"S Alderton",how:"b J Inchbold",R:"0",B:"2",F:"0",S:"0",SR:"0.0"},
+ {id:2,n:"K Wilding",how:"not out",R:"8*",B:"5",F:"0",S:"0",SR:"160.0"},
+ {id:3,n:"X Netherwood",how:"not out",R:"27*",B:"17",F:"1",S:"2",SR:"158.8"}];
+var tw=[{id:1,n:"J Inchbold",O:"2",M:"0",R:"23",W:"1",E:"11.50"},{id:2,n:"L Radcliffe",O:"2",M:"0",R:"12",W:"0",E:"6.00"}];
+var squad=[
+ {id:"a",n:"Shaheen Shah Afridi",r:"role-swing-bowler",age:26,avg:"23.4",band:"high"},
+ {id:"b",n:"Naseem Shah",r:"role-fast-bowler",age:23,avg:"31.0",band:"mid",state:"neg"},
+ {id:"c",n:"Noman Ali",r:"role-left-arm-spin",age:40,avg:"26.8",band:"high"}];
+var boys=[{id:"z",n:"Zain Abbas",r:"role-fast-bowler",age:17,fate:"Stays a year"},{id:"h",n:"Hamza Nadeem",r:"role-batter",age:18,fate:"Leaves cricket"},{id:"f",n:"Fahad Qureshi",r:"role-keeper",age:18,fate:"Leaves cricket"}];
+function Demo(){
+ var s=React.useState("c"),o=React.useState(boys);
+ function mv(a,b){var x=o[0].slice(),r=x.splice(a,1)[0];x.splice(b,0,r);o[1](x)}
+ return h("div",{className:"g"},
+  h("div",{className:"cm-surface card"},
+   h(C.DataTable,{edge:true,title:"Batting",mark:{roundel:"ENG"},
+    columns:[{key:"n",label:"Batter",strong:true,width:"var(--scorebook-name-width)"},{key:"how",label:"",srLabel:"How out",note:true},
+     {key:"R",label:"R",numeric:true,width:"var(--scorebook-runs-width)"},{key:"B",label:"B",numeric:true,width:"var(--scorebook-figure-width)"},
+     {key:"F",label:"4s",numeric:true,width:"var(--scorebook-figure-width)"},{key:"S",label:"6s",numeric:true,width:"var(--scorebook-figure-width)"},
+     {key:"SR",label:"SR",numeric:true,width:"var(--scorebook-rate-width)"}],
+    rows:tb,
+    totals:[{label:"Overs",value:"4.0"},{label:"Run rate",value:"8.75"},{label:"Total",value:"35/1",total:true}],
+    caption:"Yet to bat: D Quenby, B Jeavons, D Barlow, I Kirkbride, Y Hardwick, L Everly, N Kirkbride, I Abbott"}),
+   h(C.DataTable,{edge:true,title:"Bowling",mark:{roundel:"AUS"},
+    columns:[{key:"n",label:"Bowler",strong:true},{key:"O",label:"O",numeric:true,width:"var(--scorebook-figure-width)"},
+     {key:"M",label:"M",numeric:true,width:"var(--scorebook-figure-width)"},{key:"R",label:"R",numeric:true,width:"var(--scorebook-figure-width)"},
+     {key:"W",label:"W",numeric:true,width:"var(--scorebook-runs-width)"},{key:"E",label:"Econ",numeric:true,width:"var(--scorebook-rate-width)"}],
+    rows:tw,
+    totals:[{label:"Extras",value:"0"},{label:"Fall of wickets",parts:[{value:"1-0",note:"(Alderton, 0.2)"}]}]})),
+  h(C.DataTable,{selected:s[0],onSelect:function(id){s[1](id)},sort:{key:"avg",dir:"asc"},onSort:function(){},
+   columns:[
+    {key:"n",label:"Player",render:function(r){return h(C.PlayerName,{name:r.n,role:r.r})}},
+    {key:"age",label:"Age",numeric:true,sortable:true},
+    {key:"avg",label:"Avg",numeric:true,sortable:true,render:function(r){return h(C.GradeMark,{value:r.avg,grade:r.band})}}],
+   rows:squad}),
+  h(C.DataTable,{reorder:{onMove:mv,name:function(r){return r.n}},
+   columns:[
+    {key:"n",label:"Boy",render:function(r){return h(C.PlayerName,{name:r.n,role:r.r})}},
+    {key:"age",label:"Age on 1 Jan",numeric:true},
+    {key:"fate",label:"If no place reaches him",render:function(r){return h(C.Text,{role:"caption",tone:r.fate==="Leaves cricket"?"primary":"secondary"},r.fate)}}],
+   rows:o[0]}));}
+mount(h(Demo));
+</script></body></html>
